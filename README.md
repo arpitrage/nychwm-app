@@ -10,6 +10,11 @@ rebuild it from the research repository instead.
 * **Data:** `bundle/` holds derived tables only, hashed in `bundle/outputs/phase2/bundle_manifest.json`.
   Sources and terms are listed in `ATTRIBUTION.md`.
 
+## License
+The code (`app/`, `src/`, `streamlit_app.py`) and this project's own model outputs are released under the MIT License
+(`LICENSE`). Data in `bundle/` derived from third-party sources (NYC DCP, U.S. Census Bureau, MTA) remain subject to
+those sources' terms, listed in `ATTRIBUTION.md`.
+
 ## Deploy
 1. Create an empty GitHub repository and push this folder to it:
    ```bash

@@ -54,6 +54,11 @@ rebuild it from the research repository instead.
 * **Data:** `bundle/` holds derived tables only, hashed in `bundle/outputs/phase2/bundle_manifest.json`.
   Sources and terms are listed in `ATTRIBUTION.md`.
 
+## License
+The code (`app/`, `src/`, `streamlit_app.py`) and this project's own model outputs are released under the MIT License
+(`LICENSE`). Data in `bundle/` derived from third-party sources (NYC DCP, U.S. Census Bureau, MTA) remain subject to
+those sources' terms, listed in `ATTRIBUTION.md`.
+
 ## Deploy
 1. Create an empty GitHub repository and push this folder to it:
    ```bash
@@ -76,9 +81,15 @@ def streamlit_cloud(version: str):
     if not bundle_check(bundle):
         raise SystemExit(f"bundle {version} fails its own check; refusing to package it")
     dest = OUT / "streamlit_cloud" / version
-    if dest.exists():
-        shutil.rmtree(dest)   # a pure derivative of the immutable bundle plus code: rebuilding is safe
+    git = None
+    if dest.exists():   # a pure derivative of the immutable bundle plus code: rebuilding is safe, but keep a pushed repo's history
+        if (dest / ".git").is_dir():
+            git = OUT / f".git_keep_{version}"
+            shutil.move(dest / ".git", git)
+        shutil.rmtree(dest)
     dest.mkdir(parents=True)
+    if git:
+        shutil.move(git, dest / ".git")
 
     ignore = shutil.ignore_patterns("__pycache__", "*.pyc", ".DS_Store")
     shutil.copytree(ROOT / "app", dest / "app", ignore=ignore)
@@ -89,6 +100,7 @@ def streamlit_cloud(version: str):
     shutil.copy2(ROOT / "deploy" / "streamlit_config.toml", dest / ".streamlit" / "config.toml")
     shutil.copytree(bundle, dest / "bundle", ignore=ignore)
     shutil.copy2(bundle / "ATTRIBUTION.md", dest / "ATTRIBUTION.md")
+    shutil.copy2(ROOT / "LICENSE", dest / "LICENSE")
     (dest / "streamlit_app.py").write_text(ENTRY)
     (dest / ".gitignore").write_text(GITIGNORE)
     (dest / "README.md").write_text(README.format(version=version))
@@ -100,7 +112,7 @@ def streamlit_cloud(version: str):
         probs.append("this machine's home path in src/nychwm/bundle.py")
     if not bundle_check(dest / "bundle"):
         probs.append("bundle hashes changed in copy")
-    files = sorted(p for p in dest.rglob("*") if p.is_file())
+    files = sorted(p for p in dest.rglob("*") if p.is_file() and ".git" not in p.relative_to(dest).parts)
     big = [(str(p.relative_to(dest)), p.stat().st_size) for p in files if p.stat().st_size > GITHUB_WARN]
     probs += [f"{f} is {b / 2**20:.0f} MiB (GitHub limit 100 MiB)" for f, b in big if b > GITHUB_HARD_LIMIT]
     if probs:
@@ -112,8 +124,8 @@ def streamlit_cloud(version: str):
                entrypoint="streamlit_app.py", python="3.12",
                bundle_manifest_sha256=sha(dest / "bundle" / "outputs" / "phase2" / "bundle_manifest.json"),
                files={str(p.relative_to(dest)): p.stat().st_size for p in files},
-               files_over_50_mib=big, deployed=False,
-               notes="Built locally. Not pushed to any repository and not deployed.")
+               files_over_50_mib=big,
+               notes="Build record only. Where it was pushed and deployed is recorded in deploy/README.md of the research repository.")
     man["total_bytes"] = int(sum(man["files"].values()))
     (dest / "HOSTING_MANIFEST.json").write_text(json.dumps(man, indent=1))
     print(f"streamlit_cloud package {version}: {len(files) + 1} files, {man['total_bytes'] / 2**20:.1f} MiB, "
