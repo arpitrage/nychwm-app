@@ -1,7 +1,7 @@
 {
  "host": "streamlit_community_cloud",
  "bundle_version": "0.2.1",
- "created_at": "2026-12-09T03:14:03+00:00",
+ "created_at": "2026-12-09T03:18:28+00:00",
  "entrypoint": "streamlit_app.py",
  "python": "3.12",
  "bundle_manifest_sha256": "df0516cb352f71d3801042c287ac8cf698334b3d398754e0cd83672379908755",
@@ -9,7 +9,7 @@
   ".gitignore": 50,
   ".streamlit/config.toml": 159,
   "ATTRIBUTION.md": 670,
-  "LICENSE": 1066,
+  "LICENSE": 1068,
   "README.md": 1870,
   "app/app.py": 31780,
   "app/explorer.py": 19876,
@@ -276,5 +276,5 @@
  },
  "files_over_50_mib": [],
  "notes": "Build record only. Where it was pushed and deployed is recorded in deploy/README.md of the research repository.",
- "total_bytes": 33900090
+ "total_bytes": 33900092
 }
