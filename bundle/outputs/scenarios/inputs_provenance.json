@@ -1,0 +1,15 @@
+{
+  "model": "M2a + S4 operational (event: M2 config + assemblage features; size: S4 binned smearing; fit on origins 2020, 2021, 2023, 2025 labels; configs frozen at validation)",
+  "previous_model": "M2 + its own size model (S0), same origins; outputs saved in decision log entry 29",
+  "parcels": 855037,
+  "supported_parcels": 673877,
+  "tracts": 2286,
+  "imputed_counts": {
+    "rental_share": 92,
+    "occ0": 95,
+    "med_gross_rent": 140
+  },
+  "mean_p": 0.0009657812298421745,
+  "expected_permit_units_yr1": 15138.68294651074,
+  "pipeline_units": 67120.0
+}

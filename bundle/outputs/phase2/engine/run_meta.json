@@ -1,0 +1,336 @@
+{
+  "seconds_per_scenario": 0.69,
+  "pipeline_source": "WS1: inventory_2026-06-30.parquet, delivery_schedule.json, inherited_deliveries_2026.parquet",
+  "supply_unmapped": {
+    "parcels": 2579,
+    "expected_units": 230.51311223433626
+  },
+  "params": {
+    "start_year": 2027,
+    "years": 10,
+    "feasibility_sigma": 0.3,
+    "far_sigma": 2.0,
+    "far_use_share": 0.5,
+    "far_delay_years": 0,
+    "land_cost_share": 0.25,
+    "extensive_multiplier": 30.8,
+    "revenue_passthrough": 1.0,
+    "rent_feedback": true,
+    "delivery": "base",
+    "max_hazard": 0.5,
+    "closure": "static"
+  },
+  "provenance": {
+    "start_year": [
+      "assumed",
+      "first simulated calendar year; baseline hazards from the frozen 2027 forecast"
+    ],
+    "years": [
+      "assumed",
+      "horizons beyond 5 years extrapolate 12-month hazard models"
+    ],
+    "feasibility_sigma": [
+      "assumed",
+      "phase-1 value; no estimate of the cost/revenue response exists in this project"
+    ],
+    "far_sigma": [
+      "calibrated (weak)",
+      "rezoning study multiplier 0.99 [0.45, 2.69] mapped to a +25% FAR response; not a universal elasticity"
+    ],
+    "far_use_share": [
+      "assumed",
+      "no estimate; units-per-lot multiplier 2.29 [0.61, 10.4] too noisy; sensitivity 0, 0.5, 1"
+    ],
+    "far_delay_years": [
+      "assumed",
+      "sensitivity 0, 2"
+    ],
+    "land_cost_share": [
+      "assumed",
+      "phase-1 value"
+    ],
+    "extensive_multiplier": [
+      "calibrated (weak)",
+      "newly allowed housing, phase-1 event study 30.8, lower bound 6.5, upper unbounded"
+    ],
+    "revenue_passthrough": [
+      "assumed",
+      "normalization; no currency mapping from the index to project revenue"
+    ],
+    "rent_feedback": [
+      "assumed",
+      "myopic expectations"
+    ],
+    "delivery": [
+      "estimated",
+      "delivery schedule from the pipeline life tables (or phase-1 lag distribution if absent)"
+    ],
+    "max_hazard": [
+      "assumed",
+      "numerical cap on annual site hazard"
+    ],
+    "closure": [
+      "assumed",
+      "static long-run household closure recomputed each year (default); 'dynamic' = one-year transition with fixed incumbents, whose mover price moves ~10x the long-run index (experimental)"
+    ]
+  },
+  "scenarios": {
+    "baseline": [],
+    "zero_shock": [
+      {
+        "type": "zoning_capacity",
+        "magnitude": 0.0,
+        "geography": {
+          "kind": "citywide",
+          "values": []
+        },
+        "groups": null,
+        "sites": "supported",
+        "announce_year": null,
+        "start_year": 2027,
+        "phase_in_years": 0,
+        "duration_years": null,
+        "provenance": "user scenario",
+        "id": "",
+        "units": "proportional change in permitted residential floor area on targeted sites"
+      },
+      {
+        "type": "construction_cost",
+        "magnitude": 0.0,
+        "geography": {
+          "kind": "citywide",
+          "values": []
+        },
+        "groups": null,
+        "sites": "supported",
+        "announce_year": null,
+        "start_year": 2027,
+        "phase_in_years": 0,
+        "duration_years": null,
+        "provenance": "user scenario",
+        "id": "",
+        "units": "proportional change in hard+soft (non-land) construction cost"
+      },
+      {
+        "type": "office_days",
+        "magnitude": 0.0,
+        "geography": {
+          "kind": "citywide",
+          "values": []
+        },
+        "groups": null,
+        "sites": "supported",
+        "announce_year": null,
+        "start_year": 2027,
+        "phase_in_years": 0,
+        "duration_years": null,
+        "provenance": "user scenario",
+        "id": "",
+        "units": "absolute change in average weekly office days for the targeted worker groups"
+      },
+      {
+        "type": "travel_time",
+        "magnitude": 1.0,
+        "geography": {
+          "kind": "citywide",
+          "values": []
+        },
+        "groups": null,
+        "sites": "supported",
+        "announce_year": null,
+        "start_year": 2027,
+        "phase_in_years": 0,
+        "duration_years": null,
+        "provenance": "user scenario",
+        "id": "",
+        "units": "multiplier on door-to-door travel time from targeted residence tracts (sensitivity, not transit modeling)"
+      }
+    ],
+    "upzone25": [
+      {
+        "type": "zoning_capacity",
+        "magnitude": 0.25,
+        "geography": {
+          "kind": "citywide",
+          "values": []
+        },
+        "groups": null,
+        "sites": "supported",
+        "announce_year": null,
+        "start_year": 2027,
+        "phase_in_years": 0,
+        "duration_years": null,
+        "provenance": "hypothetical +25% capacity on supported R lots",
+        "id": "",
+        "units": "proportional change in permitted residential floor area on targeted sites"
+      }
+    ],
+    "cost10": [
+      {
+        "type": "construction_cost",
+        "magnitude": -0.1,
+        "geography": {
+          "kind": "citywide",
+          "values": []
+        },
+        "groups": null,
+        "sites": "supported",
+        "announce_year": null,
+        "start_year": 2027,
+        "phase_in_years": 0,
+        "duration_years": null,
+        "provenance": "hypothetical -10% construction cost",
+        "id": "",
+        "units": "proportional change in hard+soft (non-land) construction cost"
+      }
+    ],
+    "remote_minus1": [
+      {
+        "type": "office_days",
+        "magnitude": -1.0,
+        "geography": {
+          "kind": "citywide",
+          "values": []
+        },
+        "groups": null,
+        "sites": "supported",
+        "announce_year": null,
+        "start_year": 2027,
+        "phase_in_years": 0,
+        "duration_years": null,
+        "provenance": "remote-capable workers: one fewer office day per week",
+        "id": "",
+        "units": "absolute change in average weekly office days for the targeted worker groups"
+      }
+    ],
+    "transit": [
+      {
+        "type": "transit_network",
+        "magnitude": "sas2",
+        "geography": {
+          "kind": "citywide",
+          "values": []
+        },
+        "groups": null,
+        "sites": "supported",
+        "announce_year": null,
+        "start_year": 2032,
+        "phase_in_years": 0,
+        "duration_years": null,
+        "provenance": "sas2 (see transport docs)",
+        "id": "",
+        "units": "name of a cached network configuration (graph change or service change)"
+      }
+    ],
+    "transit+upzone25": [
+      {
+        "type": "transit_network",
+        "magnitude": "sas2",
+        "geography": {
+          "kind": "citywide",
+          "values": []
+        },
+        "groups": null,
+        "sites": "supported",
+        "announce_year": null,
+        "start_year": 2032,
+        "phase_in_years": 0,
+        "duration_years": null,
+        "provenance": "sas2 (see transport docs)",
+        "id": "",
+        "units": "name of a cached network configuration (graph change or service change)"
+      },
+      {
+        "type": "zoning_capacity",
+        "magnitude": 0.25,
+        "geography": {
+          "kind": "citywide",
+          "values": []
+        },
+        "groups": null,
+        "sites": "supported",
+        "announce_year": null,
+        "start_year": 2027,
+        "phase_in_years": 0,
+        "duration_years": null,
+        "provenance": "hypothetical +25% capacity on supported R lots",
+        "id": "",
+        "units": "proportional change in permitted residential floor area on targeted sites"
+      }
+    ],
+    "service": [
+      {
+        "type": "transit_network",
+        "magnitude": "g_freq",
+        "geography": {
+          "kind": "citywide",
+          "values": []
+        },
+        "groups": null,
+        "sites": "supported",
+        "announce_year": null,
+        "start_year": 2027,
+        "phase_in_years": 0,
+        "duration_years": null,
+        "provenance": "g_freq (see transport docs)",
+        "id": "",
+        "units": "name of a cached network configuration (graph change or service change)"
+      }
+    ],
+    "remote_minus1+upzone25": [
+      {
+        "type": "office_days",
+        "magnitude": -1.0,
+        "geography": {
+          "kind": "citywide",
+          "values": []
+        },
+        "groups": null,
+        "sites": "supported",
+        "announce_year": null,
+        "start_year": 2027,
+        "phase_in_years": 0,
+        "duration_years": null,
+        "provenance": "remote-capable workers: one fewer office day per week",
+        "id": "",
+        "units": "absolute change in average weekly office days for the targeted worker groups"
+      },
+      {
+        "type": "zoning_capacity",
+        "magnitude": 0.25,
+        "geography": {
+          "kind": "citywide",
+          "values": []
+        },
+        "groups": null,
+        "sites": "supported",
+        "announce_year": null,
+        "start_year": 2027,
+        "phase_in_years": 0,
+        "duration_years": null,
+        "provenance": "hypothetical +25% capacity on supported R lots",
+        "id": "",
+        "units": "proportional change in permitted residential floor area on targeted sites"
+      }
+    ],
+    "coy_uap": [
+      {
+        "type": "zoning_capacity",
+        "magnitude": 1.0,
+        "geography": {
+          "kind": "citywide",
+          "values": []
+        },
+        "groups": null,
+        "sites": "coy_uap",
+        "announce_year": null,
+        "start_year": 2027,
+        "phase_in_years": 0,
+        "duration_years": null,
+        "provenance": "City of Yes UAP capacity as measured (WS2 exposure), applied from 2027",
+        "id": "",
+        "units": "proportional change in permitted residential floor area on targeted sites"
+      }
+    ]
+  }
+}

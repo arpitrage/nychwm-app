@@ -1,0 +1,96 @@
+{
+  "registry_id": "R8",
+  "evidence_class": "E (conditional replay / sensitivity; pandemic is not an isolated remote-work shock)",
+  "supplied_paths": {
+    "office_days_remote_2019": 4.485982716056686,
+    "office_days_remote_2023": 3.362027192546568,
+    "acs_wfh_share_2015_19": 0.04318407640596723,
+    "acs_wfh_share_2019_23": 0.15028351898310416,
+    "stock_change": 105537.5,
+    "jobs_and_workplaces": "fixed at LODES 2019 (not updated)",
+    "incomes": "fixed at ACS 2015-19 band means",
+    "not_modeled": [
+      "pandemic mortality/out-migration",
+      "immigration",
+      "interest rates",
+      "amenity shocks",
+      "employment relocation",
+      "income growth",
+      "rent regulation",
+      "household formation"
+    ]
+  },
+  "results": [
+    {
+      "variant": "office_days_and_stock",
+      "converged": true,
+      "spearman_cost_vs_rent": -0.056753408214096926,
+      "n": 2186,
+      "spearman_cost_vs_rent_unsplit_tracts": -0.06543019027160456,
+      "n_unsplit": 2107,
+      "spearman_high_income_share": 0.01076150358603899,
+      "n_high": 2231,
+      "slope_pred_dlog_cost_per_km": 0.0026010697831757444,
+      "slope_obs_dlog_rent_per_km": -0.011486115615146984,
+      "slope_pred_d_high_share_per_km": -0.00031067478852204734,
+      "slope_obs_d_high_share_per_km": 0.00010242209651070695,
+      "nyc_households_change_pred": 94386.12472872157,
+      "outside_change_pred": -94386.12472872133
+    },
+    {
+      "variant": "office_days_only",
+      "converged": true,
+      "spearman_cost_vs_rent": -0.045876251167300534,
+      "n": 2186,
+      "spearman_cost_vs_rent_unsplit_tracts": -0.054447666744127154,
+      "n_unsplit": 2107,
+      "spearman_high_income_share": 0.018353851299760405,
+      "n_high": 2231,
+      "slope_pred_dlog_cost_per_km": 0.002919107562701888,
+      "slope_obs_dlog_rent_per_km": -0.011486115615146984,
+      "slope_pred_d_high_share_per_km": -0.00030917808953608993,
+      "slope_obs_d_high_share_per_km": 0.00010242209651070695,
+      "nyc_households_change_pred": -0.0002534422092139721,
+      "outside_change_pred": 0.0002534422092139721
+    },
+    {
+      "variant": "stock_only",
+      "converged": true,
+      "spearman_cost_vs_rent": -0.07019772684764865,
+      "n": 2186,
+      "spearman_cost_vs_rent_unsplit_tracts": -0.07433238806076663,
+      "n_unsplit": 2107,
+      "spearman_high_income_share": -0.06858912343987478,
+      "n_high": 2231,
+      "slope_pred_dlog_cost_per_km": -0.00032206027533520596,
+      "slope_obs_dlog_rent_per_km": -0.011486115615146984,
+      "slope_pred_d_high_share_per_km": 1.196361393174447e-06,
+      "slope_obs_d_high_share_per_km": 0.00010242209651070695,
+      "nyc_households_change_pred": 94386.12471044203,
+      "outside_change_pred": -94386.12471044227
+    },
+    {
+      "variant": "dynamic_4_steps",
+      "converged": true,
+      "spearman_cost_vs_rent": -0.05592678396604364,
+      "n": 2186,
+      "spearman_cost_vs_rent_unsplit_tracts": -0.06297440385171711,
+      "n_unsplit": 2107,
+      "spearman_high_income_share": 0.00798114233304088,
+      "n_high": 2231,
+      "slope_pred_dlog_cost_per_km": 0.0008870720419941484,
+      "slope_obs_dlog_rent_per_km": -0.011486115615146984,
+      "slope_pred_d_high_share_per_km": -6.443311967492417e-05,
+      "slope_obs_d_high_share_per_km": 0.00010242209651070695,
+      "nyc_households_change_pred": 6418.698805611115,
+      "outside_change_pred": -6418.698805610649
+    }
+  ],
+  "observed_nyc_households_change_acs": 155769.76471914398,
+  "caveats": [
+    "ACS 5-year windows 2015-19 and 2019-23 overlap in 2019 and are smoothed period estimates.",
+    "2015-19 tract values are moved to 2020 tracts by land-area share; split tracts are approximate.",
+    "Observed outcome is ACS median gross rent of occupied rental units (incl. regulated), not a housing-cost index.",
+    "Office days: all ACS work-from-home attributed to the remote-capable proxy group as full days at home."
+  ]
+}

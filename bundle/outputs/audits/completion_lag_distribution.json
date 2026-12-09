@@ -1,0 +1,14 @@
+{
+  "definition": "share of permitted proposed Class A units with first CO in year k after first permit; cohorts with full k-year follow-up; NB jobs permitted 2012-2023, latest release",
+  "by_year": {
+    "1": 0.01653450558700856,
+    "2": 0.16354458646198994,
+    "3": 0.4011703641678307,
+    "4": 0.19509299645578537,
+    "5": 0.10030407869038527,
+    "6": 0.029376172264494183,
+    "7": 0.00922267172935376,
+    "8": 0.006108176684690991
+  },
+  "ever_completed_within_8y": 0.9213535520415388
+}

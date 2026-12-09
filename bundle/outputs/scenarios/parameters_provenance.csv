@@ -1,0 +1,21 @@
+parameter,value,class,note,range
+baseline_hazard,"M2a + S4 operational fit (origins 2020,2021,2023,2025) applied to PLUTO 26v3 state",estimated,predictive correlations; NOT a policy response,
+completion_lag,outputs/audits/completion_lag_distribution.json,estimated,share of permitted units with first CO in year k; NB permits 2012-2023,
+stock_2026,DCP tract table: cenunits20 + net completions 2020(Apr-Dec)..2026H1,measured,,
+rental_share,ACS 2020-24: (renter occ + for-rent vacant + rented-not-occ)/HU,measured,applied to admin stock -> rental stock (calibrated),
+rent_index_base,"ACS 2020-24 median gross rent (2024$), borough median if missing",measured,period estimate for EXISTING rental stock incl. regulated units; not asking rents,
+occupancy_base,ACS 2020-24 renter occ / (renter occ + for rent + rented not occ),measured,,
+gsf_per_unit,1000,assumed,gross sq ft per new unit incl. common area,"[800, 1200]"
+new_unit_rental_share,0.8,assumed,share of new units entering the rental segment; owner segment not cleared,"[0.6, 1.0]"
+land_cost_share,0.25,assumed,theta: land/acquisition share of total development cost,"[0.15, 0.35]"
+feasibility_sigma,0.3,assumed,dispersion of parcel profitability around the threshold (log points); construction-cost channel,"[0.15, 0.6]"
+far_sigma,2.0,estimated,"FAR channel's dispersion, set from the rezoning event study (outputs/runs/rezoning/estimates.json): permit-hazard multiplier 0.99 [0.45, 2.69] for neighborhood upzonings (mean dlog FAR 0.64) -> +25% FAR multiplier 1.00 [0.76, 1.41]. Point estimate <= 1 maps to the 2.0 cap (near-zero hazard response); 0.059 matches the interval's upper end. Wide interval: the old assumed 0.15-0.60 lies inside it","[0.059, 2.0]"
+feasibility_center,median tract log rent,calibrated,only relative tract rents matter; rent premium for new units cancels,
+far_use_share,1.0,assumed,"share of added FAR used by projects that proceed; the event study's units-per-lot multiplier (2.29 [0.61, 10.4]) implies a size response above the 1.0 cap but is too noisy to set it","[0.5, 1.0]"
+demand_alpha,1.0,assumed,rent coefficient in tract nested-logit demand,"[0.5, 2.0]"
+nest_lambda,0.7,assumed,nesting parameter (lower = more within-city substitution),"[0.5, 1.0]"
+outside_share,0.2,assumed,outside-option share of potential renter households; anchors the city rent level,
+demand_growth,0.005,assumed,annual growth of potential renter households,"[0.0, 0.01]"
+demolition_rule,existing units lost at permit only on lots with <=2 buildings and <=20 units; larger lots = infill,assumed,baseline losses ~1.1-1.3k units/yr vs 0.6-2.3k/yr demolition net units in DCP 2010-2025,
+rent_adjust_speed,0.5,assumed,share of the gap to market-clearing rent closed each year; occupancy absorbs the rest,"[0.25, 1.0]"
+rent_feedback_on_permits,True,assumed,tract revenue moves with the modeled rent index,

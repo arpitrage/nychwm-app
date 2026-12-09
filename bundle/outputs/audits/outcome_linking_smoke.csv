@@ -1,0 +1,991 @@
+origin,job_number,bbl,boro,classaprop,job_status,link_bbl,link_method,link_ambiguous,datepermit
+2020,520392673,5000360062,5,1.0,5. Completed Construction,5000360062,exact_bbl,False,2020-06-16
+2020,520389589,5000360063,5,1.0,5. Completed Construction,5000360062,apportionment_bbl,False,2020-06-16
+2020,520389570,5000360064,5,1.0,5. Completed Construction,5000360062,apportionment_bbl,False,2020-06-16
+2020,520389561,5000360065,5,1.0,5. Completed Construction,5000360067,apportionment_bbl,False,2020-06-16
+2020,520389552,5000360066,5,1.0,5. Completed Construction,5000360067,apportionment_bbl,False,2020-06-16
+2020,520383601,5000360067,5,1.0,5. Completed Construction,5000360067,exact_bbl,False,2020-06-16
+2020,520295029,5000370060,5,1.0,5. Completed Construction,5000370058,apportionment_bbl,False,2020-01-08
+2020,520286850,5000440019,5,1.0,5. Completed Construction,5000440019,exact_bbl,False,2020-06-04
+2020,520390915,5000460036,5,1.0,5. Completed Construction,5000460036,exact_bbl,False,2020-03-03
+2020,520325265,5001060057,5,1.0,3. Permitted for Construction,5001060057,exact_bbl,False,2020-02-03
+2020,520263223,5001580084,5,1.0,5. Completed Construction,5001580084,exact_bbl,False,2020-06-05
+2020,540184691,5001650125,5,1.0,5. Completed Construction,5001650125,exact_bbl,False,2020-11-23
+2020,540184717,5001650126,5,1.0,5. Completed Construction,5001650125,apportionment_bbl,False,2020-11-23
+2020,520379643,5001980068,5,1.0,5. Completed Construction,5001980068,exact_bbl,False,2020-09-03
+2020,520379652,5001980069,5,1.0,5. Completed Construction,5001980068,apportionment_bbl,False,2020-09-03
+2020,520384664,5002120065,5,1.0,5. Completed Construction,5002120065,exact_bbl,False,2020-09-18
+2020,520385896,5002230009,5,2.0,3. Permitted for Construction,5002230010,apportionment_bbl,False,2020-11-02
+2020,540184343,5002600054,5,2.0,5. Completed Construction,5002600056,apportionment_bbl,False,2020-12-02
+2020,540184281,5002600056,5,2.0,5. Completed Construction,5002600056,exact_bbl,False,2020-12-02
+2020,520288885,5003020019,5,1.0,5. Completed Construction,5003020019,exact_bbl,False,2020-03-04
+2020,520380267,5004840031,5,2.0,5. Completed Construction,5004840032,apportionment_bbl,False,2020-06-18
+2020,520380285,5004840032,5,2.0,5. Completed Construction,5004840032,exact_bbl,False,2020-06-18
+2020,520336734,5005240039,5,10.0,5. Completed Construction,5005240039,exact_bbl,False,2020-12-16
+2020,520390924,5006480002,5,1.0,5. Completed Construction,5006480002,exact_bbl,False,2020-03-03
+2020,520311074,5006960217,5,1.0,5. Completed Construction,5006960217,exact_bbl,False,2020-01-29
+2020,520381248,5007270055,5,1.0,5. Completed Construction,5007270055,exact_bbl,False,2020-01-29
+2020,520381257,5007270056,5,1.0,5. Completed Construction,5007270056,exact_bbl,False,2020-01-29
+2020,520392717,5007670006,5,2.0,5. Completed Construction,5007670006,exact_bbl,False,2020-07-20
+2020,540181104,5008000031,5,2.0,5. Completed Construction,5008000031,exact_bbl,False,2020-11-10
+2020,540181122,5008000037,5,2.0,5. Completed Construction,5008000031,apportionment_bbl,False,2020-11-10
+2020,540181131,5008000039,5,2.0,5. Completed Construction,5008000031,apportionment_bbl,False,2020-11-10
+2020,520275096,5008130017,5,2.0,5. Completed Construction,5008130017,exact_bbl,False,2020-11-12
+2020,520275265,5008130018,5,1.0,5. Completed Construction,5008130017,apportionment_bbl,False,2020-11-12
+2020,540184058,5008300045,5,1.0,5. Completed Construction,5008300045,exact_bbl,False,2020-12-02
+2020,520452466,5008350161,5,1.0,3. Permitted for Construction,5008350161,exact_bbl,False,2020-09-14
+2020,520397008,5008450017,5,1.0,3. Permitted for Construction,5008450017,exact_bbl,False,2020-08-20
+2020,540185627,5008520092,5,1.0,5. Completed Construction,5008520092,exact_bbl,False,2020-11-02
+2020,520398481,5008690075,5,1.0,5. Completed Construction,5008690076,apportionment_bbl,False,2020-06-12
+2020,520398472,5008690076,5,1.0,5. Completed Construction,5008690076,exact_bbl,False,2020-06-16
+2020,520184390,5008950061,5,16.0,3. Permitted for Construction,5008950061,exact_bbl,False,2020-11-20
+2020,520378528,5008980103,5,1.0,5. Completed Construction,5008980103,exact_bbl,False,2020-06-22
+2020,520378519,5008980105,5,1.0,5. Completed Construction,5008980105,exact_bbl,False,2020-06-16
+2020,520328182,5009390081,5,1.0,5. Completed Construction,5009390081,exact_bbl,False,2020-09-16
+2020,510113128,5010350012,5,48.0,5. Completed Construction,5010350012,exact_bbl,False,2020-03-11
+2020,520383503,5011550009,5,2.0,5. Completed Construction,5011550009,exact_bbl,False,2020-01-16
+2020,540178644,5011650065,5,1.0,5. Completed Construction,5011650065,exact_bbl,False,2020-10-26
+2020,540178653,5011650165,5,1.0,5. Completed Construction,5011650065,apportionment_bbl,False,2020-10-26
+2020,520453018,5011880094,5,2.0,5. Completed Construction,5011880094,exact_bbl,False,2020-09-24
+2020,520453027,5011880095,5,2.0,5. Completed Construction,5011880094,apportionment_bbl,False,2020-09-24
+2020,520452947,5012110036,5,1.0,5. Completed Construction,5012110036,exact_bbl,False,2020-08-13
+2020,520452518,5012110037,5,1.0,5. Completed Construction,5012110036,apportionment_bbl,False,2020-08-05
+2020,520390372,5012540161,5,2.0,5. Completed Construction,5012540163,apportionment_bbl,False,2020-02-27
+2020,520390363,5012540163,5,2.0,5. Completed Construction,5012540163,exact_bbl,False,2020-02-27
+2020,520396125,5012640030,5,2.0,5. Completed Construction,5012640030,exact_bbl,False,2020-06-08
+2020,520376566,5013180115,5,1.0,5. Completed Construction,5013180115,exact_bbl,False,2020-02-18
+2020,520296055,5014810096,5,2.0,5. Completed Construction,5014810096,exact_bbl,False,2020-01-22
+2020,520296046,5014810300,5,2.0,5. Completed Construction,5014810300,exact_bbl,False,2020-01-27
+2020,520395028,5015040015,5,2.0,5. Completed Construction,5015040015,exact_bbl,False,2020-02-11
+2020,520395037,5015040017,5,2.0,5. Completed Construction,5015040015,apportionment_bbl,False,2020-02-11
+2020,520383451,5015220052,5,2.0,5. Completed Construction,5015220052,exact_bbl,False,2020-07-16
+2020,540178564,5016080020,5,2.0,3. Permitted for Construction,5016080020,exact_bbl,False,2020-12-10
+2020,520370875,5019780053,5,2.0,3. Permitted for Construction,5019780053,exact_bbl,False,2020-01-30
+2020,520384735,5020730059,5,2.0,5. Completed Construction,5020730059,exact_bbl,False,2020-01-06
+2020,520354802,5022840012,5,1.0,5. Completed Construction,5022840012,exact_bbl,False,2020-08-13
+2020,520354811,5022840090,5,1.0,5. Completed Construction,5022840090,exact_bbl,False,2020-08-13
+2020,520354820,5022840095,5,1.0,5. Completed Construction,5022840095,exact_bbl,False,2020-08-13
+2020,540183166,5026280010,5,1.0,5. Completed Construction,5026280010,exact_bbl,False,2020-11-12
+2020,540183433,5026280011,5,1.0,5. Completed Construction,5026280011,exact_bbl,False,2020-11-12
+2020,540183647,5026280012,5,1.0,5. Completed Construction,5026280012,exact_bbl,False,2020-11-12
+2020,540183709,5026280013,5,1.0,5. Completed Construction,5026280013,exact_bbl,False,2020-11-13
+2020,540183692,5026280014,5,1.0,5. Completed Construction,5026280014,exact_bbl,False,2020-11-12
+2020,540183736,5026280016,5,1.0,5. Completed Construction,5026280016,exact_bbl,False,2020-11-13
+2020,540188410,5026360025,5,1.0,5. Completed Construction,5026360025,exact_bbl,False,2020-12-15
+2020,540188401,5026360026,5,1.0,5. Completed Construction,5026360025,apportionment_bbl,False,2020-12-15
+2020,540188394,5026360027,5,1.0,5. Completed Construction,5026360028,apportionment_bbl,False,2020-12-15
+2020,540188385,5026360028,5,1.0,5. Completed Construction,5026360028,exact_bbl,False,2020-12-29
+2020,520385798,5028460054,5,2.0,5. Completed Construction,5028460054,exact_bbl,False,2020-08-19
+2020,520307720,5028460215,5,1.0,5. Completed Construction,5028460215,exact_bbl,False,2020-08-12
+2020,520332550,5028460217,5,1.0,5. Completed Construction,5028460215,apportionment_bbl,False,2020-08-12
+2020,520368584,5028470069,5,1.0,5. Completed Construction,5028470069,exact_bbl,False,2020-08-10
+2020,520368593,5028470070,5,1.0,5. Completed Construction,5028470069,apportionment_bbl,False,2020-08-10
+2020,520394332,5028660038,5,1.0,5. Completed Construction,5028660039,apportionment_bbl,False,2020-08-10
+2020,520394341,5028660039,5,1.0,5. Completed Construction,5028660039,exact_bbl,False,2020-08-10
+2020,520394350,5028660040,5,1.0,5. Completed Construction,5028660039,apportionment_bbl,False,2020-08-10
+2020,520382327,5028660072,5,1.0,5. Completed Construction,5028660075,apportionment_bbl,False,2020-11-09
+2020,520382336,5028660073,5,1.0,5. Completed Construction,5028660075,apportionment_bbl,False,2020-11-09
+2020,520382345,5028660074,5,1.0,5. Completed Construction,5028660075,apportionment_bbl,False,2020-11-09
+2020,520382354,5028660075,5,1.0,5. Completed Construction,5028660075,exact_bbl,False,2020-11-09
+2020,520382363,5028660076,5,1.0,5. Completed Construction,5028660079,apportionment_bbl,False,2020-11-09
+2020,520375399,5028660077,5,1.0,5. Completed Construction,5028660079,apportionment_bbl,False,2020-11-09
+2020,520382372,5028660078,5,1.0,5. Completed Construction,5028660079,apportionment_bbl,False,2020-11-09
+2020,520382381,5028660079,5,1.0,5. Completed Construction,5028660079,exact_bbl,False,2020-11-09
+2020,520389213,5030010044,5,1.0,5. Completed Construction,5030010044,exact_bbl,False,2020-02-06
+2020,520389222,5030010045,5,1.0,5. Completed Construction,5030010044,apportionment_bbl,False,2020-02-06
+2020,520389231,5030010046,5,1.0,5. Completed Construction,5030010044,apportionment_bbl,False,2020-02-06
+2020,540182185,5030020006,5,2.0,5. Completed Construction,5030020010,apportionment_bbl,False,2020-11-09
+2020,540182210,5030020008,5,2.0,5. Completed Construction,5030020010,apportionment_bbl,False,2020-11-12
+2020,520385217,5030060001,5,1.0,5. Completed Construction,5030060001,exact_bbl,False,2020-09-29
+2020,520385226,5030060002,5,1.0,5. Completed Construction,5030060001,apportionment_bbl,False,2020-09-29
+2020,520385235,5030060003,5,1.0,5. Completed Construction,5030060001,apportionment_bbl,False,2020-09-29
+2020,520385244,5030060004,5,1.0,5. Completed Construction,5030060001,apportionment_bbl,False,2020-09-29
+2020,520390381,5030750008,5,2.0,3. Permitted for Construction,5030750008,exact_bbl,False,2020-06-26
+2020,520390390,5030750009,5,1.0,5. Completed Construction,5030750008,apportionment_bbl,False,2020-06-24
+2020,520390210,5030750010,5,2.0,5. Completed Construction,5030750008,apportionment_bbl,False,2020-06-24
+2020,520380445,5031790032,5,1.0,5. Completed Construction,5031790032,exact_bbl,False,2020-06-08
+2020,520380436,5031790033,5,1.0,5. Completed Construction,5031790032,apportionment_bbl,False,2020-06-08
+2020,520380427,5031790034,5,1.0,5. Completed Construction,5031790032,apportionment_bbl,False,2020-06-08
+2020,520385878,5031850075,5,1.0,5. Completed Construction,5031850075,exact_bbl,False,2020-12-04
+2020,520395046,5031940046,5,1.0,5. Completed Construction,5031940046,exact_bbl,False,2020-07-20
+2020,520389810,5031940050,5,1.0,5. Completed Construction,5031940046,apportionment_bbl,False,2020-07-20
+2020,520388321,5032050010,5,1.0,5. Completed Construction,5032050010,exact_bbl,False,2020-07-08
+2020,520388330,5032050011,5,1.0,5. Completed Construction,5032050011,exact_bbl,False,2020-07-08
+2020,520360494,5032690086,5,2.0,5. Completed Construction,5032690087,apportionment_bbl,False,2020-07-15
+2020,520360500,5032690087,5,2.0,5. Completed Construction,5032690087,exact_bbl,False,2020-07-15
+2020,540182256,5033200014,5,2.0,5. Completed Construction,5033200016,apportionment_bbl,False,2020-12-09
+2020,540182363,5033200016,5,2.0,5. Completed Construction,5033200016,exact_bbl,False,2020-12-08
+2020,540178868,5033320040,5,2.0,5. Completed Construction,5033320039,apportionment_bbl,False,2020-09-16
+2020,520380221,5033407501,5,1.0,5. Completed Construction,5033400100,spatial_nearest_same_block,False,2020-08-13
+2020,520380249,5033407502,5,2.0,5. Completed Construction,5033400100,apportionment_bbl,False,2020-08-20
+2020,520380230,5033407503,5,1.0,5. Completed Construction,5033400100,spatial_nearest_same_block,False,2020-08-13
+2020,520398542,5035520093,5,2.0,5. Completed Construction,5035520093,exact_bbl,False,2020-10-26
+2020,520398533,5035520094,5,2.0,5. Completed Construction,5035520093,apportionment_bbl,False,2020-10-26
+2020,520396152,5037310041,5,1.0,5. Completed Construction,5037310041,exact_bbl,False,2020-06-22
+2020,520396143,5037310042,5,1.0,5. Completed Construction,5037310041,apportionment_bbl,False,2020-06-22
+2020,510113253,5037350005,5,2.0,3. Permitted for Construction,5037350005,exact_bbl,False,2020-09-25
+2020,520390229,5037540033,5,1.0,5. Completed Construction,5037540033,exact_bbl,False,2020-06-17
+2020,520387992,5037540133,5,1.0,5. Completed Construction,5037540033,apportionment_bbl,False,2020-06-10
+2020,520383433,5037910017,5,1.0,5. Completed Construction,5037910017,exact_bbl,False,2020-09-23
+2020,520383442,5037910018,5,1.0,5. Completed Construction,5037910018,exact_bbl,False,2020-09-23
+2020,520136013,5037970007,5,2.0,5. Completed Construction,5037970007,exact_bbl,False,2020-10-01
+2020,520368094,5038010008,5,1.0,3. Permitted for Construction,5038010008,exact_bbl,False,2020-07-23
+2020,510113663,5038730031,5,1.0,5. Completed Construction,5038730032,apportionment_bbl,False,2020-09-17
+2020,510113798,5038730032,5,1.0,5. Completed Construction,5038730032,exact_bbl,False,2020-09-11
+2020,520387279,5038860040,5,1.0,5. Completed Construction,5038860040,exact_bbl,False,2020-02-25
+2020,520387288,5038860041,5,1.0,5. Completed Construction,5038860040,apportionment_bbl,False,2020-02-25
+2020,510113850,5038880036,5,1.0,5. Completed Construction,5038880036,exact_bbl,False,2020-03-09
+2020,520383709,5040330094,5,1.0,5. Completed Construction,5040330094,exact_bbl,False,2020-10-09
+2020,520389259,5040830003,5,1.0,5. Completed Construction,5040830003,exact_bbl,False,2020-10-14
+2020,520380196,5040850013,5,1.0,5. Completed Construction,5040850013,exact_bbl,False,2020-02-11
+2020,520380392,5040870051,5,1.0,3. Permitted for Construction,5040870051,exact_bbl,False,2020-07-21
+2020,520390880,5042230063,5,2.0,5. Completed Construction,5042230066,apportionment_bbl,False,2020-03-18
+2020,520454339,5042260066,5,2.0,5. Completed Construction,5042260066,exact_bbl,False,2020-07-08
+2020,520454348,5042260068,5,2.0,5. Completed Construction,5042260066,apportionment_bbl,False,2020-07-08
+2020,510113477,5042310034,5,2.0,5. Completed Construction,5042310032,apportionment_bbl,False,2020-10-05
+2020,520352056,5043400001,5,2.0,5. Completed Construction,5043400001,exact_bbl,False,2020-06-11
+2020,520452215,5052530006,5,1.0,5. Completed Construction,5052530006,exact_bbl,False,2020-06-22
+2020,540179670,5052830067,5,1.0,5. Completed Construction,5052830067,exact_bbl,False,2020-12-11
+2020,540179689,5052830068,5,1.0,5. Completed Construction,5052830067,apportionment_bbl,False,2020-12-15
+2020,520453517,5052950020,5,2.0,5. Completed Construction,5052950020,exact_bbl,False,2020-10-21
+2020,520453526,5052950022,5,2.0,5. Completed Construction,5052950020,apportionment_bbl,False,2020-10-20
+2020,520453081,5052950026,5,2.0,5. Completed Construction,5052950027,spatial_nearest_same_block,False,2020-10-28
+2020,520319897,5053060070,5,2.0,5. Completed Construction,5053060070,exact_bbl,False,2020-07-21
+2020,520450592,5053100057,5,1.0,5. Completed Construction,5053100057,exact_bbl,False,2020-07-16
+2020,520450609,5053100059,5,1.0,5. Completed Construction,5053100057,apportionment_bbl,False,2020-07-10
+2020,520225578,5053150062,5,1.0,5. Completed Construction,5053150062,exact_bbl,False,2020-10-23
+2020,520453045,5053850032,5,1.0,5. Completed Construction,5053850032,exact_bbl,False,2020-11-04
+2020,520453054,5053850035,5,1.0,5. Completed Construction,5053850035,exact_bbl,False,2020-11-04
+2020,520368352,5054390075,5,1.0,5. Completed Construction,5054390075,exact_bbl,False,2020-06-24
+2020,520360430,5054390077,5,2.0,5. Completed Construction,5054390075,apportionment_bbl,False,2020-06-26
+2020,520368361,5054390078,5,1.0,5. Completed Construction,5054390075,apportionment_bbl,False,2020-06-24
+2020,520383736,5054410074,5,2.0,5. Completed Construction,5054410076,apportionment_bbl,False,2020-10-13
+2020,520377814,5054910305,5,2.0,5. Completed Construction,5054910305,exact_bbl,False,2020-12-02
+2020,520368147,5055200044,5,2.0,5. Completed Construction,5055200044,exact_bbl,False,2020-10-14
+2020,520368129,5055200049,5,2.0,5. Completed Construction,5055200049,exact_bbl,False,2020-10-14
+2020,520385770,5055310144,5,2.0,5. Completed Construction,5055310144,exact_bbl,False,2020-03-24
+2020,520385761,5055310146,5,2.0,5. Completed Construction,5055310144,apportionment_bbl,False,2020-03-24
+2020,520385752,5055310148,5,2.0,5. Completed Construction,5055310148,exact_bbl,False,2020-03-24
+2020,520385743,5055310150,5,2.0,5. Completed Construction,5055310148,apportionment_bbl,False,2020-03-24
+2020,520385707,5055310178,5,2.0,5. Completed Construction,5055310148,apportionment_bbl,False,2020-03-24
+2020,520385716,5055310180,5,2.0,5. Completed Construction,5055310148,apportionment_bbl,False,2020-03-24
+2020,520385725,5055310182,5,2.0,5. Completed Construction,5055310144,apportionment_bbl,False,2020-03-24
+2020,520385734,5055310184,5,2.0,5. Completed Construction,5055310144,apportionment_bbl,False,2020-03-27
+2020,520388376,5055890056,5,1.0,5. Completed Construction,5055890056,exact_bbl,False,2020-09-28
+2020,520388385,5055890057,5,1.0,5. Completed Construction,5055890056,apportionment_bbl,False,2020-09-28
+2020,520388394,5055890058,5,1.0,5. Completed Construction,5055890056,apportionment_bbl,False,2020-09-28
+2020,520388429,5055890059,5,1.0,5. Completed Construction,5055890056,apportionment_bbl,False,2020-09-28
+2020,520388438,5055890060,5,1.0,5. Completed Construction,5055890056,apportionment_bbl,False,2020-09-28
+2020,520397972,5057020008,5,2.0,5. Completed Construction,5057020008,exact_bbl,False,2020-07-02
+2020,520397981,5057020010,5,2.0,5. Completed Construction,5057020008,apportionment_bbl,False,2020-07-02
+2020,540180347,5057100007,5,1.0,5. Completed Construction,5057100007,exact_bbl,False,2020-12-02
+2020,540180374,5057100008,5,1.0,5. Completed Construction,5057100007,apportionment_bbl,False,2020-12-02
+2020,540180383,5057100009,5,1.0,5. Completed Construction,5057100007,apportionment_bbl,False,2020-12-02
+2020,520330945,5057750056,5,2.0,5. Completed Construction,5057750056,exact_bbl,False,2020-03-10
+2020,520330936,5057750058,5,2.0,5. Completed Construction,5057750056,apportionment_bbl,False,2020-03-16
+2020,540180739,5060110012,5,2.0,5. Completed Construction,5060110014,apportionment_bbl,False,2020-10-20
+2020,540181284,5060110014,5,2.0,5. Completed Construction,5060110014,exact_bbl,False,2020-10-20
+2020,520399220,5060160021,5,2.0,5. Completed Construction,5060160021,exact_bbl,False,2020-07-09
+2020,520451877,5060160023,5,2.0,5. Completed Construction,5060160023,exact_bbl,False,2020-07-10
+2020,520390737,5062350019,5,1.0,5. Completed Construction,5062350021,apportionment_bbl,False,2020-02-11
+2020,520390719,5062350021,5,1.0,5. Completed Construction,5062350021,exact_bbl,False,2020-02-11
+2020,520452457,5062380019,5,2.0,5. Completed Construction,5062380019,exact_bbl,False,2020-09-25
+2020,520452448,5062380020,5,2.0,5. Completed Construction,5062380019,apportionment_bbl,False,2020-09-25
+2020,520386109,5062670115,5,2.0,5. Completed Construction,5062670015,apportionment_bbl,False,2020-03-10
+2020,520388296,5063360040,5,2.0,5. Completed Construction,5063360040,exact_bbl,False,2020-07-24
+2020,520388303,5063360043,5,2.0,5. Completed Construction,5063360040,apportionment_bbl,False,2020-07-24
+2020,520382933,5064750280,5,1.0,5. Completed Construction,5064750280,exact_bbl,False,2020-07-09
+2020,520392968,5065840025,5,2.0,3. Permitted for Construction,5065840025,exact_bbl,False,2020-09-29
+2020,520379493,5065860033,5,2.0,5. Completed Construction,5065860037,apportionment_bbl,False,2020-11-02
+2020,520337387,5066800128,5,2.0,5. Completed Construction,5066800001,apportionment_bbl,False,2020-12-17
+2020,520337378,5066800130,5,2.0,5. Completed Construction,5066800001,apportionment_bbl,False,2020-12-17
+2020,520279626,5066810104,5,2.0,5. Completed Construction,5066810001,apportionment_bbl,False,2020-08-06
+2020,520279635,5066810105,5,2.0,5. Completed Construction,5066810001,apportionment_bbl,False,2020-08-06
+2020,520387670,5067120070,5,2.0,5. Completed Construction,5067120070,exact_bbl,False,2020-01-06
+2020,520387661,5067120072,5,2.0,5. Completed Construction,5067120070,apportionment_bbl,False,2020-01-06
+2020,540184897,5067440041,5,1.0,5. Completed Construction,5067440041,exact_bbl,False,2020-11-05
+2020,520309693,5067500042,5,2.0,5. Completed Construction,5067500042,exact_bbl,False,2020-08-04
+2020,520309684,5067500043,5,2.0,5. Completed Construction,5067500043,exact_bbl,False,2020-08-04
+2020,520309675,5067500044,5,2.0,5. Completed Construction,5067500044,exact_bbl,False,2020-08-04
+2020,540188688,5067930066,5,1.0,5. Completed Construction,5067930066,exact_bbl,False,2020-12-09
+2020,520370955,5068050199,5,2.0,5. Completed Construction,5068050200,apportionment_bbl,False,2020-12-15
+2020,520370964,5068050200,5,2.0,5. Completed Construction,5068050200,exact_bbl,False,2020-12-15
+2020,520370973,5068050201,5,2.0,5. Completed Construction,5068050200,apportionment_bbl,False,2020-12-15
+2020,520395545,5068170020,5,2.0,5. Completed Construction,5068170021,apportionment_bbl,False,2020-12-04
+2020,520282426,5068210001,5,2.0,5. Completed Construction,5068210001,exact_bbl,False,2020-08-13
+2020,520373499,5068210003,5,2.0,5. Completed Construction,5068210001,apportionment_bbl,False,2020-08-14
+2020,520254956,5068580008,5,2.0,3. Permitted for Construction,5068580008,exact_bbl,False,2020-12-28
+2020,520254947,5068580009,5,2.0,3. Permitted for Construction,5068580009,exact_bbl,False,2020-12-29
+2020,520254938,5068580010,5,2.0,3. Permitted for Construction,5068580010,exact_bbl,False,2020-12-29
+2020,520383399,5068750056,5,2.0,5. Completed Construction,5068750056,exact_bbl,False,2020-06-24
+2020,520383406,5068750058,5,2.0,5. Completed Construction,5068750056,apportionment_bbl,False,2020-06-24
+2020,520397106,5069130003,5,2.0,5. Completed Construction,5069130008,apportionment_bbl,False,2020-06-30
+2020,520397099,5069130005,5,1.0,5. Completed Construction,5069130008,apportionment_bbl,False,2020-06-30
+2020,520390611,5069140091,5,2.0,5. Completed Construction,5069140091,exact_bbl,False,2020-01-21
+2020,520390620,5069140093,5,2.0,5. Completed Construction,5069140091,apportionment_bbl,False,2020-01-21
+2020,520453063,5069930193,5,2.0,5. Completed Construction,5069930193,exact_bbl,False,2020-10-20
+2020,520453072,5069930195,5,2.0,5. Completed Construction,5069930193,apportionment_bbl,False,2020-10-20
+2020,520332854,5070790008,5,2.0,3. Permitted for Construction,5070790008,exact_bbl,False,2020-11-02
+2020,520251931,5070940003,5,2.0,5. Completed Construction,5070940003,exact_bbl,False,2020-07-27
+2020,520453928,5075660150,5,2.0,5. Completed Construction,5075660150,exact_bbl,False,2020-09-24
+2020,520290907,5075770048,5,2.0,5. Completed Construction,5075770048,exact_bbl,False,2020-02-03
+2020,520290916,5075770049,5,2.0,5. Completed Construction,5075770049,exact_bbl,False,2020-02-03
+2020,520290925,5075770050,5,2.0,5. Completed Construction,5075770050,exact_bbl,False,2020-02-03
+2020,520290961,5075770054,5,2.0,5. Completed Construction,5075770054,exact_bbl,False,2020-07-01
+2020,520291041,5075770061,5,2.0,5. Completed Construction,5075770061,exact_bbl,False,2020-07-01
+2020,520291050,5075770062,5,2.0,5. Completed Construction,5075770062,exact_bbl,False,2020-02-03
+2020,520365300,5077100212,5,2.0,5. Completed Construction,5077100213,apportionment_bbl,False,2020-06-15
+2020,520365293,5077100213,5,2.0,5. Completed Construction,5077100213,exact_bbl,False,2020-07-14
+2020,520393459,5077640040,5,2.0,5. Completed Construction,5077640040,exact_bbl,False,2020-07-24
+2020,520393486,5077640080,5,2.0,5. Completed Construction,5077640040,apportionment_bbl,False,2020-07-23
+2020,520393477,5077640082,5,2.0,5. Completed Construction,5077640040,apportionment_bbl,False,2020-07-24
+2020,520393468,5077640084,5,2.0,5. Completed Construction,5077640040,apportionment_bbl,False,2020-07-24
+2020,520355534,5077740022,5,1.0,5. Completed Construction,5077740022,exact_bbl,False,2020-09-15
+2020,520355543,5077740024,5,2.0,5. Completed Construction,5077740022,apportionment_bbl,False,2020-06-05
+2020,520355552,5077740026,5,1.0,5. Completed Construction,5077740022,apportionment_bbl,False,2020-06-05
+2020,520355561,5077740028,5,2.0,5. Completed Construction,5077740022,apportionment_bbl,False,2020-06-05
+2020,520355570,5077740030,5,2.0,5. Completed Construction,5077740033,apportionment_bbl,False,2020-06-05
+2020,520355589,5077740033,5,1.0,5. Completed Construction,5077740033,exact_bbl,False,2020-06-05
+2020,520355598,5077740036,5,2.0,5. Completed Construction,5077740033,apportionment_bbl,False,2020-06-03
+2020,520355605,5077740039,5,2.0,5. Completed Construction,5077740039,exact_bbl,False,2020-06-05
+2020,520355614,5077740041,5,2.0,5. Completed Construction,5077740041,exact_bbl,False,2020-06-05
+2020,520382531,5077920307,5,1.0,3. Permitted for Construction,5077920307,exact_bbl,False,2020-02-13
+2020,520359727,5079280077,5,2.0,5. Completed Construction,5079280077,exact_bbl,False,2020-02-11
+2020,520392922,5080250091,5,2.0,5. Completed Construction,5080250091,exact_bbl,False,2020-07-13
+2020,520392931,5080250093,5,2.0,5. Completed Construction,5080250093,exact_bbl,False,2020-07-13
+2021,540188447,5000167502,5,5.0,5. Completed Construction,5000160109,apportionment_bbl,False,2021-09-20
+2021,520286878,5000350090,5,1.0,5. Completed Construction,5000350090,exact_bbl,False,2021-10-28
+2021,520360582,5000780021,5,2.0,5. Completed Construction,5000780021,exact_bbl,False,2021-11-10
+2021,540190782,5001040013,5,2.0,5. Completed Construction,5001040013,exact_bbl,False,2021-03-22
+2021,520325256,5001120014,5,2.0,3. Permitted for Construction,5001120014,exact_bbl,False,2021-11-03
+2021,540196465,5001130001,5,1.0,5. Completed Construction,5001130001,exact_bbl,False,2021-05-10
+2021,540196456,5001130002,5,1.0,5. Completed Construction,5001130001,apportionment_bbl,False,2021-05-06
+2021,540179732,5001480039,5,2.0,5. Completed Construction,5001480039,exact_bbl,False,2021-11-15
+2021,540186948,5001550134,5,2.0,5. Completed Construction,5001550134,exact_bbl,False,2021-01-08
+2021,520395162,5001630061,5,2.0,3. Permitted for Construction,5001630059,apportionment_bbl,False,2021-02-22
+2021,520382826,5002230010,5,2.0,3. Permitted for Construction,5002230010,exact_bbl,False,2021-01-07
+2021,540179821,5002357501,5,6.0,5. Completed Construction,5002350058,apportionment_bbl,False,2021-03-11
+2021,540194546,5004830014,5,2.0,5. Completed Construction,5004830014,exact_bbl,False,2021-03-10
+2021,540194537,5004830015,5,2.0,5. Completed Construction,5004830014,apportionment_bbl,False,2021-03-09
+2021,S00489421,5006050072,5,1.0,5. Completed Construction,5006050070,apportionment_bbl,False,2021-06-09
+2021,520292282,5006160062,5,1.0,5. Completed Construction,5006160062,exact_bbl,False,2021-05-05
+2021,520292273,5006160063,5,2.0,5. Completed Construction,5006160062,apportionment_bbl,False,2021-05-05
+2021,520292264,5006160064,5,2.0,5. Completed Construction,5006160062,apportionment_bbl,False,2021-05-11
+2021,S00536299,5006240032,5,2.0,5. Completed Construction,5006240032,exact_bbl,False,2021-12-27
+2021,S00555755,5006240034,5,2.0,5. Completed Construction,5006240032,apportionment_bbl,False,2021-12-27
+2021,S00555753,5006240036,5,2.0,5. Completed Construction,5006240032,apportionment_bbl,False,2021-12-27
+2021,540185422,5006270007,5,2.0,5. Completed Construction,5006270007,exact_bbl,False,2021-07-23
+2021,540185431,5006270010,5,2.0,5. Completed Construction,5006270007,apportionment_bbl,False,2021-07-06
+2021,540193404,5006380011,5,2.0,5. Completed Construction,5006380011,exact_bbl,False,2021-05-03
+2021,540193413,5006380012,5,2.0,5. Completed Construction,5006380012,exact_bbl,False,2021-05-03
+2021,540193422,5006380013,5,2.0,5. Completed Construction,5006380013,exact_bbl,False,2021-07-15
+2021,540193495,5006380014,5,2.0,5. Completed Construction,5006380014,exact_bbl,False,2021-07-16
+2021,520364249,5006470073,5,1.0,5. Completed Construction,5006470073,exact_bbl,False,2021-08-05
+2021,520452377,5006840012,5,1.0,3. Permitted for Construction,5006840012,exact_bbl,False,2021-02-24
+2021,S00552789,5007010033,5,1.0,5. Completed Construction,5007010034,apportionment_bbl,False,2021-12-06
+2021,S00548131,5007010034,5,1.0,5. Completed Construction,5007010034,exact_bbl,False,2021-11-23
+2021,540195670,5007170023,5,1.0,5. Completed Construction,5007170023,exact_bbl,False,2021-04-15
+2021,540195723,5007170024,5,1.0,5. Completed Construction,5007170023,apportionment_bbl,False,2021-04-15
+2021,S00519363,5007260065,5,1.0,5. Completed Construction,5007260065,exact_bbl,False,2021-09-23
+2021,S00561988,5007260066,5,1.0,5. Completed Construction,5007260065,apportionment_bbl,False,2021-09-22
+2021,S00581424,5007270049,5,1.0,5. Completed Construction,5007270049,exact_bbl,False,2021-12-14
+2021,S00581805,5007270050,5,1.0,5. Completed Construction,5007270050,exact_bbl,False,2021-12-14
+2021,S00583116,5007270051,5,1.0,5. Completed Construction,5007270050,apportionment_bbl,False,2021-12-14
+2021,S00583303,5007270052,5,1.0,5. Completed Construction,5007270050,apportionment_bbl,False,2021-12-14
+2021,520451591,5007420001,5,2.0,5. Completed Construction,5007420001,exact_bbl,False,2021-01-21
+2021,520451608,5007420002,5,1.0,5. Completed Construction,5007420001,apportionment_bbl,False,2021-01-21
+2021,520451617,5007420003,5,1.0,5. Completed Construction,5007420001,apportionment_bbl,False,2021-01-21
+2021,520451626,5007420004,5,1.0,5. Completed Construction,5007420004,exact_bbl,False,2021-01-21
+2021,S00560568,5007680011,5,2.0,5. Completed Construction,5007680011,exact_bbl,False,2021-10-07
+2021,540187251,5008480009,5,1.0,5. Completed Construction,5008480009,exact_bbl,False,2021-06-09
+2021,540187260,5008480011,5,1.0,5. Completed Construction,5008480009,apportionment_bbl,False,2021-06-11
+2021,540187279,5008480013,5,1.0,5. Completed Construction,5008480009,apportionment_bbl,False,2021-06-09
+2021,540187288,5008480015,5,1.0,5. Completed Construction,5008480009,apportionment_bbl,False,2021-06-09
+2021,540187297,5008480017,5,1.0,5. Completed Construction,5008480009,apportionment_bbl,False,2021-06-09
+2021,540187304,5008480019,5,1.0,5. Completed Construction,5008480009,apportionment_bbl,False,2021-06-09
+2021,540187313,5008480021,5,1.0,5. Completed Construction,5008480009,apportionment_bbl,False,2021-06-09
+2021,540187322,5008480023,5,1.0,5. Completed Construction,5008480009,apportionment_bbl,False,2021-06-09
+2021,540187331,5008480025,5,1.0,5. Completed Construction,5008480009,apportionment_bbl,False,2021-06-09
+2021,540187340,5008480027,5,1.0,5. Completed Construction,5008480009,apportionment_bbl,False,2021-06-11
+2021,540187359,5008480060,5,1.0,5. Completed Construction,5008480009,apportionment_bbl,False,2021-05-03
+2021,540187368,5008480062,5,1.0,5. Completed Construction,5008480009,apportionment_bbl,False,2021-05-03
+2021,540187377,5008480064,5,1.0,5. Completed Construction,5008480009,apportionment_bbl,False,2021-06-09
+2021,540187386,5008480066,5,1.0,5. Completed Construction,5008480009,apportionment_bbl,False,2021-06-11
+2021,540187395,5008480068,5,1.0,5. Completed Construction,5008480009,apportionment_bbl,False,2021-07-13
+2021,540187402,5008480070,5,1.0,5. Completed Construction,5008480009,apportionment_bbl,False,2021-07-13
+2021,540187411,5008480072,5,1.0,5. Completed Construction,5008480009,apportionment_bbl,False,2021-07-20
+2021,540187420,5008480074,5,1.0,5. Completed Construction,5008480009,apportionment_bbl,False,2021-05-03
+2021,540187439,5008480076,5,1.0,5. Completed Construction,5008480009,apportionment_bbl,False,2021-05-04
+2021,540191282,5008940307,5,1.0,5. Completed Construction,5008940307,exact_bbl,False,2021-01-22
+2021,S00554351,5011260060,5,2.0,5. Completed Construction,5011260061,apportionment_bbl,False,2021-11-24
+2021,540197687,5011590033,5,2.0,5. Completed Construction,5011590033,exact_bbl,False,2021-04-23
+2021,S00605942,5012120085,5,2.0,5. Completed Construction,5012120084,apportionment_bbl,False,2021-11-24
+2021,S00513568,5012120094,5,2.0,5. Completed Construction,5012120094,exact_bbl,False,2021-07-15
+2021,S00521544,5012360051,5,1.0,5. Completed Construction,5012360051,exact_bbl,False,2021-11-23
+2021,540197213,5012540070,5,2.0,5. Completed Construction,5012540070,exact_bbl,False,2021-09-16
+2021,520325274,5012610068,5,2.0,5. Completed Construction,5012610068,exact_bbl,False,2021-11-22
+2021,520325292,5012610069,5,2.0,5. Completed Construction,5012610069,exact_bbl,False,2021-11-22
+2021,520325283,5012610070,5,2.0,5. Completed Construction,5012610070,exact_bbl,False,2021-11-22
+2021,S00534080,5014980015,5,2.0,5. Completed Construction,5014980015,exact_bbl,False,2021-10-04
+2021,S00534081,5014980016,5,2.0,5. Completed Construction,5014980015,apportionment_bbl,False,2021-10-04
+2021,S00532715,5014980018,5,2.0,5. Completed Construction,5014980015,apportionment_bbl,False,2021-08-11
+2021,S00532713,5014980019,5,2.0,5. Completed Construction,5014980020,apportionment_bbl,False,2021-08-11
+2021,540197393,5015970026,5,2.0,3. Permitted for Construction,5015970026,exact_bbl,False,2021-05-10
+2021,S00495472,5019850106,5,1.0,5. Completed Construction,5019850106,exact_bbl,False,2021-07-08
+2021,S00495477,5019850108,5,1.0,5. Completed Construction,5019850106,apportionment_bbl,False,2021-06-23
+2021,540196376,5019910006,5,2.0,5. Completed Construction,5019910006,exact_bbl,False,2021-08-16
+2021,540196312,5019910007,5,1.0,5. Completed Construction,5019910007,exact_bbl,False,2021-07-06
+2021,540196321,5019910008,5,1.0,5. Completed Construction,5019910008,exact_bbl,False,2021-07-06
+2021,540196330,5019910013,5,1.0,5. Completed Construction,5019910013,exact_bbl,False,2021-10-12
+2021,540196349,5019910014,5,1.0,3. Permitted for Construction,5019910014,exact_bbl,False,2021-10-08
+2021,S00590621,5021450150,5,2.0,5. Completed Construction,5021450150,exact_bbl,False,2021-11-22
+2021,S00590620,5021450152,5,2.0,5. Completed Construction,5021450152,exact_bbl,False,2021-11-22
+2021,S00590619,5021450154,5,2.0,5. Completed Construction,5021450154,exact_bbl,False,2021-11-22
+2021,S00590618,5021450156,5,2.0,5. Completed Construction,5021450156,exact_bbl,False,2021-11-29
+2021,540192833,5022230011,5,2.0,5. Completed Construction,5022230011,exact_bbl,False,2021-03-23
+2021,540192959,5022230013,5,2.0,5. Completed Construction,5022230011,apportionment_bbl,False,2021-03-19
+2021,S00540237,5027710019,5,2.0,5. Completed Construction,5027710022,apportionment_bbl,False,2021-10-13
+2021,540197785,5028460116,5,2.0,5. Completed Construction,5028460054,apportionment_bbl,False,2021-06-25
+2021,520385823,5028460245,5,1.0,5. Completed Construction,5028460314,apportionment_bbl,False,2021-06-09
+2021,520385832,5028460246,5,1.0,5. Completed Construction,5028460314,apportionment_bbl,False,2021-06-09
+2021,520385814,5028460314,5,1.0,5. Completed Construction,5028460314,exact_bbl,False,2021-06-09
+2021,S00489552,5028510016,5,1.0,5. Completed Construction,5028510016,exact_bbl,False,2021-09-16
+2021,S00489554,5028510017,5,1.0,5. Completed Construction,5028510016,apportionment_bbl,False,2021-09-16
+2021,540197446,5028570043,5,2.0,5. Completed Construction,5028570043,exact_bbl,False,2021-06-04
+2021,540197455,5028570044,5,2.0,5. Completed Construction,5028570043,apportionment_bbl,False,2021-06-04
+2021,520323542,5028580024,5,1.0,5. Completed Construction,5028580024,exact_bbl,False,2021-01-06
+2021,520339722,5028880012,5,1.0,5. Completed Construction,5028880012,exact_bbl,False,2021-04-13
+2021,S00491328,5029710008,5,1.0,5. Completed Construction,5029710008,exact_bbl,False,2021-08-24
+2021,S00491313,5029710012,5,1.0,5. Completed Construction,5029710013,apportionment_bbl,False,2021-08-24
+2021,S00491304,5029710013,5,2.0,5. Completed Construction,5029710013,exact_bbl,False,2021-08-24
+2021,520366247,5029740004,5,2.0,5. Completed Construction,5029740004,exact_bbl,False,2021-09-28
+2021,520366238,5029740007,5,2.0,5. Completed Construction,5029740007,exact_bbl,False,2021-09-28
+2021,540197124,5029900014,5,1.0,5. Completed Construction,5029900014,exact_bbl,False,2021-04-02
+2021,540197080,5029900015,5,1.0,5. Completed Construction,5029900014,apportionment_bbl,False,2021-04-02
+2021,540194412,5030660093,5,1.0,5. Completed Construction,5030660093,exact_bbl,False,2021-08-09
+2021,S00507439,5031060016,5,1.0,5. Completed Construction,5031060016,exact_bbl,False,2021-08-18
+2021,S00507409,5031060018,5,1.0,5. Completed Construction,5031060016,apportionment_bbl,False,2021-08-18
+2021,520383086,5032510001,5,2.0,5. Completed Construction,5032510001,exact_bbl,False,2021-01-29
+2021,520383077,5032510004,5,2.0,5. Completed Construction,5032510004,exact_bbl,False,2021-01-29
+2021,540186724,5032760041,5,2.0,5. Completed Construction,5032760041,exact_bbl,False,2021-03-04
+2021,S00542227,5032930028,5,2.0,5. Completed Construction,5032930028,exact_bbl,False,2021-09-27
+2021,S00542237,5032930030,5,2.0,5. Completed Construction,5032930028,apportionment_bbl,False,2021-09-28
+2021,S00493416,5033000084,5,2.0,5. Completed Construction,5033000084,exact_bbl,False,2021-07-01
+2021,S00490062,5033000086,5,2.0,5. Completed Construction,5033000084,apportionment_bbl,False,2021-07-02
+2021,540192272,5033320039,5,2.0,5. Completed Construction,5033320039,exact_bbl,False,2021-02-01
+2021,S00518592,5033370042,5,2.0,5. Completed Construction,5033370042,exact_bbl,False,2021-07-20
+2021,540187885,5033370045,5,1.0,5. Completed Construction,5033370045,exact_bbl,False,2021-04-28
+2021,540184094,5033430058,5,2.0,5. Completed Construction,5033430058,exact_bbl,False,2021-04-30
+2021,540184067,5033430059,5,1.0,5. Completed Construction,5033430058,apportionment_bbl,False,2021-04-27
+2021,540183987,5033430060,5,2.0,5. Completed Construction,5033430058,apportionment_bbl,False,2021-05-04
+2021,540194421,5033590038,5,1.0,5. Completed Construction,5033590038,exact_bbl,False,2021-08-31
+2021,S00490035,5033780110,5,1.0,5. Completed Construction,5033780112,apportionment_bbl,False,2021-09-07
+2021,S00491499,5033780111,5,1.0,5. Completed Construction,5033780112,apportionment_bbl,False,2021-09-07
+2021,S00491503,5033780112,5,1.0,5. Completed Construction,5033780112,exact_bbl,False,2021-09-07
+2021,S00491506,5033780113,5,1.0,5. Completed Construction,5033780112,apportionment_bbl,False,2021-09-07
+2021,520451984,5034100026,5,1.0,5. Completed Construction,5034100026,exact_bbl,False,2021-04-14
+2021,520338616,5034170170,5,2.0,5. Completed Construction,5034170170,exact_bbl,False,2021-12-01
+2021,540181159,5034180032,5,2.0,3. Permitted for Construction,5034180032,exact_bbl,False,2021-04-14
+2021,540185075,5034180033,5,2.0,3. Permitted for Construction,5034180001,apportionment_bbl,False,2021-04-14
+2021,S00509991,5035710062,5,2.0,5. Completed Construction,5035710062,exact_bbl,False,2021-09-22
+2021,S00509994,5035710063,5,1.0,5. Completed Construction,5035710062,apportionment_bbl,False,2021-09-22
+2021,520315882,5036790008,5,1.0,5. Completed Construction,5036790008,exact_bbl,False,2021-08-31
+2021,520315873,5036790010,5,1.0,5. Completed Construction,5036790010,exact_bbl,False,2021-08-31
+2021,520315864,5036790011,5,1.0,5. Completed Construction,5036790011,exact_bbl,False,2021-08-31
+2021,520310985,5036790107,5,1.0,5. Completed Construction,5036790008,apportionment_bbl,False,2021-08-31
+2021,540192245,5037990011,5,1.0,5. Completed Construction,5037990013,apportionment_bbl,False,2021-03-25
+2021,540192227,5037990013,5,1.0,5. Completed Construction,5037990013,exact_bbl,False,2021-03-25
+2021,540191488,5037990025,5,2.0,5. Completed Construction,5037990025,exact_bbl,False,2021-06-28
+2021,510113048,5037990127,5,2.0,5. Completed Construction,5037990127,exact_bbl,False,2021-10-01
+2021,540185529,5038890032,5,1.0,5. Completed Construction,5038890032,exact_bbl,False,2021-01-05
+2021,S00517260,5040370010,5,2.0,5. Completed Construction,5040370013,apportionment_bbl,False,2021-08-20
+2021,S00517271,5040370013,5,2.0,5. Completed Construction,5040370013,exact_bbl,False,2021-08-20
+2021,510028140,5040500047,5,1.0,3. Permitted for Construction,5040500047,exact_bbl,False,2021-04-15
+2021,510028159,5040500049,5,1.0,3. Permitted for Construction,5040500049,exact_bbl,False,2021-04-22
+2021,540186403,5040640017,5,2.0,5. Completed Construction,5040640017,exact_bbl,False,2021-04-16
+2021,540186396,5040640018,5,1.0,5. Completed Construction,5040640017,apportionment_bbl,False,2021-04-16
+2021,540196232,5042210026,5,2.0,5. Completed Construction,5042210029,apportionment_bbl,False,2021-03-25
+2021,540196214,5042210028,5,2.0,5. Completed Construction,5042210029,apportionment_bbl,False,2021-03-25
+2021,540196205,5042210029,5,2.0,5. Completed Construction,5042210029,exact_bbl,False,2021-03-25
+2021,540196198,5042210030,5,2.0,5. Completed Construction,5042210029,apportionment_bbl,False,2021-03-25
+2021,S00479227,5043020077,5,2.0,3. Permitted for Construction,5043020077,exact_bbl,False,2021-11-10
+2021,540190023,5043370022,5,2.0,5. Completed Construction,5043370022,exact_bbl,False,2021-01-08
+2021,S00564687,5044100010,5,1.0,5. Completed Construction,5044100017,apportionment_bbl,False,2021-11-03
+2021,S00564693,5044100013,5,1.0,5. Completed Construction,5044100017,apportionment_bbl,False,2021-11-17
+2021,S00564701,5044100017,5,1.0,5. Completed Construction,5044100017,exact_bbl,False,2021-11-17
+2021,520357578,5046330291,5,21.0,5. Completed Construction,5046330291,exact_bbl,False,2021-11-09
+2021,S00608982,5046890008,5,2.0,5. Completed Construction,5046890008,exact_bbl,False,2021-12-09
+2021,540182390,5050160055,5,1.0,5. Completed Construction,5050160056,apportionment_bbl,False,2021-03-04
+2021,540182407,5050160056,5,1.0,5. Completed Construction,5050160056,exact_bbl,False,2021-03-04
+2021,540182416,5050160057,5,1.0,5. Completed Construction,5050160056,apportionment_bbl,False,2021-03-04
+2021,540182425,5050160059,5,1.0,5. Completed Construction,5050160056,apportionment_bbl,False,2021-03-04
+2021,520368432,5050900021,5,2.0,5. Completed Construction,5050900022,apportionment_bbl,False,2021-02-17
+2021,520368441,5050900022,5,2.0,5. Completed Construction,5050900022,exact_bbl,False,2021-02-17
+2021,520368450,5050900023,5,2.0,5. Completed Construction,5050900025,apportionment_bbl,False,2021-02-17
+2021,520368469,5050900024,5,2.0,5. Completed Construction,5050900025,apportionment_bbl,False,2021-02-17
+2021,520368478,5050900025,5,2.0,5. Completed Construction,5050900025,exact_bbl,False,2021-02-17
+2021,S00521035,5050970012,5,1.0,5. Completed Construction,5050970012,exact_bbl,False,2021-09-21
+2021,S00487213,5050970013,5,1.0,5. Completed Construction,5050970012,apportionment_bbl,False,2021-09-22
+2021,S00521624,5050970014,5,1.0,5. Completed Construction,5050970012,apportionment_bbl,False,2021-09-21
+2021,S00521744,5050970015,5,1.0,5. Completed Construction,5050970012,apportionment_bbl,False,2021-09-21
+2021,S00525956,5051190058,5,2.0,5. Completed Construction,5051190058,exact_bbl,False,2021-09-17
+2021,S00523665,5051190158,5,2.0,5. Completed Construction,5051190058,apportionment_bbl,False,2021-09-17
+2021,S00596262,5052280056,5,2.0,5. Completed Construction,5052280056,exact_bbl,False,2021-12-15
+2021,540189801,5052830069,5,2.0,5. Completed Construction,5052830069,exact_bbl,False,2021-01-08
+2021,540195956,5052940058,5,2.0,5. Completed Construction,5052940058,exact_bbl,False,2021-11-01
+2021,S00516741,5053210034,5,2.0,5. Completed Construction,5053210034,exact_bbl,False,2021-10-07
+2021,S00517678,5053210037,5,2.0,5. Completed Construction,5053210037,exact_bbl,False,2021-10-05
+2021,S00583931,5054440087,5,1.0,5. Completed Construction,5054440088,apportionment_bbl,False,2021-11-17
+2021,S00583258,5054440088,5,1.0,5. Completed Construction,5054440088,exact_bbl,False,2021-12-01
+2021,540194984,5055120037,5,2.0,5. Completed Construction,5055120001,apportionment_bbl,False,2021-06-11
+2021,540195992,5055850006,5,1.0,5. Completed Construction,5055850006,exact_bbl,False,2021-05-24
+2021,540195974,5055850007,5,2.0,5. Completed Construction,5055850006,apportionment_bbl,False,2021-05-26
+2021,S00515397,5056940036,5,2.0,5. Completed Construction,5056940036,exact_bbl,False,2021-09-21
+2021,S00515396,5056940038,5,2.0,5. Completed Construction,5056940036,apportionment_bbl,False,2021-09-21
+2021,540196759,5060140014,5,2.0,5. Completed Construction,5060140014,exact_bbl,False,2021-12-14
+2021,540196740,5060140015,5,2.0,5. Completed Construction,5060140014,apportionment_bbl,False,2021-12-14
+2021,540196731,5060140016,5,2.0,5. Completed Construction,5060140014,apportionment_bbl,False,2021-12-14
+2021,S00580407,5060140069,5,2.0,5. Completed Construction,5060140024,apportionment_bbl,False,2021-09-29
+2021,540195732,5060140074,5,2.0,5. Completed Construction,5060140076,apportionment_bbl,False,2021-04-30
+2021,540195750,5060140075,5,2.0,5. Completed Construction,5060140076,apportionment_bbl,False,2021-04-30
+2021,540195741,5060140076,5,2.0,5. Completed Construction,5060140076,exact_bbl,False,2021-04-30
+2021,540191610,5060160051,5,2.0,5. Completed Construction,5060160051,exact_bbl,False,2021-03-25
+2021,540197419,5062350001,5,2.0,5. Completed Construction,5062350001,exact_bbl,False,2021-05-20
+2021,540186546,5062380068,5,2.0,5. Completed Construction,5062380068,exact_bbl,False,2021-01-05
+2021,540186494,5062380072,5,2.0,5. Completed Construction,5062380068,apportionment_bbl,False,2021-01-07
+2021,S00514943,5063160001,5,2.0,5. Completed Construction,5063160001,exact_bbl,False,2021-11-08
+2021,S00514872,5063160002,5,2.0,5. Completed Construction,5063160001,apportionment_bbl,False,2021-11-05
+2021,540197730,5063210120,5,2.0,5. Completed Construction,5063210121,apportionment_bbl,False,2021-09-01
+2021,540197721,5063210121,5,2.0,5. Completed Construction,5063210121,exact_bbl,False,2021-09-07
+2021,S00563209,5063400063,5,2.0,5. Completed Construction,5063400063,exact_bbl,False,2021-10-01
+2021,S00508417,5064610043,5,1.0,5. Completed Construction,5064610043,exact_bbl,False,2021-12-28
+2021,540191692,5065170070,5,2.0,5. Completed Construction,5065170070,exact_bbl,False,2021-02-25
+2021,540191665,5065170072,5,2.0,5. Completed Construction,5065170072,exact_bbl,False,2021-02-24
+2021,540182327,5065700022,5,2.0,5. Completed Construction,5065700022,exact_bbl,False,2021-01-08
+2021,540192389,5065860001,5,2.0,5. Completed Construction,5065860001,exact_bbl,False,2021-05-26
+2021,540192370,5065860044,5,2.0,5. Completed Construction,5065860001,apportionment_bbl,False,2021-05-26
+2021,520357845,5066770027,5,2.0,5. Completed Construction,5066770027,exact_bbl,False,2021-05-25
+2021,520357854,5066770029,5,2.0,5. Completed Construction,5066770027,apportionment_bbl,False,2021-05-25
+2021,520357863,5066770030,5,2.0,5. Completed Construction,5066770030,exact_bbl,False,2021-05-25
+2021,520357872,5066770034,5,2.0,5. Completed Construction,5066770030,apportionment_bbl,False,2021-05-25
+2021,520357881,5066770036,5,2.0,5. Completed Construction,5066770039,apportionment_bbl,False,2021-05-25
+2021,520357890,5066770039,5,2.0,5. Completed Construction,5066770039,exact_bbl,False,2021-05-25
+2021,520357907,5066770042,5,2.0,5. Completed Construction,5066770042,exact_bbl,False,2021-05-25
+2021,540196580,5066940244,5,2.0,5. Completed Construction,5066940244,exact_bbl,False,2021-06-01
+2021,540194305,5067290048,5,1.0,5. Completed Construction,5067290048,exact_bbl,False,2021-07-01
+2021,520395554,5068170021,5,2.0,5. Completed Construction,5068170021,exact_bbl,False,2021-01-13
+2021,S00559281,5068340040,5,1.0,5. Completed Construction,5068340040,exact_bbl,False,2021-08-24
+2021,S00599572,5068340042,5,1.0,5. Completed Construction,5068340040,apportionment_bbl,False,2021-11-08
+2021,540188722,5068850010,5,2.0,5. Completed Construction,5068850010,exact_bbl,False,2021-02-25
+2021,S00524084,5068910048,5,1.0,3. Permitted for Construction,5068910048,exact_bbl,False,2021-12-07
+2021,540196624,5068920059,5,2.0,5. Completed Construction,5068920025,apportionment_bbl,False,2021-11-26
+2021,540192879,5068940010,5,1.0,5. Completed Construction,5068940012,apportionment_bbl,False,2021-04-21
+2021,540192860,5068940012,5,1.0,5. Completed Construction,5068940012,exact_bbl,False,2021-04-21
+2021,540188697,5068950050,5,1.0,5. Completed Construction,5068950007,apportionment_bbl,False,2021-06-28
+2021,540196615,5069130008,5,2.0,5. Completed Construction,5069130008,exact_bbl,False,2021-05-28
+2021,540195395,5069180071,5,2.0,5. Completed Construction,5069180071,exact_bbl,False,2021-07-30
+2021,540195402,5069180074,5,2.0,5. Completed Construction,5069180074,exact_bbl,False,2021-08-02
+2021,540182586,5069190060,5,2.0,5. Completed Construction,5069190060,exact_bbl,False,2021-04-26
+2021,540182559,5069190061,5,2.0,5. Completed Construction,5069190061,exact_bbl,False,2021-04-06
+2021,S00481322,5069470017,5,2.0,5. Completed Construction,5069470017,exact_bbl,False,2021-08-31
+2021,520399694,5069750120,5,2.0,5. Completed Construction,5069750119,apportionment_bbl,False,2021-07-13
+2021,520259826,5070940001,5,2.0,5. Completed Construction,5070940001,exact_bbl,False,2021-04-13
+2021,540185798,5070940144,5,1.0,3. Permitted for Construction,5070940144,exact_bbl,False,2021-06-28
+2021,540185789,5070940145,5,1.0,3. Permitted for Construction,5070940145,exact_bbl,False,2021-06-28
+2021,540185770,5070940146,5,1.0,5. Completed Construction,5070940146,exact_bbl,False,2021-06-28
+2021,540185761,5070940147,5,1.0,5. Completed Construction,5070940147,exact_bbl,False,2021-06-28
+2021,540185752,5070940148,5,1.0,5. Completed Construction,5070940148,exact_bbl,False,2021-06-28
+2021,540185734,5070940149,5,1.0,5. Completed Construction,5070940149,exact_bbl,False,2021-06-28
+2021,540185681,5070940150,5,1.0,5. Completed Construction,5070940150,exact_bbl,False,2021-06-28
+2021,540185672,5070940151,5,1.0,5. Completed Construction,5070940151,exact_bbl,False,2021-06-28
+2021,540185609,5070940152,5,1.0,5. Completed Construction,5070940152,exact_bbl,False,2021-06-28
+2021,540185592,5070940153,5,1.0,5. Completed Construction,5070940153,exact_bbl,False,2021-06-30
+2021,540185583,5070940154,5,1.0,5. Completed Construction,5070940154,exact_bbl,False,2021-06-28
+2021,540185565,5070940155,5,1.0,5. Completed Construction,5070940155,exact_bbl,False,2021-06-29
+2021,540187634,5074950041,5,2.0,5. Completed Construction,5074950041,exact_bbl,False,2021-01-12
+2021,540187616,5074950042,5,2.0,5. Completed Construction,5074950042,exact_bbl,False,2021-01-12
+2021,540187661,5074950043,5,2.0,5. Completed Construction,5074950043,exact_bbl,False,2021-01-13
+2021,540187652,5074950044,5,2.0,5. Completed Construction,5074950044,exact_bbl,False,2021-01-12
+2021,520397990,5075720084,5,1.0,5. Completed Construction,5075720084,exact_bbl,False,2021-11-02
+2021,S00487063,5075770089,5,2.0,5. Completed Construction,5075770086,apportionment_bbl,False,2021-06-28
+2021,510115867,5077100315,5,1.0,3. Permitted for Construction,5077100315,exact_bbl,False,2021-08-18
+2021,520392655,5078540084,5,1.0,5. Completed Construction,5078540084,exact_bbl,False,2021-06-21
+2021,520392664,5078540087,5,1.0,5. Completed Construction,5078540084,apportionment_bbl,False,2021-06-21
+2021,520452019,5078580105,5,2.0,5. Completed Construction,5078580105,exact_bbl,False,2021-05-11
+2021,520325791,5078660039,5,2.0,5. Completed Construction,5078660039,exact_bbl,False,2021-09-30
+2021,540196447,5078840001,5,2.0,5. Completed Construction,5078840001,exact_bbl,False,2021-04-27
+2021,520382684,5078850078,5,2.0,5. Completed Construction,5078850078,exact_bbl,False,2021-06-25
+2021,520384085,5078850079,5,2.0,5. Completed Construction,5078850079,exact_bbl,False,2021-06-28
+2021,540192646,5078860084,5,1.0,5. Completed Construction,5078860084,exact_bbl,False,2021-01-22
+2021,540192637,5078860086,5,1.0,5. Completed Construction,5078860084,apportionment_bbl,False,2021-01-22
+2021,S00509020,5078930007,5,1.0,5. Completed Construction,5078930007,exact_bbl,False,2021-09-13
+2021,540188036,5079120006,5,1.0,3. Permitted for Construction,5079120006,exact_bbl,False,2021-12-17
+2021,540197384,5080050220,5,1.0,5. Completed Construction,5080050220,exact_bbl,False,2021-06-09
+2023,S00656970,5000350118,5,2.0,5. Completed Construction,5000350118,exact_bbl,False,2023-04-13
+2023,S08013765,5001020094,5,1.0,5. Completed Construction,5001020094,exact_bbl,False,2023-06-24
+2023,520357756,5001230010,5,2.0,5. Completed Construction,5001230010,exact_bbl,False,2023-05-22
+2023,520200684,5001230077,5,2.0,3. Permitted for Construction,5001230077,exact_bbl,False,2023-05-18
+2023,520200693,5001230079,5,1.0,5. Completed Construction,5001230079,exact_bbl,False,2023-05-18
+2023,S00823484,5001620026,5,2.0,5. Completed Construction,5001620027,apportionment_bbl,False,2023-06-13
+2023,S00823488,5001620027,5,2.0,5. Completed Construction,5001620027,exact_bbl,False,2023-06-13
+2023,S00840744,5001620028,5,2.0,5. Completed Construction,5001620029,apportionment_bbl,False,2023-06-13
+2023,S08012959,5001620029,5,2.0,5. Completed Construction,5001620029,exact_bbl,False,2023-06-13
+2023,540194430,5001980085,5,2.0,3. Permitted for Construction,5001980085,exact_bbl,False,2023-05-31
+2023,S00848349,5001990069,5,2.0,5. Completed Construction,5001990070,apportionment_bbl,False,2023-05-10
+2023,S00848351,5001990070,5,2.0,5. Completed Construction,5001990070,exact_bbl,False,2023-05-10
+2023,S00848356,5001990071,5,2.0,5. Completed Construction,5001990070,apportionment_bbl,False,2023-05-24
+2023,S00616659,5002230032,5,2.0,5. Completed Construction,5002230032,exact_bbl,False,2023-04-28
+2023,S00616654,5002230033,5,2.0,5. Completed Construction,5002230032,apportionment_bbl,False,2023-04-28
+2023,S00853856,5003770424,5,2.0,5. Completed Construction,5003770424,exact_bbl,False,2023-08-08
+2023,S08020275,5004050015,5,2.0,5. Completed Construction,5004050015,exact_bbl,False,2023-03-29
+2023,S08020263,5004050016,5,2.0,5. Completed Construction,5004050015,apportionment_bbl,False,2023-03-29
+2023,S00723205,5004570094,5,2.0,5. Completed Construction,5004570094,exact_bbl,False,2023-08-30
+2023,S00701901,5005040014,5,1.0,5. Completed Construction,5005040014,exact_bbl,False,2023-11-20
+2023,S00702088,5005040015,5,1.0,5. Completed Construction,5005040014,apportionment_bbl,False,2023-12-19
+2023,S00702057,5005040016,5,1.0,3. Permitted for Construction,5005040014,apportionment_bbl,False,2023-11-27
+2023,S00702039,5005040017,5,1.0,5. Completed Construction,5005040014,apportionment_bbl,False,2023-11-20
+2023,S00713427,5005360045,5,1.0,3. Permitted for Construction,5005360047,apportionment_bbl,False,2023-07-29
+2023,S00689032,5005360047,5,2.0,3. Permitted for Construction,5005360047,exact_bbl,False,2023-07-29
+2023,520383549,5006030057,5,1.0,5. Completed Construction,5006030057,exact_bbl,False,2023-07-10
+2023,520383558,5006030063,5,1.0,5. Completed Construction,5006030063,exact_bbl,False,2023-07-10
+2023,S00605375,5006220140,5,2.0,5. Completed Construction,5006220140,exact_bbl,False,2023-11-22
+2023,S08002302,5006240054,5,1.0,5. Completed Construction,5006240054,exact_bbl,False,2023-01-30
+2023,S08002375,5006240055,5,1.0,5. Completed Construction,5006240055,exact_bbl,False,2023-01-30
+2023,S00904940,5006260033,5,2.0,5. Completed Construction,5006260035,apportionment_bbl,False,2023-11-29
+2023,S00904941,5006260035,5,2.0,5. Completed Construction,5006260035,exact_bbl,False,2023-11-29
+2023,S00733722,5007210069,5,1.0,5. Completed Construction,5007210069,exact_bbl,False,2023-08-29
+2023,S00733721,5007210071,5,2.0,5. Completed Construction,5007210071,exact_bbl,False,2023-08-28
+2023,S00904802,5007290037,5,1.0,5. Completed Construction,5007290038,apportionment_bbl,False,2023-12-11
+2023,S00904801,5007290038,5,1.0,5. Completed Construction,5007290038,exact_bbl,False,2023-12-11
+2023,S00879623,5007400056,5,1.0,5. Completed Construction,5007400056,exact_bbl,False,2023-09-22
+2023,S00879622,5007400057,5,1.0,5. Completed Construction,5007400056,apportionment_bbl,False,2023-09-22
+2023,S00879620,5007400058,5,1.0,5. Completed Construction,5007400056,apportionment_bbl,False,2023-09-22
+2023,S00879617,5007400059,5,1.0,5. Completed Construction,5007400056,apportionment_bbl,False,2023-09-22
+2023,520264785,5008640484,5,1.0,3. Permitted for Construction,5008640484,exact_bbl,False,2023-10-20
+2023,S00790886,5008820195,5,1.0,3. Permitted for Construction,5008820195,exact_bbl,False,2023-04-18
+2023,S08029762,5008940113,5,1.0,3. Permitted for Construction,5008940113,exact_bbl,False,2023-09-25
+2023,S00832536,5008940318,5,1.0,5. Completed Construction,5008940318,exact_bbl,False,2023-09-07
+2023,S00881520,5009460030,5,1.0,5. Completed Construction,5009460032,apportionment_bbl,False,2023-07-24
+2023,S00881521,5009460032,5,1.0,5. Completed Construction,5009460032,exact_bbl,False,2023-07-24
+2023,S00793389,5010390107,5,2.0,5. Completed Construction,5010390107,exact_bbl,False,2023-10-12
+2023,520360546,5011210074,5,1.0,3. Permitted for Construction,5011210074,exact_bbl,False,2023-08-15
+2023,S00871652,5011310077,5,1.0,5. Completed Construction,5011310077,exact_bbl,False,2023-07-17
+2023,S00871651,5011310078,5,1.0,5. Completed Construction,5011310077,apportionment_bbl,False,2023-07-17
+2023,S00871645,5011310079,5,1.0,5. Completed Construction,5011310077,apportionment_bbl,False,2023-07-17
+2023,S00834904,5011440047,5,2.0,5. Completed Construction,5011440046,apportionment_bbl,False,2023-11-20
+2023,S00557718,5011550008,5,2.0,5. Completed Construction,5011550008,exact_bbl,False,2023-05-04
+2023,S08022575,5011600038,5,1.0,5. Completed Construction,5011600039,apportionment_bbl,False,2023-04-20
+2023,S08022595,5011600039,5,1.0,5. Completed Construction,5011600039,exact_bbl,False,2023-04-20
+2023,S00785845,5011860068,5,2.0,5. Completed Construction,5011860068,exact_bbl,False,2023-04-10
+2023,S00786300,5011860070,5,2.0,5. Completed Construction,5011860068,apportionment_bbl,False,2023-04-10
+2023,S08025981,5011920058,5,2.0,5. Completed Construction,5011920058,exact_bbl,False,2023-07-31
+2023,S08030435,5011920059,5,2.0,5. Completed Construction,5011920058,apportionment_bbl,False,2023-07-19
+2023,S08030436,5011920060,5,2.0,5. Completed Construction,5011920060,exact_bbl,False,2023-07-19
+2023,S08025980,5011920061,5,2.0,5. Completed Construction,5011920060,apportionment_bbl,False,2023-07-20
+2023,S08025979,5011920062,5,1.0,5. Completed Construction,5011920060,apportionment_bbl,False,2023-07-21
+2023,540194038,5012250032,5,2.0,5. Completed Construction,5012250032,exact_bbl,False,2023-01-12
+2023,S00807591,5014350001,5,2.0,5. Completed Construction,5014350001,exact_bbl,False,2023-02-27
+2023,S00807494,5014350003,5,2.0,5. Completed Construction,5014350001,apportionment_bbl,False,2023-02-24
+2023,S08038357,5014660012,5,1.0,5. Completed Construction,5014660012,exact_bbl,False,2023-02-03
+2023,S00792871,5014780185,5,2.0,5. Completed Construction,5014780185,exact_bbl,False,2023-02-01
+2023,S00792870,5014780186,5,2.0,5. Completed Construction,5014780185,apportionment_bbl,False,2023-02-01
+2023,S00927266,5014940029,5,1.0,3. Permitted for Construction,,unmatched,False,2023-08-31
+2023,S00838250,5014980018,5,2.0,3. Permitted for Construction,5014980018,exact_bbl,False,2023-03-04
+2023,S00852426,5014980018,5,5.0,5. Completed Construction,5014980018,exact_bbl,False,2023-03-30
+2023,510115876,5019650049,5,24.0,3. Permitted for Construction,5019650049,exact_bbl,False,2023-12-28
+2023,S00684098,5021580039,5,2.0,5. Completed Construction,5021580039,exact_bbl,False,2023-11-09
+2023,S00700278,5021580040,5,2.0,5. Completed Construction,5021580040,exact_bbl,False,2023-06-23
+2023,S00896940,5022610001,5,2.0,5. Completed Construction,5022610001,exact_bbl,False,2023-12-13
+2023,S00896943,5022610002,5,2.0,5. Completed Construction,5022610001,apportionment_bbl,False,2023-12-12
+2023,S00896946,5022610004,5,2.0,5. Completed Construction,5022610004,exact_bbl,False,2023-12-14
+2023,540188063,5022760019,5,1.0,3. Permitted for Construction,5022760019,exact_bbl,False,2023-07-21
+2023,540188072,5022760021,5,1.0,3. Permitted for Construction,5022760021,exact_bbl,False,2023-07-18
+2023,S00866083,5022760046,5,1.0,3. Permitted for Construction,5022760046,exact_bbl,False,2023-12-04
+2023,S00786911,5022800051,5,1.0,5. Completed Construction,5022800051,exact_bbl,False,2023-12-05
+2023,S00786750,5022800057,5,1.0,5. Completed Construction,5022800057,exact_bbl,False,2023-12-05
+2023,520332756,5022870110,5,1.0,3. Permitted for Construction,5022870110,exact_bbl,False,2023-09-07
+2023,S00795855,5023060079,5,1.0,3. Permitted for Construction,5023060079,exact_bbl,False,2023-03-27
+2023,S00848000,5023730036,5,1.0,5. Completed Construction,5023730036,exact_bbl,False,2023-08-04
+2023,S00848003,5023730037,5,1.0,5. Completed Construction,5023730037,exact_bbl,False,2023-08-04
+2023,S00848007,5023730038,5,1.0,5. Completed Construction,5023730038,exact_bbl,False,2023-08-04
+2023,S00848012,5023730039,5,1.0,5. Completed Construction,5023730039,exact_bbl,False,2023-06-28
+2023,S00844146,5023730040,5,1.0,5. Completed Construction,5023730040,exact_bbl,False,2023-06-28
+2023,S00844143,5023730041,5,1.0,5. Completed Construction,5023730041,exact_bbl,False,2023-06-28
+2023,S08027166,5023730042,5,1.0,5. Completed Construction,5023730042,exact_bbl,False,2023-06-28
+2023,S00828448,5023730043,5,1.0,5. Completed Construction,5023730043,exact_bbl,False,2023-06-28
+2023,S08053610,5026250095,5,2.0,5. Completed Construction,5026250096,apportionment_bbl,False,2023-04-10
+2023,S08053318,5026250096,5,2.0,5. Completed Construction,5026250096,exact_bbl,False,2023-04-10
+2023,510115518,5028270200,5,30.0,3. Permitted for Construction,5028270200,exact_bbl,False,2023-10-25
+2023,S00784099,5028400044,5,2.0,5. Completed Construction,5028400044,exact_bbl,False,2023-02-27
+2023,S00784097,5028400045,5,2.0,5. Completed Construction,5028400044,apportionment_bbl,False,2023-02-27
+2023,S00784094,5028400046,5,2.0,5. Completed Construction,5028400044,apportionment_bbl,False,2023-02-27
+2023,520367941,5028580124,5,1.0,5. Completed Construction,5028580124,exact_bbl,False,2023-02-15
+2023,S00942681,5029880040,5,1.0,5. Completed Construction,5029880040,exact_bbl,False,2023-11-16
+2023,S00605833,5030720063,5,1.0,5. Completed Construction,5030720063,exact_bbl,False,2023-05-17
+2023,S00654073,5030720152,5,4.0,5. Completed Construction,5030720152,exact_bbl,False,2023-11-16
+2023,S00868388,5031210084,5,2.0,5. Completed Construction,5031210084,exact_bbl,False,2023-11-27
+2023,S08047489,5031850050,5,1.0,5. Completed Construction,5031850050,exact_bbl,False,2023-08-22
+2023,S08047485,5031850051,5,1.0,5. Completed Construction,5031850051,exact_bbl,False,2023-08-22
+2023,S08047486,5031850052,5,1.0,5. Completed Construction,5031850052,exact_bbl,False,2023-08-22
+2023,S08025699,5032290047,5,1.0,3. Permitted for Construction,5032290047,exact_bbl,False,2023-10-13
+2023,S00828906,5032680003,5,2.0,5. Completed Construction,5032680003,exact_bbl,False,2023-10-12
+2023,S00809157,5032700003,5,2.0,5. Completed Construction,5032700001,apportionment_bbl,False,2023-04-27
+2023,S07993499,5032730069,5,1.0,5. Completed Construction,5032730069,exact_bbl,False,2023-05-11
+2023,S00872710,5033330048,5,2.0,3. Permitted for Construction,5033330048,exact_bbl,False,2023-10-17
+2023,S00897023,5033750018,5,1.0,5. Completed Construction,5033750020,apportionment_bbl,False,2023-09-19
+2023,S00897022,5033750019,5,1.0,5. Completed Construction,5033750020,apportionment_bbl,False,2023-09-19
+2023,540186984,5033770046,5,2.0,3. Permitted for Construction,5033770046,exact_bbl,False,2023-10-10
+2023,540186975,5033770048,5,1.0,3. Permitted for Construction,5033770046,apportionment_bbl,False,2023-10-12
+2023,S00877491,5033970023,5,2.0,5. Completed Construction,5033970023,exact_bbl,False,2023-08-08
+2023,520338590,5034170172,5,2.0,3. Permitted for Construction,5034170172,exact_bbl,False,2023-05-12
+2023,520338607,5034170173,5,2.0,3. Permitted for Construction,5034170173,exact_bbl,False,2023-05-12
+2023,520338634,5034170173,5,2.0,3. Permitted for Construction,5034170173,exact_bbl,False,2023-05-12
+2023,520338625,5034170174,5,2.0,3. Permitted for Construction,5034170174,exact_bbl,False,2023-05-12
+2023,S07993334,5035610025,5,2.0,5. Completed Construction,5035610025,exact_bbl,False,2023-02-02
+2023,S00858599,5036570019,5,1.0,5. Completed Construction,5036570020,apportionment_bbl,False,2023-07-24
+2023,S00858601,5036570020,5,1.0,5. Completed Construction,5036570020,exact_bbl,False,2023-07-24
+2023,S00628925,5036580028,5,1.0,3. Permitted for Construction,5036580028,exact_bbl,False,2023-04-27
+2023,520220350,5036790029,5,1.0,5. Completed Construction,5036790029,exact_bbl,False,2023-03-23
+2023,S08053832,5036990042,5,1.0,5. Completed Construction,5036990042,exact_bbl,False,2023-04-06
+2023,S08053833,5036990044,5,1.0,5. Completed Construction,5036990044,exact_bbl,False,2023-04-06
+2023,S00722238,5037110044,5,1.0,9. Withdrawn,5037110044,exact_bbl,False,2023-05-05
+2023,S08010035,5037450042,5,2.0,5. Completed Construction,5037450042,exact_bbl,False,2023-02-22
+2023,S00710220,5037900049,5,1.0,3. Permitted for Construction,5037900049,exact_bbl,False,2023-04-08
+2023,520385253,5037910019,5,1.0,5. Completed Construction,5037910019,exact_bbl,False,2023-02-02
+2023,S00767656,5037960028,5,2.0,3. Permitted for Construction,5037960028,exact_bbl,False,2023-10-30
+2023,520453606,5038130019,5,1.0,5. Completed Construction,5038130019,exact_bbl,False,2023-05-03
+2023,520453599,5038130020,5,1.0,5. Completed Construction,5038130020,exact_bbl,False,2023-05-03
+2023,540196517,5038140029,5,2.0,3. Permitted for Construction,5038140029,exact_bbl,False,2023-10-11
+2023,S08043266,5040370001,5,2.0,5. Completed Construction,5040370001,exact_bbl,False,2023-05-05
+2023,S08043327,5040370002,5,1.0,5. Completed Construction,5040370001,apportionment_bbl,False,2023-05-05
+2023,S00735982,5040380033,5,1.0,5. Completed Construction,5040380033,exact_bbl,False,2023-07-24
+2023,S00735940,5040380034,5,1.0,5. Completed Construction,5040380033,apportionment_bbl,False,2023-07-24
+2023,S08032475,5040910004,5,1.0,3. Permitted for Construction,5040910004,exact_bbl,False,2023-03-15
+2023,S08018484,5043020087,5,2.0,5. Completed Construction,5043020087,exact_bbl,False,2023-08-22
+2023,S00867932,5043050032,5,2.0,5. Completed Construction,5043050032,exact_bbl,False,2023-08-24
+2023,S00739803,5043700070,5,1.0,5. Completed Construction,5043700070,exact_bbl,False,2023-01-18
+2023,S00746399,5043700071,5,1.0,5. Completed Construction,5043700071,exact_bbl,False,2023-01-18
+2023,S00746502,5043700072,5,1.0,5. Completed Construction,5043700072,exact_bbl,False,2023-01-18
+2023,S00746524,5043700073,5,1.0,5. Completed Construction,5043700073,exact_bbl,False,2023-01-17
+2023,S08024630,5044330017,5,1.0,3. Permitted for Construction,5044330017,exact_bbl,False,2023-03-23
+2023,S00815424,5045720073,5,2.0,3. Permitted for Construction,5045720073,exact_bbl,False,2023-06-20
+2023,S00860632,5046190017,5,1.0,5. Completed Construction,5046190017,exact_bbl,False,2023-11-15
+2023,S00766081,5051190048,5,2.0,5. Completed Construction,5051190048,exact_bbl,False,2023-01-17
+2023,S00766005,5051190052,5,2.0,5. Completed Construction,5051190052,exact_bbl,False,2023-01-17
+2023,S00787175,5052010019,5,1.0,5. Completed Construction,5052010019,exact_bbl,False,2023-04-11
+2023,S08028617,5052010020,5,1.0,5. Completed Construction,5052010019,apportionment_bbl,False,2023-04-10
+2023,S00697563,5052310035,5,2.0,5. Completed Construction,5052310035,exact_bbl,False,2023-05-11
+2023,S00697559,5052310036,5,2.0,5. Completed Construction,5052310036,exact_bbl,False,2023-05-03
+2023,S00934836,5052310037,5,1.0,5. Completed Construction,5052310038,apportionment_bbl,False,2023-10-27
+2023,S00934834,5052310039,5,1.0,5. Completed Construction,5052310038,apportionment_bbl,False,2023-10-27
+2023,S08019312,5052410042,5,2.0,5. Completed Construction,5052410042,exact_bbl,False,2023-03-20
+2023,S00825728,5052500007,5,2.0,5. Completed Construction,5052500007,exact_bbl,False,2023-05-03
+2023,S00845609,5052770019,5,2.0,5. Completed Construction,5052770019,exact_bbl,False,2023-05-08
+2023,S00837592,5052770020,5,2.0,5. Completed Construction,5052770019,apportionment_bbl,False,2023-05-09
+2023,S00604140,5052930007,5,1.0,5. Completed Construction,5052930007,exact_bbl,False,2023-02-15
+2023,S00604148,5052930008,5,2.0,5. Completed Construction,5052930008,exact_bbl,False,2023-02-15
+2023,S00604160,5052930010,5,1.0,5. Completed Construction,5052930010,exact_bbl,False,2023-02-15
+2023,S00600711,5052930011,5,1.0,5. Completed Construction,5052930011,exact_bbl,False,2023-11-22
+2023,S00600754,5052930012,5,1.0,5. Completed Construction,5052930012,exact_bbl,False,2023-11-22
+2023,S08010954,5052940012,5,2.0,5. Completed Construction,5052940012,exact_bbl,False,2023-09-22
+2023,S08011465,5052940111,5,2.0,5. Completed Construction,5052940012,apportionment_bbl,False,2023-09-22
+2023,S08007936,5053490130,5,1.0,5. Completed Construction,5053490130,exact_bbl,False,2023-02-15
+2023,S08020259,5054050005,5,1.0,3. Permitted for Construction,5054050005,exact_bbl,False,2023-08-08
+2023,S00699489,5054390003,5,2.0,5. Completed Construction,5054390003,exact_bbl,False,2023-08-02
+2023,S00771826,5055940041,5,2.0,5. Completed Construction,5055940041,exact_bbl,False,2023-03-03
+2023,S00771793,5055940042,5,2.0,5. Completed Construction,5055940041,apportionment_bbl,False,2023-03-03
+2023,S08031945,5056010011,5,2.0,5. Completed Construction,5056010011,exact_bbl,False,2023-04-19
+2023,S08031950,5056010013,5,2.0,5. Completed Construction,5056010013,exact_bbl,False,2023-04-21
+2023,S00896907,5057110075,5,2.0,5. Completed Construction,5057110075,exact_bbl,False,2023-12-05
+2023,S00896905,5057110076,5,2.0,5. Completed Construction,5057110075,apportionment_bbl,False,2023-12-06
+2023,S00870161,5060140066,5,2.0,5. Completed Construction,5060140066,exact_bbl,False,2023-10-27
+2023,S00604271,5060480066,5,1.0,5. Completed Construction,5060480066,exact_bbl,False,2023-03-10
+2023,S00604267,5060480067,5,1.0,5. Completed Construction,5060480067,exact_bbl,False,2023-03-10
+2023,S00923209,5061640027,5,2.0,5. Completed Construction,5061640030,apportionment_bbl,False,2023-12-05
+2023,S00923227,5061640028,5,2.0,5. Completed Construction,5061640030,apportionment_bbl,False,2023-12-05
+2023,S08054886,5061640035,5,2.0,5. Completed Construction,5061640030,apportionment_bbl,False,2023-08-03
+2023,S08054895,5061640040,5,2.0,5. Completed Construction,5061640030,apportionment_bbl,False,2023-08-03
+2023,S00687094,5062330017,5,2.0,3. Permitted for Construction,5062330017,exact_bbl,False,2023-04-04
+2023,520291826,5062660066,5,2.0,5. Completed Construction,5062660066,exact_bbl,False,2023-08-11
+2023,S00670397,5062810053,5,2.0,5. Completed Construction,5062810053,exact_bbl,False,2023-12-14
+2023,S00849384,5062810056,5,2.0,5. Completed Construction,5062810056,exact_bbl,False,2023-12-14
+2023,520328397,5063000004,5,2.0,3. Permitted for Construction,5063000004,exact_bbl,False,2023-06-09
+2023,520328388,5063000004,5,2.0,3. Permitted for Construction,5063000004,exact_bbl,False,2023-06-07
+2023,S00784011,5063020053,5,2.0,5. Completed Construction,5063020053,exact_bbl,False,2023-06-23
+2023,S00786269,5063030004,5,2.0,5. Completed Construction,5063030004,exact_bbl,False,2023-09-08
+2023,S00786266,5063030006,5,2.0,5. Completed Construction,5063030004,apportionment_bbl,False,2023-09-08
+2023,S00493577,5063170070,5,2.0,5. Completed Construction,5063170070,exact_bbl,False,2023-01-09
+2023,S00908669,5064310001,5,2.0,3. Permitted for Construction,5064310001,exact_bbl,False,2023-11-24
+2023,S00674025,5064310062,5,1.0,5. Completed Construction,5064310062,exact_bbl,False,2023-03-28
+2023,S08025372,5064310181,5,1.0,5. Completed Construction,5064310183,apportionment_bbl,False,2023-06-20
+2023,S08025368,5064310183,5,1.0,5. Completed Construction,5064310183,exact_bbl,False,2023-06-20
+2023,S08025361,5064310185,5,1.0,5. Completed Construction,5064310183,apportionment_bbl,False,2023-06-20
+2023,S08025356,5064310187,5,1.0,5. Completed Construction,5064310183,apportionment_bbl,False,2023-06-20
+2023,S08034039,5064410105,5,2.0,5. Completed Construction,5064410105,exact_bbl,False,2023-02-24
+2023,S08034042,5064410108,5,2.0,5. Completed Construction,5064410108,exact_bbl,False,2023-02-24
+2023,S08034050,5064410111,5,2.0,5. Completed Construction,5064410111,exact_bbl,False,2023-02-24
+2023,S00752699,5064590016,5,1.0,5. Completed Construction,5064590016,exact_bbl,False,2023-02-17
+2023,S00600701,5065770001,5,1.0,5. Completed Construction,5065770001,exact_bbl,False,2023-03-07
+2023,S00857481,5065850007,5,2.0,5. Completed Construction,5065850007,exact_bbl,False,2023-05-18
+2023,S00857477,5065850008,5,2.0,5. Completed Construction,5065850007,apportionment_bbl,False,2023-05-15
+2023,S00816829,5067440038,5,1.0,5. Completed Construction,5067440038,exact_bbl,False,2023-03-23
+2023,S00709581,5067750232,5,2.0,5. Completed Construction,5067750232,exact_bbl,False,2023-06-06
+2023,S00807325,5068340012,5,1.0,5. Completed Construction,5068340012,exact_bbl,False,2023-04-27
+2023,S00807316,5068340015,5,1.0,5. Completed Construction,5068340015,exact_bbl,False,2023-04-21
+2023,S00829513,5068600035,5,1.0,5. Completed Construction,5068600035,exact_bbl,False,2023-10-30
+2023,S00807379,5068660054,5,1.0,3. Permitted for Construction,5068660054,exact_bbl,False,2023-11-13
+2023,S08052747,5068830008,5,2.0,5. Completed Construction,5068830008,exact_bbl,False,2023-02-24
+2023,S08052753,5068830010,5,2.0,5. Completed Construction,5068830008,apportionment_bbl,False,2023-02-24
+2023,S08052765,5068830012,5,2.0,5. Completed Construction,5068830008,apportionment_bbl,False,2023-02-24
+2023,540196642,5068920055,5,2.0,5. Completed Construction,5068920055,exact_bbl,False,2023-02-22
+2023,S00820326,5069060010,5,2.0,5. Completed Construction,5069060012,apportionment_bbl,False,2023-07-20
+2023,S00820327,5069060012,5,2.0,5. Completed Construction,5069060012,exact_bbl,False,2023-04-12
+2023,S08037526,5069140007,5,2.0,5. Completed Construction,5069140007,exact_bbl,False,2023-03-21
+2023,S00864178,5069930131,5,2.0,5. Completed Construction,5069930131,exact_bbl,False,2023-07-20
+2023,S08055449,5070280073,5,2.0,5. Completed Construction,5070280073,exact_bbl,False,2023-10-18
+2023,S08055444,5070280075,5,2.0,5. Completed Construction,5070280073,apportionment_bbl,False,2023-10-26
+2023,520291069,5075770063,5,2.0,5. Completed Construction,5075770063,exact_bbl,False,2023-05-17
+2023,S00822410,5075770080,5,1.0,3. Permitted for Construction,5075770080,exact_bbl,False,2023-09-15
+2023,S00852435,5077100085,5,1.0,5. Completed Construction,5077100085,exact_bbl,False,2023-10-19
+2023,S00852433,5077100087,5,1.0,5. Completed Construction,5077100087,exact_bbl,False,2023-07-27
+2023,S00852419,5077100090,5,1.0,5. Completed Construction,5077100090,exact_bbl,False,2023-07-27
+2023,S00857309,5077100301,5,2.0,5. Completed Construction,5077100300,apportionment_bbl,False,2023-08-07
+2023,S00885177,5078120054,5,2.0,5. Completed Construction,5078120054,exact_bbl,False,2023-10-06
+2023,S00885176,5078120056,5,2.0,5. Completed Construction,5078120056,exact_bbl,False,2023-10-06
+2023,S08012359,5078180075,5,1.0,5. Completed Construction,5078180075,exact_bbl,False,2023-01-26
+2023,S00794700,5078600230,5,2.0,5. Completed Construction,5078600230,exact_bbl,False,2023-04-20
+2023,S00869099,5078860075,5,2.0,5. Completed Construction,5078860075,exact_bbl,False,2023-06-24
+2023,S00927603,5079050019,5,2.0,5. Completed Construction,5079050019,exact_bbl,False,2023-11-09
+2023,S08017749,5079140074,5,2.0,5. Completed Construction,5079140074,exact_bbl,False,2023-03-14
+2023,S00942913,5079390055,5,2.0,5. Completed Construction,5079390055,exact_bbl,False,2023-11-27
+2023,S00602121,5079400043,5,1.0,5. Completed Construction,5079400043,exact_bbl,False,2023-11-27
+2023,S00817458,5079410083,5,2.0,5. Completed Construction,5079410083,exact_bbl,False,2023-03-31
+2023,S00740773,5080170006,5,2.0,5. Completed Construction,5080170006,exact_bbl,False,2023-06-21
+2025,S00612758,5000160117,5,5.0,3. Permitted for Construction,5000160117,exact_bbl,False,2025-04-24
+2025,S01088693,5000240034,5,2.0,3. Permitted for Construction,5000240034,exact_bbl,False,2025-05-23
+2025,S01243006,5000490181,5,2.0,3. Permitted for Construction,5000490181,exact_bbl,False,2025-11-13
+2025,S01177132,5001140046,5,2.0,3. Permitted for Construction,5001140046,exact_bbl,False,2025-07-22
+2025,S00713563,5001750092,5,2.0,3. Permitted for Construction,5001750092,exact_bbl,False,2025-01-15
+2025,S01098171,5002530054,5,2.0,5. Completed Construction,5002530054,exact_bbl,False,2025-04-30
+2025,S01236076,5002930009,5,2.0,3. Permitted for Construction,5002930010,apportionment_bbl,False,2025-10-20
+2025,S01141989,5003000058,5,2.0,3. Permitted for Construction,5003000058,exact_bbl,False,2025-05-16
+2025,S01266218,5004770004,5,2.0,5. Completed Construction,5004770004,exact_bbl,False,2025-10-21
+2025,S01266221,5004770005,5,2.0,5. Completed Construction,5004770004,apportionment_bbl,False,2025-10-21
+2025,S01099541,5004820005,5,1.0,5. Completed Construction,5004820005,exact_bbl,False,2025-03-15
+2025,S01099537,5004820006,5,1.0,5. Completed Construction,5004820005,apportionment_bbl,False,2025-03-15
+2025,S01099508,5004820007,5,1.0,5. Completed Construction,5004820005,apportionment_bbl,False,2025-03-15
+2025,S01212311,5004830008,5,2.0,5. Completed Construction,5004830008,exact_bbl,False,2025-07-30
+2025,S01212286,5004830009,5,2.0,3. Permitted for Construction,5004830008,apportionment_bbl,False,2025-07-30
+2025,S01212154,5004830010,5,2.0,3. Permitted for Construction,5004830008,apportionment_bbl,False,2025-07-31
+2025,S01016888,5005760025,5,75.0,3. Permitted for Construction,5005760025,exact_bbl,False,2025-09-15
+2025,S00981430,5005780052,5,2.0,3. Permitted for Construction,5005780052,exact_bbl,False,2025-10-10
+2025,520233275,5006150095,5,1.0,3. Permitted for Construction,5006150095,exact_bbl,False,2025-06-25
+2025,520233266,5006150096,5,1.0,3. Permitted for Construction,5006150096,exact_bbl,False,2025-06-25
+2025,520233257,5006150097,5,1.0,3. Permitted for Construction,5006150097,exact_bbl,False,2025-06-25
+2025,S01121982,5006340018,5,2.0,5. Completed Construction,5006340018,exact_bbl,False,2025-03-05
+2025,S01247773,5006480052,5,2.0,3. Permitted for Construction,5006480052,exact_bbl,False,2025-10-27
+2025,S01141924,5006540039,5,1.0,3. Permitted for Construction,5006540039,exact_bbl,False,2025-05-12
+2025,S01141921,5006540040,5,1.0,3. Permitted for Construction,5006540039,apportionment_bbl,False,2025-05-13
+2025,S01107427,5006550022,5,2.0,5. Completed Construction,5006550022,exact_bbl,False,2025-01-13
+2025,S01106975,5006550023,5,2.0,5. Completed Construction,5006550022,apportionment_bbl,False,2025-01-13
+2025,S01106849,5006550024,5,2.0,5. Completed Construction,5006550024,exact_bbl,False,2025-01-13
+2025,S01219043,5007210068,5,2.0,3. Permitted for Construction,5007210068,exact_bbl,False,2025-11-18
+2025,S01219042,5007210068,5,2.0,3. Permitted for Construction,5007210068,exact_bbl,False,2025-11-18
+2025,S01123110,5007320066,5,1.0,3. Permitted for Construction,5007320066,exact_bbl,False,2025-02-27
+2025,S01123107,5007320067,5,2.0,3. Permitted for Construction,5007320066,apportionment_bbl,False,2025-02-27
+2025,S01317382,5007350120,5,1.0,3. Permitted for Construction,5007350120,exact_bbl,False,2025-12-19
+2025,S01038925,5008080017,5,1.0,3. Permitted for Construction,5008080017,exact_bbl,False,2025-04-24
+2025,S01054144,5008080018,5,1.0,3. Permitted for Construction,5008080017,apportionment_bbl,False,2025-04-24
+2025,S00982614,5008100001,5,1.0,3. Permitted for Construction,5008100001,exact_bbl,False,2025-11-21
+2025,S00982606,5008100005,5,1.0,3. Permitted for Construction,5008100005,exact_bbl,False,2025-08-12
+2025,S00982605,5008100006,5,1.0,3. Permitted for Construction,5008100006,exact_bbl,False,2025-08-13
+2025,S00982603,5008100007,5,1.0,3. Permitted for Construction,5008100007,exact_bbl,False,2025-08-13
+2025,S00982601,5008100008,5,1.0,3. Permitted for Construction,5008100008,exact_bbl,False,2025-08-13
+2025,S00982598,5008100009,5,1.0,3. Permitted for Construction,5008100009,exact_bbl,False,2025-07-25
+2025,S00982597,5008100010,5,1.0,3. Permitted for Construction,5008100010,exact_bbl,False,2025-07-25
+2025,S00982596,5008100011,5,1.0,3. Permitted for Construction,5008100011,exact_bbl,False,2025-07-21
+2025,S00982594,5008100012,5,1.0,3. Permitted for Construction,5008100012,exact_bbl,False,2025-07-21
+2025,S00982589,5008100013,5,1.0,3. Permitted for Construction,5008100013,exact_bbl,False,2025-07-21
+2025,S00982587,5008100014,5,1.0,3. Permitted for Construction,5008100014,exact_bbl,False,2025-07-21
+2025,S00982583,5008100015,5,1.0,3. Permitted for Construction,5008100015,exact_bbl,False,2025-07-22
+2025,S00982582,5008100016,5,1.0,3. Permitted for Construction,5008100016,exact_bbl,False,2025-07-21
+2025,S00844614,5008380177,5,1.0,3. Permitted for Construction,5008380177,exact_bbl,False,2025-10-14
+2025,S01184138,5008440034,5,1.0,3. Permitted for Construction,5008440034,exact_bbl,False,2025-10-16
+2025,S01183913,5008440039,5,1.0,3. Permitted for Construction,5008440039,exact_bbl,False,2025-10-15
+2025,520359585,5008640003,5,1.0,3. Permitted for Construction,5008640003,exact_bbl,False,2025-10-30
+2025,S00981817,5009180004,5,1.0,3. Permitted for Construction,5009180004,exact_bbl,False,2025-05-21
+2025,S01139708,5010300064,5,2.0,3. Permitted for Construction,5010300065,apportionment_bbl,False,2025-02-06
+2025,S00786584,5012240001,5,2.0,3. Permitted for Construction,5012240001,exact_bbl,False,2025-08-07
+2025,S01037213,5012360055,5,2.0,3. Permitted for Construction,5012360055,exact_bbl,False,2025-07-25
+2025,S01216753,5015250057,5,2.0,5. Completed Construction,5015250057,exact_bbl,False,2025-07-01
+2025,S01216754,5015250058,5,2.0,5. Completed Construction,5015250057,apportionment_bbl,False,2025-07-02
+2025,S01072853,5019650049,5,1.0,3. Permitted for Construction,5019650049,exact_bbl,False,2025-08-14
+2025,S01072625,5019650049,5,1.0,3. Permitted for Construction,5019650049,exact_bbl,False,2025-08-13
+2025,S01072851,5019650049,5,1.0,3. Permitted for Construction,5019650049,exact_bbl,False,2025-08-14
+2025,S01072862,5019650049,5,1.0,3. Permitted for Construction,5019650049,exact_bbl,False,2025-08-14
+2025,S01113789,5022640050,5,1.0,3. Permitted for Construction,5022640050,exact_bbl,False,2025-01-22
+2025,S00981122,5023700162,5,2.0,5. Completed Construction,5023700162,exact_bbl,False,2025-02-27
+2025,S00972703,5023707501,5,2.0,5. Completed Construction,5023700162,apportionment_bbl,False,2025-02-27
+2025,S01229379,5026250024,5,2.0,5. Completed Construction,5026250025,apportionment_bbl,False,2025-07-25
+2025,S01229381,5026250025,5,2.0,3. Permitted for Construction,5026250025,exact_bbl,False,2025-10-01
+2025,S01165128,5026270020,5,2.0,5. Completed Construction,5026270019,apportionment_bbl,False,2025-02-27
+2025,S01165131,5026270021,5,2.0,5. Completed Construction,5026270019,apportionment_bbl,False,2025-02-27
+2025,S01091007,5026370011,5,2.0,5. Completed Construction,5026370012,apportionment_bbl,False,2025-03-01
+2025,S01091006,5026370012,5,2.0,5. Completed Construction,5026370012,exact_bbl,False,2025-02-28
+2025,S01284200,5027760089,5,2.0,3. Permitted for Construction,5027760089,exact_bbl,False,2025-12-09
+2025,S01078503,5028630027,5,2.0,3. Permitted for Construction,5028630027,exact_bbl,False,2025-01-10
+2025,S01078507,5028630029,5,2.0,3. Permitted for Construction,5028630029,exact_bbl,False,2025-01-09
+2025,510115563,5028870019,5,1.0,3. Permitted for Construction,5028870019,exact_bbl,False,2025-06-20
+2025,S01204575,5029670140,5,2.0,5. Completed Construction,5029670141,apportionment_bbl,False,2025-08-06
+2025,S01204744,5029670141,5,2.0,5. Completed Construction,5029670141,exact_bbl,False,2025-08-06
+2025,S01237181,5029730011,5,1.0,3. Permitted for Construction,5029730011,exact_bbl,False,2025-12-23
+2025,S01237180,5029730012,5,1.0,3. Permitted for Construction,5029730012,exact_bbl,False,2025-12-22
+2025,S01237178,5029730013,5,1.0,3. Permitted for Construction,5029730012,apportionment_bbl,False,2025-12-08
+2025,S01237166,5029730015,5,1.0,3. Permitted for Construction,5029730015,exact_bbl,False,2025-12-08
+2025,S01138095,5030400216,5,1.0,3. Permitted for Construction,5030400001,spatial_nearest_same_block,True,2025-03-14
+2025,S00781043,5030660255,5,1.0,3. Permitted for Construction,5030660255,exact_bbl,False,2025-07-09
+2025,S01110669,5031100068,5,2.0,5. Completed Construction,5031100068,exact_bbl,False,2025-04-07
+2025,S00555909,5031240116,5,2.0,3. Permitted for Construction,5031240116,exact_bbl,False,2025-02-19
+2025,S01257274,5032740045,5,2.0,3. Permitted for Construction,5032740045,exact_bbl,False,2025-10-16
+2025,S01245610,5033370049,5,2.0,3. Permitted for Construction,5033370049,exact_bbl,False,2025-12-15
+2025,S01208793,5033690059,5,1.0,3. Permitted for Construction,5033690059,exact_bbl,False,2025-08-08
+2025,S01221969,5033690060,5,1.0,3. Permitted for Construction,5033690059,apportionment_bbl,False,2025-08-11
+2025,S01221973,5033690061,5,1.0,3. Permitted for Construction,5033690059,apportionment_bbl,False,2025-08-08
+2025,S01221976,5033690062,5,1.0,3. Permitted for Construction,5033690059,apportionment_bbl,False,2025-08-08
+2025,S01191352,5035300059,5,2.0,3. Permitted for Construction,5035300059,exact_bbl,False,2025-04-28
+2025,S01299464,5035380112,5,2.0,3. Permitted for Construction,5035380112,exact_bbl,False,2025-11-17
+2025,S01180631,5035700033,5,2.0,3. Permitted for Construction,5035700034,apportionment_bbl,False,2025-08-06
+2025,S00980709,5035700034,5,2.0,3. Permitted for Construction,5035700034,exact_bbl,False,2025-08-06
+2025,S01136214,5035720044,5,2.0,5. Completed Construction,5035720044,exact_bbl,False,2025-04-22
+2025,S01192346,5035730033,5,1.0,3. Permitted for Construction,5035730033,exact_bbl,False,2025-10-17
+2025,S01132928,5035740043,5,2.0,3. Permitted for Construction,5035740043,exact_bbl,False,2025-01-24
+2025,S01198948,5036330059,5,2.0,3. Permitted for Construction,5036330059,exact_bbl,False,2025-06-11
+2025,S00570509,5037280020,5,1.0,3. Permitted for Construction,5037280020,exact_bbl,False,2025-07-02
+2025,S00570405,5037340038,5,1.0,3. Permitted for Construction,5037340038,exact_bbl,False,2025-07-31
+2025,S00570442,5037340039,5,2.0,3. Permitted for Construction,5037340039,exact_bbl,False,2025-08-26
+2025,S00570422,5037340041,5,1.0,3. Permitted for Construction,5037340041,exact_bbl,False,2025-08-01
+2025,S00570356,5037360020,5,1.0,3. Permitted for Construction,5037360020,exact_bbl,False,2025-08-01
+2025,S00555943,5037380005,5,1.0,3. Permitted for Construction,5037380005,exact_bbl,False,2025-10-10
+2025,S00570523,5037380006,5,1.0,3. Permitted for Construction,5037380006,exact_bbl,False,2025-03-03
+2025,S00708514,5037950037,5,2.0,3. Permitted for Construction,5037950037,exact_bbl,False,2025-02-19
+2025,S00548990,5038020005,5,1.0,3. Permitted for Construction,5038020005,exact_bbl,False,2025-06-02
+2025,S01185887,5038210054,5,2.0,5. Completed Construction,5038210054,exact_bbl,False,2025-05-28
+2025,S00555960,5038730028,5,2.0,3. Permitted for Construction,5038730028,exact_bbl,False,2025-07-31
+2025,S00584262,5038810001,5,2.0,3. Permitted for Construction,5038810001,exact_bbl,False,2025-02-18
+2025,S00584285,5038810003,5,2.0,3. Permitted for Construction,5038810003,exact_bbl,False,2025-02-19
+2025,S00584046,5038840014,5,2.0,3. Permitted for Construction,5038840014,exact_bbl,False,2025-08-05
+2025,S01194921,5040430068,5,1.0,5. Completed Construction,5040430069,apportionment_bbl,False,2025-05-09
+2025,S01194916,5040430069,5,1.0,5. Completed Construction,5040430069,exact_bbl,False,2025-05-09
+2025,540190684,5040490048,5,1.0,3. Permitted for Construction,5040490049,apportionment_bbl,False,2025-05-20
+2025,540190675,5040490049,5,1.0,3. Permitted for Construction,5040490049,exact_bbl,False,2025-05-20
+2025,510113869,5040500046,5,2.0,3. Permitted for Construction,5040500046,exact_bbl,False,2025-09-08
+2025,S01293160,5042200040,5,2.0,3. Permitted for Construction,5042200040,exact_bbl,False,2025-11-18
+2025,S01293082,5042200042,5,2.0,3. Permitted for Construction,5042200040,apportionment_bbl,False,2025-11-18
+2025,S01263180,5042280058,5,2.0,3. Permitted for Construction,5042280058,exact_bbl,False,2025-09-15
+2025,S01224821,5044370006,5,1.0,3. Permitted for Construction,5044370006,exact_bbl,False,2025-10-27
+2025,S01158151,5045890010,5,1.0,5. Completed Construction,5045890010,exact_bbl,False,2025-07-15
+2025,S01158137,5045890011,5,1.0,5. Completed Construction,5045890010,apportionment_bbl,False,2025-07-14
+2025,S00981384,5046400007,5,2.0,5. Completed Construction,5046400008,apportionment_bbl,False,2025-05-13
+2025,S00969941,5046400008,5,2.0,5. Completed Construction,5046400008,exact_bbl,False,2025-05-13
+2025,S01060239,5051950082,5,2.0,5. Completed Construction,5051950082,exact_bbl,False,2025-03-18
+2025,S01060256,5051950083,5,2.0,5. Completed Construction,5051950082,apportionment_bbl,False,2025-03-18
+2025,S01211645,5052490009,5,1.0,3. Permitted for Construction,5052490009,exact_bbl,False,2025-10-06
+2025,S00939209,5052490011,5,1.0,3. Permitted for Construction,5052490009,apportionment_bbl,False,2025-10-06
+2025,S01164391,5052750046,5,2.0,5. Completed Construction,5052750046,exact_bbl,False,2025-03-04
+2025,S01123862,5052870037,5,2.0,5. Completed Construction,5052870037,exact_bbl,False,2025-01-29
+2025,S00982569,5054510078,5,2.0,3. Permitted for Construction,5054510078,exact_bbl,False,2025-06-03
+2025,S00951446,5054510080,5,1.0,3. Permitted for Construction,5054510080,exact_bbl,False,2025-05-15
+2025,S00979914,5055200137,5,2.0,3. Permitted for Construction,5055200137,exact_bbl,False,2025-07-17
+2025,S00979921,5055200138,5,2.0,3. Permitted for Construction,5055200138,exact_bbl,False,2025-08-15
+2025,S00979922,5055200141,5,2.0,3. Permitted for Construction,5055200141,exact_bbl,False,2025-08-15
+2025,S00979926,5055200142,5,2.0,3. Permitted for Construction,5055200142,exact_bbl,False,2025-08-15
+2025,S01116162,5055930025,5,2.0,3. Permitted for Construction,5055930026,apportionment_bbl,False,2025-09-10
+2025,S01116160,5055930026,5,1.0,3. Permitted for Construction,5055930026,exact_bbl,False,2025-07-18
+2025,S01116156,5055930028,5,2.0,3. Permitted for Construction,5055930026,apportionment_bbl,False,2025-07-18
+2025,S01116151,5055930029,5,2.0,3. Permitted for Construction,5055930026,apportionment_bbl,False,2025-07-18
+2025,S01092946,5055950029,5,2.0,3. Permitted for Construction,5055950029,exact_bbl,False,2025-05-12
+2025,S01159516,5056990031,5,2.0,5. Completed Construction,5056990031,exact_bbl,False,2025-03-28
+2025,S01159545,5056990032,5,2.0,5. Completed Construction,5056990031,apportionment_bbl,False,2025-03-28
+2025,S01119778,5057040033,5,2.0,5. Completed Construction,5057040033,exact_bbl,False,2025-03-28
+2025,S01119787,5057040034,5,2.0,5. Completed Construction,5057040034,exact_bbl,False,2025-04-07
+2025,S01216239,5057720052,5,2.0,3. Permitted for Construction,5057720052,exact_bbl,False,2025-10-23
+2025,S01216217,5057720054,5,2.0,3. Permitted for Construction,5057720052,apportionment_bbl,False,2025-10-23
+2025,S01028760,5060100084,5,2.0,3. Permitted for Construction,5060100084,exact_bbl,False,2025-03-13
+2025,S01215136,5062320033,5,2.0,3. Permitted for Construction,5062320033,exact_bbl,False,2025-09-04
+2025,S01110714,5062360058,5,2.0,5. Completed Construction,5062360058,exact_bbl,False,2025-03-25
+2025,S01110575,5062360059,5,2.0,3. Permitted for Construction,5062360058,apportionment_bbl,False,2025-03-24
+2025,S00817327,5062490210,5,2.0,3. Permitted for Construction,5062490210,exact_bbl,False,2025-11-06
+2025,S01257195,5062490310,5,2.0,3. Permitted for Construction,5062490210,apportionment_bbl,False,2025-11-07
+2025,S01191094,5062640021,5,2.0,3. Permitted for Construction,5062640021,exact_bbl,False,2025-08-12
+2025,S01187603,5062640023,5,2.0,3. Permitted for Construction,5062640021,apportionment_bbl,False,2025-08-12
+2025,S01183518,5062640056,5,2.0,3. Permitted for Construction,5062640056,exact_bbl,False,2025-08-12
+2025,S01182977,5062640057,5,2.0,3. Permitted for Construction,5062640057,exact_bbl,False,2025-08-12
+2025,S01164035,5062660013,5,2.0,5. Completed Construction,5062660013,exact_bbl,False,2025-02-20
+2025,S01158921,5062660014,5,2.0,5. Completed Construction,5062660013,apportionment_bbl,False,2025-02-20
+2025,S01164038,5062660058,5,2.0,5. Completed Construction,5062660013,apportionment_bbl,False,2025-02-20
+2025,S01164040,5062660059,5,2.0,5. Completed Construction,5062660013,apportionment_bbl,False,2025-02-20
+2025,S01202477,5062670009,5,2.0,3. Permitted for Construction,5062670009,exact_bbl,False,2025-07-18
+2025,S01202539,5062670009,5,2.0,3. Permitted for Construction,5062670009,exact_bbl,False,2025-07-18
+2025,S01173037,5062780040,5,2.0,3. Permitted for Construction,5062780041,apportionment_bbl,False,2025-08-28
+2025,S01173105,5062780041,5,2.0,3. Permitted for Construction,5062780041,exact_bbl,False,2025-08-28
+2025,S01200376,5062790160,5,2.0,5. Completed Construction,5062790160,exact_bbl,False,2025-08-11
+2025,S01177095,5062790162,5,2.0,5. Completed Construction,5062790160,apportionment_bbl,False,2025-08-12
+2025,S01124835,5063000013,5,2.0,5. Completed Construction,5063000014,apportionment_bbl,False,2025-01-10
+2025,S00977340,5064310178,5,2.0,3. Permitted for Construction,5064310178,exact_bbl,False,2025-02-19
+2025,S00977337,5064310179,5,2.0,3. Permitted for Construction,5064310179,exact_bbl,False,2025-04-07
+2025,S00977299,5064310180,5,2.0,3. Permitted for Construction,5064310180,exact_bbl,False,2025-02-18
+2025,S00977356,5064310200,5,1.0,3. Permitted for Construction,5064310200,exact_bbl,False,2025-02-19
+2025,S00977339,5064310210,5,2.0,3. Permitted for Construction,5064310210,exact_bbl,False,2025-02-19
+2025,S00979724,5064570009,5,2.0,3. Permitted for Construction,5064570009,exact_bbl,False,2025-04-15
+2025,S00942733,5065350048,5,1.0,3. Permitted for Construction,5065350048,exact_bbl,False,2025-02-27
+2025,S01171137,5065800070,5,1.0,5. Completed Construction,5065800070,exact_bbl,False,2025-03-03
+2025,S01274174,5067050078,5,2.0,3. Permitted for Construction,5067050078,exact_bbl,False,2025-10-24
+2025,S01274176,5067050178,5,2.0,3. Permitted for Construction,5067050078,apportionment_bbl,False,2025-10-23
+2025,520316783,5067080013,5,2.0,3. Permitted for Construction,5067080013,exact_bbl,False,2025-04-11
+2025,S01282908,5067490001,5,2.0,3. Permitted for Construction,5067490001,exact_bbl,False,2025-12-02
+2025,S01083112,5067600150,5,2.0,5. Completed Construction,5067600150,exact_bbl,False,2025-05-02
+2025,S08029932,5067840009,5,2.0,3. Permitted for Construction,5067840009,exact_bbl,False,2025-09-08
+2025,S01289834,5067890028,5,2.0,3. Permitted for Construction,5067890028,exact_bbl,False,2025-11-18
+2025,S01289838,5067890033,5,2.0,3. Permitted for Construction,5067890028,apportionment_bbl,False,2025-11-19
+2025,S01289840,5067890133,5,2.0,3. Permitted for Construction,5067890028,apportionment_bbl,False,2025-11-19
+2025,S00685504,5068330041,5,1.0,3. Permitted for Construction,5068330041,exact_bbl,False,2025-06-26
+2025,S01239256,5068550018,5,2.0,3. Permitted for Construction,5068550019,apportionment_bbl,False,2025-10-07
+2025,S01239278,5068550019,5,2.0,3. Permitted for Construction,5068550019,exact_bbl,False,2025-10-07
+2025,S01147987,5069090025,5,2.0,5. Completed Construction,5069090026,apportionment_bbl,False,2025-02-20
+2025,S01147983,5069090026,5,2.0,5. Completed Construction,5069090026,exact_bbl,False,2025-02-20
+2025,S01257140,5069250010,5,2.0,3. Permitted for Construction,5069250012,apportionment_bbl,False,2025-12-10
+2025,S01257137,5069250012,5,2.0,3. Permitted for Construction,5069250012,exact_bbl,False,2025-12-12
+2025,S01257133,5069250014,5,2.0,3. Permitted for Construction,5069250012,apportionment_bbl,False,2025-12-12
+2025,S01178906,5069330050,5,2.0,5. Completed Construction,5069330050,exact_bbl,False,2025-06-11
+2025,S01114492,5069330051,5,2.0,5. Completed Construction,5069330050,apportionment_bbl,False,2025-06-10
+2025,S01114494,5069330053,5,2.0,5. Completed Construction,5069330050,apportionment_bbl,False,2025-06-11
+2025,S00702797,5070340067,5,2.0,5. Completed Construction,5070340067,exact_bbl,False,2025-03-11
+2025,S00702806,5070340067,5,2.0,5. Completed Construction,5070340067,exact_bbl,False,2025-03-20
+2025,S01186947,5070340080,5,2.0,5. Completed Construction,5070340080,exact_bbl,False,2025-03-12
+2025,S01166179,5070450255,5,2.0,5. Completed Construction,5070450255,exact_bbl,False,2025-05-12
+2025,S01166150,5070450257,5,2.0,5. Completed Construction,5070450255,apportionment_bbl,False,2025-05-07
+2025,S00864105,5070460119,5,2.0,3. Permitted for Construction,5070460119,exact_bbl,False,2025-04-25
+2025,S00864081,5070460122,5,2.0,3. Permitted for Construction,5070460122,exact_bbl,False,2025-04-25
+2025,S00846792,5070460123,5,2.0,3. Permitted for Construction,5070460123,exact_bbl,False,2025-04-25
+2025,S00978331,5075660019,5,2.0,3. Permitted for Construction,5075620019,apportionment_bbl,False,2025-06-23
+2025,S00978332,5075660020,5,2.0,3. Permitted for Construction,5075620022,apportionment_bbl,False,2025-06-17
+2025,S00978333,5075660021,5,2.0,3. Permitted for Construction,5075620025,apportionment_bbl,False,2025-05-22
+2025,S00762391,5077100095,5,2.0,3. Permitted for Construction,5077100095,exact_bbl,False,2025-10-17
+2025,S00762397,5077100097,5,2.0,3. Permitted for Construction,5077100095,apportionment_bbl,False,2025-10-17
+2025,S00762400,5077100099,5,2.0,3. Permitted for Construction,5077100095,apportionment_bbl,False,2025-10-17
+2025,S00855679,5077100300,5,2.0,3. Permitted for Construction,5077100300,exact_bbl,False,2025-04-03
+2025,S08025215,5077800002,5,2.0,3. Permitted for Construction,5077800100,apportionment_bbl,False,2025-11-19
+2025,S08024818,5077800003,5,1.0,3. Permitted for Construction,5077800100,apportionment_bbl,False,2025-05-27
+2025,S00972241,5077980001,5,1.0,3. Permitted for Construction,5077980001,exact_bbl,False,2025-10-14
+2025,S01238845,5078670019,5,2.0,3. Permitted for Construction,5078670010,apportionment_bbl,False,2025-12-11
+2025,S01234729,5078670020,5,2.0,5. Completed Construction,5078670010,apportionment_bbl,False,2025-06-18
+2025,S01252969,5078890079,5,2.0,3. Permitted for Construction,5078890079,exact_bbl,False,2025-11-20
+2025,S01252936,5078890081,5,2.0,3. Permitted for Construction,5078890081,exact_bbl,False,2025-11-20
+2025,S01252961,5078890082,5,2.0,3. Permitted for Construction,5078890082,exact_bbl,False,2025-11-18
+2025,S01241328,5079240086,5,2.0,5. Completed Construction,5079240086,exact_bbl,False,2025-07-25
+2025,S01257562,5080070039,5,2.0,3. Permitted for Construction,5080070039,exact_bbl,False,2025-12-08
+2025,S01257567,5080070040,5,2.0,3. Permitted for Construction,5080070039,apportionment_bbl,False,2025-12-08
+2025,S01173854,5080280023,5,2.0,5. Completed Construction,5080280023,exact_bbl,False,2025-04-08
+2025,S01114675,5080410034,5,2.0,3. Permitted for Construction,5080410034,exact_bbl,False,2025-05-16
+2025,S01146719,5080410039,5,2.0,3. Permitted for Construction,5080410037,apportionment_bbl,False,2025-10-15
+2025,S01114673,5080410084,5,2.0,3. Permitted for Construction,5080410084,exact_bbl,False,2025-05-16

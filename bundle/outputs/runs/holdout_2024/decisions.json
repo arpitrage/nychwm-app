@@ -1,0 +1,117 @@
+{
+  "primary": "harmonized",
+  "results": {
+    "harmonized": {
+      "size_fix": {
+        "rule": "95% CI of S4-S0 Poisson deviance entirely < 0",
+        "diff_ci": [
+          -0.154295,
+          -0.552169,
+          0.160433
+        ],
+        "confirmed": false,
+        "poisson_dev": {
+          "S0": 11.924856325427436,
+          "S4": 11.78064776144938
+        }
+      },
+      "forecast_go": {
+        "rule": "M2-M0 and M2-M1 log-loss CIs entirely < 0 and M2 top-decile capture >= 0.80",
+        "m2_m0": [
+          -0.000948,
+          -0.001137,
+          -0.000767
+        ],
+        "m2_m1": [
+          -0.000376,
+          -0.000484,
+          -0.000259
+        ],
+        "top_decile": 0.8635014836795252,
+        "confirmed": true
+      },
+      "ai_rules": {
+        "rule": "M3-M2 log-loss CI entirely < 0",
+        "m3_m2": [
+          2.3e-05,
+          -5e-06,
+          5.5e-05
+        ],
+        "m3_m2_ai_subset": [
+          1.7e-05,
+          -1.3e-05,
+          5.2e-05
+        ],
+        "adds_information": false
+      },
+      "unit_totals": {
+        "condition": "citywide and borough bias of p_M2 x S4 within +/-15% (go/no-go)",
+        "city_ratio": 0.8222339708236658,
+        "boro_ratio": {
+          "1": 0.8880954475127766,
+          "2": 1.1473662562150186,
+          "3": 0.5642983517390467,
+          "4": 0.9486926927377592,
+          "5": 1.5410996034585325
+        },
+        "met": false
+      }
+    },
+    "as_built": {
+      "size_fix": {
+        "rule": "95% CI of S4-S0 Poisson deviance entirely < 0",
+        "diff_ci": [
+          -0.153791,
+          -0.551906,
+          0.161081
+        ],
+        "confirmed": false,
+        "poisson_dev": {
+          "S0": 11.915034577809939,
+          "S4": 11.771318477529935
+        }
+      },
+      "forecast_go": {
+        "rule": "M2-M0 and M2-M1 log-loss CIs entirely < 0 and M2 top-decile capture >= 0.80",
+        "m2_m0": [
+          -0.000948,
+          -0.001138,
+          -0.000768
+        ],
+        "m2_m1": [
+          -0.000378,
+          -0.000487,
+          -0.000261
+        ],
+        "top_decile": 0.8635014836795252,
+        "confirmed": true
+      },
+      "ai_rules": {
+        "rule": "M3-M2 log-loss CI entirely < 0",
+        "m3_m2": [
+          2.4e-05,
+          -5e-06,
+          5.6e-05
+        ],
+        "m3_m2_ai_subset": [
+          1.8e-05,
+          -1.3e-05,
+          5.2e-05
+        ],
+        "adds_information": false
+      },
+      "unit_totals": {
+        "condition": "citywide and borough bias of p_M2 x S4 within +/-15% (go/no-go)",
+        "city_ratio": 0.8218292343605168,
+        "boro_ratio": {
+          "1": 0.8878951643999206,
+          "2": 1.147658705099334,
+          "3": 0.5633264536702465,
+          "4": 0.9487562336549432,
+          "5": 1.5404414554912222
+        },
+        "met": false
+      }
+    }
+  }
+}

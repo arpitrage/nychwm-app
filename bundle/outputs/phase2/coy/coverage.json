@@ -1,0 +1,53 @@
+{
+  "lots": 858641,
+  "supported_lots": 730714,
+  "supported_share": 0.8510122391080789,
+  "supported_lot_area_share": 0.6164253611421258,
+  "residential_permitted_supported": 707348,
+  "unrestricted": {
+    "lots_gain": 441004,
+    "lots_loss": 753,
+    "added_sqft": 391428796.88666666,
+    "lost_sqft": 359385.2866666666,
+    "added_units_at_1000sf": 391069.41160000005
+  },
+  "uap_or_mih": {
+    "lots_gain": 608664,
+    "added_sqft": 1459988651.1099997,
+    "added_units_at_1000sf": 1459905.7874899998,
+    "mean_affordable_share": 0.29423349208991784
+  },
+  "qrs": {
+    "not_eligible": 504812,
+    "not_low_density": 181777,
+    "unknown_wide_street": 13391,
+    "eligible": 7368
+  },
+  "tod_eligible": 7368,
+  "tod_unknown": 13391,
+  "town_center_candidates": 24852,
+  "parking": {
+    "requirements_reduced": 347843,
+    "requirements_remain_beyond_gtz": 335627,
+    "requirements_eliminated": 108168,
+    "special_25-241_unchanged": 33625,
+    "none_before_none_after": 30917,
+    "unknown_location": 2461
+  },
+  "adu_eligible": 487060,
+  "adu_unknown": 75975,
+  "adu_backyard_restricted": 84373,
+  "conversion_eligible": 80803,
+  "conversion_newly_eligible": 60771,
+  "vest_permit_lots": 15454,
+  "vest_filed_lots": 17707,
+  "mih_pre_lots": 5937,
+  "mih_after_coy_lots": 3412,
+  "cross_check_tz_vs_pluto26v3": {
+    "lots_compared": 854051,
+    "agreement": 0.9999145250108015
+  },
+  "physical_state": "PLUTO 24v4 (released 2024-12-23)",
+  "pre_rules": "ZR 2024-10-02 (zr_2024_10_02)",
+  "post_rules": "ZR 2025-03-21 (zr_2025_03_21)"
+}

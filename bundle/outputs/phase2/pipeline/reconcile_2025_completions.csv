@@ -1,0 +1,15 @@
+item,units
+"official DCP CompYYYY 2025 (net Class A: NB + A1 + DM, first-CO year, active jobs)",43654.0
+  of which NB net (active file),38689.0
+  of which A1 net (active file),5911.0
+"  of which demolitions (net, counted at permit)",-946.0
+"NB gross (ClassAProp), first CO in 2025, phase-1 qualifying + deduplicated",38676.0
+  NB gross from jobs permitted in 2022 (421-a deadline cohort),23668.0
+  NB gross from jobs permitted 2023-2025,8947.0
+  NB gross from jobs permitted before 2021-07-01 (outside phase-1's 5-year pipeline window at 2026-07-01),5031.0
+"NB units_co on first CO (may include Class B/hotel units), 2025",39106.0
+dedupe: NB duplicate filings dropped with first CO in 2025 (units),13.0
+"backtest from 2025-01-01 (reconstruction): phase-1 method, inherited NB only",30563.110556549123
+"backtest from 2025-01-01: life-table model, inherited NB + A1",35320.34692676103
+actual 2025 first-CO units from the 2025-01-01 inventory: NB,38664.0
+actual 2025 first-CO units from the 2025-01-01 inventory: NB + A1,45360.0

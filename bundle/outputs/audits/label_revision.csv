@@ -1,0 +1,4 @@
+window,old_release,new_release,old_events,new_events,old_units,new_units,jobs_in_both,new_only,old_only,units_changed_jobs,units_revision_in_both,bbl_changed_jobs
+2020,20q4,26q2.1,959,960,20590.0,21849.0,955,5,4,59,245.0,267
+2021,22q2,26q2.1,1013,1022,23282.0,23694.0,1012,10,1,60,319.0,189
+2023,24q2,26q2.1,897,894,16432.0,16532.0,889,5,8,30,111.0,119

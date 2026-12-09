@@ -1,0 +1,919 @@
+{
+ "bundle_version": "0.2.1",
+ "created_at": "2026-12-09T01:23:01+00:00",
+ "code_sha256": {
+  "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "acquire.py": "4469921da28288e04f549bf8d346583c1e8c8d97b97ea734146297a33f85f13f",
+  "analysis.py": "3950b8dd3b66f8a672f24ebb605a70cdbb9094ce1fed49bb158e967eaacdb17f",
+  "api_extract.py": "02cc0a0698b8e2bb357e0a38aa03c2dc85349d56a6b926a2f75aafa7f68aee19",
+  "assemblage.py": "fc0df3c08bb1a8bc14e3b970b7323d4455bf9ef9ef7a9fd8b83531d49014ec5f",
+  "audits.py": "ce24f0343beba7355465afe8baa20ca97df4cc7e91ade1ade1b0cd136286ed73",
+  "benchmark.py": "bd7ceef9db05f773545284dd248e82955849e6520bae3a133b15b6f8d463eb92",
+  "bundle.py": "9286e5a5a227b0f1a48026e2747f965c8243cc2ac3f56b6588e3d73e15820567",
+  "census.py": "204c1e6e155851eea9ddf9c3d8fcb37f02f3e8b99a26018c4cb4db0ba24c06a4",
+  "contract11.py": "df0ab00e22b778da651b27e3c8e830e98ab7950d1c58b8294d65804fde2fb0e4",
+  "coy.py": "d3b6ce5f5b75ceb94152ff19e2cbb186b6967c87795c021ee3a4096b4bdfb054",
+  "demand.py": "8c96de7484e695198bd13892edc5553905278552023e761635892a56cf14a8ff",
+  "engine.py": "aea03ddd1e4eec3c53a0f1a5374af6cf94b3766bf904e6df66dbed4005919e06",
+  "figures.py": "6a26541f0b67e4539204cc41ad675bde77f60b5b2e4158708566debf72aaabad",
+  "forecast.py": "7c107983fbf0a9d66c9f06b110af808237eadc53e8ff753b532575570945e65c",
+  "holdout.py": "e14c07f93bab26c268633b6119d381e14a24bd3505563fd7b334ee0b012c8e22",
+  "hosting.py": "e606a3522c4045d9ba77e11da2a6611d1efa85d5244044961e0833f9110ef84e",
+  "ingest.py": "c2c140dafde9454ed02fbad4e74fa15f9e11fc448b72cf98dcbca4622b344e94",
+  "institutions.py": "428c62f5003b236c28f6f655c358273317a4dd2afc3e08263ebc94c1b65285c5",
+  "interventions.py": "21732a412cc415cb6dafc93e03ec0b645e5c3fb8bafcd825baed84dc7d599b5c",
+  "ledger.py": "289ac23d0ee01d0b32c3ee768b9e4109b473ee2f8a7b6736972792deb5d5ce23",
+  "metrics.py": "f125eb31e0c94fe992d925efa06f5dc6827229f738e5d19a65c2405ab9e9ebdb",
+  "models.py": "f42a40cbedb7cb2ccb85ed18338e2cb278c343220f270020a56409aec4f24501",
+  "panel.py": "404f33442a0d5c69bfca4efaa7dd6f7aaac8244921d59380b528b06a9a9f87e9",
+  "paths.py": "c55e5a45d3965143d6292b2edf2f0a66ae3350c76aa49d47a94731444b171924",
+  "pipeline.py": "654d6b989853e4426af8e786524700f7c9c1a3ea2bb3e42ae382e8ffa4ab88ac",
+  "projects.py": "7121ed681c0d79b5d161dbf18845bd9fc0fb21813a0d978f188b8f73f15b5246",
+  "recalib.py": "6d0ce6805f39af6ddb95b8d92957541e837212e099780b96ed5cf90ddba88b55",
+  "report.py": "bd9f68dbc9607f5b4f427748d1f6c3b9a5a6c902d2938e4557a745e370027efa",
+  "rezoning.py": "d491e39d85fa79207cb34cc5db4258e0c3df3bc6354597604e650383e05b6369",
+  "rezoning_audit.py": "cf02a808b841dc8ea1ed4a203c669600d044531b0f29ae6da18c40cac02b3c6d",
+  "scenarios.py": "2bec1c87578d3edb3ac35ea86882cb8c5fda569818b080ca4a436bd516fbc719",
+  "sim.py": "6bae60aa9a1525145f460c14277cdaedf14b9b724fc91334f853269d8c24939f",
+  "sizefix.py": "e101f7fdc00c59d24453b719579d22ae5895d5eeb9c00de35c4f74905c17ea47",
+  "transport.py": "85187aefb2aa593709bc3ce8849a12838f676ec446421cd05ad2941a00266e54",
+  "zoning.py": "526c8a73915bbb4fab2c8ab996dabea17c17901f682dae9c24659ac02c13e4dc",
+  "zr_text.py": "d0df08197c5f28a141a6676a875fa040a964eaf54ea1b39951cbabde53936586"
+ },
+ "files": {
+  "ATTRIBUTION.md": {
+   "bytes": 670,
+   "sha256": "86a0a3f8e2298eced7ed7e73437aaca2ac9d5b7a9c6687c913a1719b8c247df1"
+  },
+  "config/experiment.yaml": {
+   "bytes": 3025,
+   "sha256": "41e16c5bab6bd12c413131619051c54d2f37101ecac5078a7cde987e7b69563a"
+  },
+  "config/phase2_demand.yaml": {
+   "bytes": 3386,
+   "sha256": "bbb003c0b8939bb1b925e03c22d0af44ab18b0377bed9b2936dc76782d29b4fd"
+  },
+  "config/phase2_institutions.yaml": {
+   "bytes": 2631,
+   "sha256": "8ed58f84ec4973100d87a1fd95ad048c93ed30fd37d8a17f27480664fde1eeff"
+  },
+  "config/phase2_projects.yaml": {
+   "bytes": 2232,
+   "sha256": "3cb89792839d32c42810ba04b9e735a3852c10f46a6a4814399c3c355da0a67f"
+  },
+  "config/phase2_sources_institutions.yaml": {
+   "bytes": 2746,
+   "sha256": "cdffcb5ed3a7bc6e4b13bb92b04c9757ee14ef35973c18a2605e64785c2e8699"
+  },
+  "config/phase2_sources_projects.yaml": {
+   "bytes": 3204,
+   "sha256": "7b4907b9d31cab45ad5654114e68e3ed7955c019439983e12d0d92e72cb754c9"
+  },
+  "config/phase2_sources_transport.yaml": {
+   "bytes": 4231,
+   "sha256": "494a3ebce5fbb0799529835a0522f31453477b17c7b1e230e8156c58785b20f3"
+  },
+  "config/phase2_transport.yaml": {
+   "bytes": 4417,
+   "sha256": "f6984f263f4120142c9fbc5aae0efed76d6e87a92dc465bec4de88968aab340f"
+  },
+  "config/scenarios.yaml": {
+   "bytes": 4841,
+   "sha256": "08b3dc51b95a7ad44e10cdb6b259accacd46204bee70a458e93e94afbb03a533"
+  },
+  "config/sources.yaml": {
+   "bytes": 13627,
+   "sha256": "d4be156a73b3bb5e4e4025d0b487d380e4c1f2b282d2f8190deebc4f22a50bad"
+  },
+  "docs/assemblage_protocol.md": {
+   "bytes": 7492,
+   "sha256": "5df738d7c43fed7e53b32b966a209fdcaadab165f214f349016f14441fddee1c"
+  },
+  "docs/availability_report.md": {
+   "bytes": 6498,
+   "sha256": "1ca40dec517bc3252305a5315797a5359b60071f3ba0c48d6ed194adb1678f0b"
+  },
+  "docs/data_dictionary.md": {
+   "bytes": 6837,
+   "sha256": "39b3f7a496cf7d71ce3f175570b3684a0c45046aeb4761ea48142814b16bc435"
+  },
+  "docs/decision_log.md": {
+   "bytes": 16957,
+   "sha256": "aa5bc9544cb846270ff360459d6c7d7ef6d7cc25e9431fc5ba58acfdd8e08c12"
+  },
+  "docs/experiment_contract.md": {
+   "bytes": 7236,
+   "sha256": "8ac4aba1299b946839a2ea72ebbee467c2069411df7a8d9c17af0a1550414c61"
+  },
+  "docs/findings_memo.md": {
+   "bytes": 23256,
+   "sha256": "742f6c3b2bf4a0c1637841d48c8e30bd2c13c8c0811cc7580c8ee6d85e569534"
+  },
+  "docs/go_no_go.md": {
+   "bytes": 5245,
+   "sha256": "5b9f7d582a668cb6163241ae75d05c1663c2efa2fd063dca3f904c99ad756369"
+  },
+  "docs/holdout_2024_protocol.md": {
+   "bytes": 7502,
+   "sha256": "77872ea54f4d1e4f8c102e36c152ddad9b6d336e021c3a9a8de5f2343eeb17ef"
+  },
+  "docs/phase2/completion_report.md": {
+   "bytes": 12089,
+   "sha256": "52207deb020849c7e2479e7b450b11d209b64934340757dbd705ec54d2560839"
+  },
+  "docs/phase2/coy_exposure.md": {
+   "bytes": 9961,
+   "sha256": "0ae0f3393864f5d72ce58cfbc05cb8d5ad59cc4dd3a3329c4508977fb6c1b94f"
+  },
+  "docs/phase2/decisions_ws1.md": {
+   "bytes": 4699,
+   "sha256": "ae3e9fe717f2f8e5375d02ca7481d71a37a53d2d9c16ddd3c438d137dc7401b7"
+  },
+  "docs/phase2/decisions_ws2.md": {
+   "bytes": 4613,
+   "sha256": "37de779fc4c4dafea5ae6e5e71ae4ef3ffc4f729bb14c26768e967932f832b5b"
+  },
+  "docs/phase2/decisions_ws3.md": {
+   "bytes": 3981,
+   "sha256": "29b4f256437586fa07ecf1e80b24b5ea513393afbad200491e36deb8f6a9dbcb"
+  },
+  "docs/phase2/engine.md": {
+   "bytes": 9134,
+   "sha256": "7160750d6ca9e07db116f9817e1e1a7750dadec503ef619d9a8ea3a20b93d66a"
+  },
+  "docs/phase2/evaluation_registry.md": {
+   "bytes": 5866,
+   "sha256": "5080be8ce55fa717eb8e4be8212a2b5b024170ec45b9c9782e6fc15058075410"
+  },
+  "docs/phase2/evidence_to_claim.md": {
+   "bytes": 5508,
+   "sha256": "037a8be43f486f0a54718bca9830e6e9fd4a9e3c9722104f758e96dbb011e57a"
+  },
+  "docs/phase2/forecast_protocol.md": {
+   "bytes": 2824,
+   "sha256": "9f45740f9170476ce63607bc5d672db1db53af661a2b4f3169b00b84008f7308"
+  },
+  "docs/phase2/go_no_go.md": {
+   "bytes": 3693,
+   "sha256": "b07a8ad5de110d22f7c9ccaff9465788f56cf3739c5c49568ea121050624f7a1"
+  },
+  "docs/phase2/institutional_pilot.md": {
+   "bytes": 12005,
+   "sha256": "0c2856ea33ce3e81a92316dfb6df2431bc17c8aebe3e2ae27a660dabb8482c25"
+  },
+  "docs/phase2/pipeline_delivery.md": {
+   "bytes": 7932,
+   "sha256": "34fcf0d646c5c2653cff15e87ce9647deb85764501dac5e41c8be2e22bcfc2ab"
+  },
+  "docs/phase2/plan.md": {
+   "bytes": 5571,
+   "sha256": "c35a43aa8002a1e36d24a1e3f907df6132b2ba0a1d7021fbbba577f6d9a7725b"
+  },
+  "docs/phase2/project_audit.md": {
+   "bytes": 17624,
+   "sha256": "831dd6c36b3d33fdf14c9e53bca7000f932ee3b8615b92378c693e74a22f9091"
+  },
+  "docs/phase2/research_memo.md": {
+   "bytes": 3520,
+   "sha256": "e26c9235da4ade899897f3b1573ab2993b20da2d53f20bd36e123cace29a6ce5"
+  },
+  "docs/phase2/results_ledger.md": {
+   "bytes": 5191,
+   "sha256": "50ce1eabb01be91fd8cd1d92262e990f7de4f98509e2ba0e71f712058f2df4ec"
+  },
+  "docs/phase2/rezoning_audit.md": {
+   "bytes": 9617,
+   "sha256": "ae11affee2f3e57b3ed9ea740df2869c9637e06a4a6a682dfd42a9ec0b81a3b1"
+  },
+  "docs/phase2/transport_demand.md": {
+   "bytes": 16392,
+   "sha256": "71f89a5847b9fea5907edd99c2a66551d8789558a5433da5a4a23099dc3ecd46"
+  },
+  "docs/recalibration_protocol.md": {
+   "bytes": 5932,
+   "sha256": "3076f57a07385b26769b2041214718d652ed97d221cbbfb4d64375c4f1200198"
+  },
+  "docs/related_work.md": {
+   "bytes": 3472,
+   "sha256": "c008ddc12b7e5b5f93e1ef920943982629f92d27db8f6c526b203ed458f55993"
+  },
+  "docs/rezoning_event_study_protocol.md": {
+   "bytes": 14416,
+   "sha256": "9c3f5e84e0714a1959ddaa1cb57194058f947898747412c7ad249f5c4a6ff568"
+  },
+  "docs/size_fix_protocol.md": {
+   "bytes": 4672,
+   "sha256": "465ec198dd6781c0daf47bf41afe6c15723a2f5bff1fbc4d48067407f47e9ca0"
+  },
+  "docs/status_update.md": {
+   "bytes": 13666,
+   "sha256": "68b96bbfc3c8f9d9d81dae9812191efb30d075597fa1543441ea78b6db5b5b47"
+  },
+  "outputs/app/tract_nb_history.parquet": {
+   "bytes": 34218,
+   "sha256": "aa220e5d3789a010eb157d26acc93365172b698b3b0aae8748bb91810727117e"
+  },
+  "outputs/app/tracts.geojson": {
+   "bytes": 781836,
+   "sha256": "3d1a8cec60104117da08337b63eea6f24b2d7623e9fc0f45465922456fc3f907"
+  },
+  "outputs/audits/completion_lag_distribution.json": {
+   "bytes": 497,
+   "sha256": "b88421f22394e7280ffbae7cbf077b52e8ed976b6f782c35adb67946e3c5e1f9"
+  },
+  "outputs/audits/label_revision.csv": {
+   "bytes": 353,
+   "sha256": "204f78b8c29a15e6b6c08baba268025337466333286e7ddf08921fb442d23022"
+  },
+  "outputs/audits/linking_by_boro_full.csv": {
+   "bytes": 425,
+   "sha256": "74b0d49b3e6104bf38787dfb97df3b539e078b71ddd87a43c3a005774158a164"
+  },
+  "outputs/audits/linking_by_boro_h2024.csv": {
+   "bytes": 130,
+   "sha256": "adf35ea4c2804086c3f49845d4021ebf50848a1d5c7e0110a29332030e563c38"
+  },
+  "outputs/audits/linking_by_boro_smoke.csv": {
+   "bytes": 109,
+   "sha256": "f0acc4134ef3ffb1ddccacd407fd00475c1687d0d05f56c43179dab657cd0fdc"
+  },
+  "outputs/audits/linking_summary_full.csv": {
+   "bytes": 1037,
+   "sha256": "f4239380919f5a9c4b73c1c0d78ffa335ea0a5787e0c9f8eea6beb053bbb1c64"
+  },
+  "outputs/audits/linking_summary_h2024.csv": {
+   "bytes": 356,
+   "sha256": "5bef0bcb2b35732c7904fe85e485f50794664223f0eba40b189cc3816d353dee"
+  },
+  "outputs/audits/linking_summary_smoke.csv": {
+   "bytes": 847,
+   "sha256": "224d5742faea972712dd39411d7d87389e7021bdcc58d87b7a51747b5afea86a"
+  },
+  "outputs/audits/nb_duplicates_full.csv": {
+   "bytes": 53458,
+   "sha256": "4d8fc1e28f5d72ba567ed6874508ff057d03c2493217f4aad0f4fb44984c1246"
+  },
+  "outputs/audits/nb_duplicates_h2024.csv": {
+   "bytes": 53458,
+   "sha256": "4d8fc1e28f5d72ba567ed6874508ff057d03c2493217f4aad0f4fb44984c1246"
+  },
+  "outputs/audits/nb_duplicates_smoke.csv": {
+   "bytes": 7422,
+   "sha256": "4d9f73583f29af7b294f17f58a243eaca095a737c34a043876886226096dbe7c"
+  },
+  "outputs/audits/outcome_linking_full.csv": {
+   "bytes": 375531,
+   "sha256": "a9581490173dce4f7a1c556c39c66e32bd26b24e11a49f6407f35744337cb215"
+  },
+  "outputs/audits/outcome_linking_h2024.csv": {
+   "bytes": 78694,
+   "sha256": "af0eaf7700da970b678e7ce958385de118526e46f44dd2554e88d5b2ba9e9101"
+  },
+  "outputs/audits/outcome_linking_smoke.csv": {
+   "bytes": 98791,
+   "sha256": "64cc081a3e9921cd37f7725d70bb7477eaf64278123d40424fa453577a320d39"
+  },
+  "outputs/audits/panel_meta_full.json": {
+   "bytes": 112,
+   "sha256": "0043fdf7cc2079d71bb44ed1178c73fa11e42855e62d5756cd495401a34ebade"
+  },
+  "outputs/audits/panel_meta_h2024.json": {
+   "bytes": 113,
+   "sha256": "ac30967119b3f39310baf39ab04a03b08b70277affdf2864dd71415382af7aba"
+  },
+  "outputs/audits/panel_meta_smoke.json": {
+   "bytes": 110,
+   "sha256": "c83d5a983ceb83a7804db168e9545ea4179c66ae2cfd5248c1b347c002c68216"
+  },
+  "outputs/audits/permit_to_completion.csv": {
+   "bytes": 2925,
+   "sha256": "2cb9aa9a54960b869d1555e91419544b4dd39a6d6f8a5a296fa2bdc77b42ef76"
+  },
+  "outputs/audits/reconciliation_official_tract_totals.csv": {
+   "bytes": 885,
+   "sha256": "3adde2c7066e6ddd48a24c5a390ec773fb2253fd1674e8b8920b4e0f8a14f24a"
+  },
+  "outputs/audits/risk_set_full.csv": {
+   "bytes": 487,
+   "sha256": "9f221e191139a193cbcef4f054dda85ceb93542e0b36b7dc1bf59bb1aaddd101"
+  },
+  "outputs/audits/risk_set_h2024.csv": {
+   "bytes": 226,
+   "sha256": "41a1f2a989b58b60befa654d41c698ce4f4a1432b53400aff4712090b311700d"
+  },
+  "outputs/audits/risk_set_smoke.csv": {
+   "bytes": 459,
+   "sha256": "e0319678457a0404c84d8ac89ea5ac9c0e0dfda35cffbaf1ada91677f5e18293"
+  },
+  "outputs/audits/unit_conservation_full.csv": {
+   "bytes": 197,
+   "sha256": "cf5b496f28f9603f3cc3a542b613f36734ad5c337cb95d774416897f630bb2b5"
+  },
+  "outputs/audits/unit_conservation_h2024.csv": {
+   "bytes": 95,
+   "sha256": "bcc751abe1bd57d622d1d255601d96956e662a0e3bdbb547c288b478c05d08c4"
+  },
+  "outputs/audits/unit_conservation_smoke.csv": {
+   "bytes": 173,
+   "sha256": "e15b6749eec29815b7c676860fd55f6f958eeab7335011639c73505f2cd9aa3d"
+  },
+  "outputs/phase2/benchmarks/ws1_R1_bootstrap.csv": {
+   "bytes": 1021,
+   "sha256": "83d0364aab9f886c789b3a64d59db7b1e0cb5d122008dd196beddd42b6b5761b"
+  },
+  "outputs/phase2/benchmarks/ws1_R1_event_and_intervals.csv": {
+   "bytes": 1354,
+   "sha256": "e58334e13ea38b3efe8b98c2b8504d66c8674e7a6bf48832d0b8f8eeae86acda"
+  },
+  "outputs/phase2/benchmarks/ws1_R1_quantity_by_borough.csv": {
+   "bytes": 1895,
+   "sha256": "7b42c5c37e8ddb218c2579f6a27e7c4c616edf03fcba3103ceb904f7962c06d5"
+  },
+  "outputs/phase2/benchmarks/ws1_R2_portfolios.csv": {
+   "bytes": 1519,
+   "sha256": "4630842a64152be355f8867e41c978f7da1d14181ece4a93019c999c44e47ca1"
+  },
+  "outputs/phase2/benchmarks/ws1_R3_delivery_backtest.csv": {
+   "bytes": 2069,
+   "sha256": "d47d0b8a57f8c6c95b4cf51a2a89d841ea81217428f9c9c351af7fea31add7f5"
+  },
+  "outputs/phase2/benchmarks/ws1_R3_delivery_backtest_summary.csv": {
+   "bytes": 259,
+   "sha256": "95d9341b7200380a7cf62ea100109f036180d855d4621cb5c2b27bac70dac589"
+  },
+  "outputs/phase2/benchmarks/ws2_R4_bootstrap.csv": {
+   "bytes": 3804,
+   "sha256": "eb21696a8e33a647c25a01ffc1fa89717fa328d09594b20a6fd388981fe0f7de"
+  },
+  "outputs/phase2/benchmarks/ws2_R4_scores.csv": {
+   "bytes": 1176,
+   "sha256": "f83c7c242034e143dea5ec25e7567011b731b5147ce0d6c1fe2f0c161780eb8d"
+  },
+  "outputs/phase2/benchmarks/ws2_summary.json": {
+   "bytes": 1287,
+   "sha256": "59f632a09de821396867414ed461359b03d656f01e71ad4147065f9094c72ddc"
+  },
+  "outputs/phase2/benchmarks/ws3_r7_take_the_q_train.json": {
+   "bytes": 4959,
+   "sha256": "6dc2c8083396d3ccefe5ae7fee4871f0a7a7ac4d2bf57be26b7a29c0c61b5591"
+  },
+  "outputs/phase2/benchmarks/ws3_r8_remote_work_replay.json": {
+   "bytes": 3952,
+   "sha256": "0f12770546bfcebf63c4eed899f5057da6184b97027d69d80f9b8ca21d68712a"
+  },
+  "outputs/phase2/benchmarks/ws3_r8_tract_predictions.csv": {
+   "bytes": 357830,
+   "sha256": "6499cc2a7debddcbf4aa4daa0504b06f0c11d8128cd82fcbf74d8e0afdcdb47c"
+  },
+  "outputs/phase2/coy/coverage.json": {
+   "bytes": 1546,
+   "sha256": "14b806d837baa10a2ff2e1c3e460c3282cf3aeeaa11b3325a465964b5d08a152"
+  },
+  "outputs/phase2/coy/exposure_by_borough.csv": {
+   "bytes": 266,
+   "sha256": "8eea1ff0275b68e7b31cffc570e8555a6ca2a92bf250ff11dc4cbcd9adba71a7"
+  },
+  "outputs/phase2/coy/exposure_freeze.json": {
+   "bytes": 639,
+   "sha256": "17979da18c02264a1de23ad2f07806ff5c5f1c4a4ad31b0892441a3ca75cb316"
+  },
+  "outputs/phase2/coy/retro_descriptive.csv": {
+   "bytes": 3022,
+   "sha256": "e6ef3b9197e3df1096156d25e45aa0e7aa6f362091fe94fc891e69b31f00f193"
+  },
+  "outputs/phase2/coy/retro_units_rate_ratio.csv": {
+   "bytes": 916,
+   "sha256": "11eb6653721cd08e71901ac044cc41d3a99c7312fc6b01695b5c9e3d1773a4eb"
+  },
+  "outputs/phase2/coy/rule_table.csv": {
+   "bytes": 14026,
+   "sha256": "adfacda64089bfda1f2da6f24f26038de56a16f8c4a9065b0ffaf689fb13aff6"
+  },
+  "outputs/phase2/coy/unsupported_cases.csv": {
+   "bytes": 489,
+   "sha256": "dfbb40255d9fb2cf9cb13641658900d76ca45d399fc0aabc93178ee3f52662c2"
+  },
+  "outputs/phase2/demand/acs_ws3_2019.parquet": {
+   "bytes": 263947,
+   "sha256": "46a0773a64b2e92fcb2d1c01fb475ca02564390e2e5af4fa1b202bc70a2393e8"
+  },
+  "outputs/phase2/demand/acs_ws3_2023.parquet": {
+   "bytes": 274861,
+   "sha256": "82eedd9fef64456e7afcb7c41fc59499693efcd4971f446137d173df054b8c9a"
+  },
+  "outputs/phase2/demand/acs_ws3_2024.parquet": {
+   "bytes": 275489,
+   "sha256": "8be84b4f217b1c72a1408e02b34753373e2b915af9c93146b1efcb0948d57249"
+  },
+  "outputs/phase2/demand/base/arrays.npz": {
+   "bytes": 378184,
+   "sha256": "3e97ccd01abc5d84d9ab73efaee2d9a4ff7ade7c781986c370568f8436814a55"
+  },
+  "outputs/phase2/demand/base/groups.csv": {
+   "bytes": 1072,
+   "sha256": "993143af12667e4634af9dc5c859bfba472a9b62dbf0db27240dd4ec95bb8fea"
+  },
+  "outputs/phase2/demand/base/model.json": {
+   "bytes": 37023,
+   "sha256": "4e38576f0f060e1020b4434ccb7c11feceecc8d864224f9e5a2c4ba1f0bd6df3"
+  },
+  "outputs/phase2/demand/calibration.json": {
+   "bytes": 1540,
+   "sha256": "1bee49fb2b7adfd9df0eaeddd773cdf2fb47a3f0cf73c21b0e2286f53e3adcd0"
+  },
+  "outputs/phase2/demand/groups.csv": {
+   "bytes": 1622,
+   "sha256": "cd73f76c48cbcb2b94c89b554466bfc6c2effe5f208014daa6f51e47889baebc"
+  },
+  "outputs/phase2/demand/parameters.csv": {
+   "bytes": 1978,
+   "sha256": "a576d22985a39ccf74928c3ae60147fc4d5606b149b75dd7a7bded9c6b9fff79"
+  },
+  "outputs/phase2/demand/r2019/arrays.npz": {
+   "bytes": 382184,
+   "sha256": "a4eeaed4218402a14abb511699037c832ae5decbc7119c32fde1bca4751db699"
+  },
+  "outputs/phase2/demand/r2019/groups.csv": {
+   "bytes": 1114,
+   "sha256": "e0207ba79c5b1681862fd0f3af75f3f165520900be05e0f7601475b2bf337237"
+  },
+  "outputs/phase2/demand/r2019/model.json": {
+   "bytes": 37438,
+   "sha256": "411a82ba38c8ce042b99d77b77657a8132ab390e3ea865823b89c3906923638a"
+  },
+  "outputs/phase2/demand/scenario_checks.json": {
+   "bytes": 3812,
+   "sha256": "76ebaa6408d2761e20b58d04e08a92c39bbb4b5e4c4054f7578115e4598894bf"
+  },
+  "outputs/phase2/derived/holdout_boro_units_primary.csv": {
+   "bytes": 160,
+   "sha256": "164d63a2e2fdcafb961a7f3c3c45258703f03dd36f6a1b447c2aba05801d12c3"
+  },
+  "outputs/phase2/derived/test_tract_units.csv": {
+   "bytes": 124160,
+   "sha256": "2748f6ec870053d0e38f05c54fad01266e3fed0554bc39f457f655d089abcd52"
+  },
+  "outputs/phase2/engine/annual_city.csv": {
+   "bytes": 49564,
+   "sha256": "63109a25942f2def9db5e30fccc62b8466b61f6260b45e78bba149d9c38acca5"
+  },
+  "outputs/phase2/engine/checks.json": {
+   "bytes": 3442,
+   "sha256": "48b3cf279ac0033b1de018ac2a89041e806b2cb25af2f7a8045dc4e08d3d1430"
+  },
+  "outputs/phase2/engine/decomposition.csv": {
+   "bytes": 7285,
+   "sha256": "ec8946c49892d57ba4810d45764937d1297c8fc52982e96100459a65608f25d7"
+  },
+  "outputs/phase2/engine/interactions.csv": {
+   "bytes": 981,
+   "sha256": "9d6c0fa9c7176faf9d00105a87de3a75d21ad37304b273f002026581ce932768"
+  },
+  "outputs/phase2/engine/pipeline_inherited.parquet": {
+   "bytes": 261696,
+   "sha256": "f12ee8ec5f3d1d2ab2a8f58c848f76b073b252a701d84ec6ef304e5b8444d009"
+  },
+  "outputs/phase2/engine/pipeline_meta.json": {
+   "bytes": 12584,
+   "sha256": "88d0d3a3c484661d6b1121bf8ff55a76a92355f62803afa4a5743a323bf580e3"
+  },
+  "outputs/phase2/engine/run_meta.json": {
+   "bytes": 9703,
+   "sha256": "bb5a8abba1d6a211d761f766cb86ed81627ecda3179d2fa154e098dbbef00020"
+  },
+  "outputs/phase2/engine/sensitivity.csv": {
+   "bytes": 10088,
+   "sha256": "5b4d146193df5d846a2f6e5d0d5d13d1cdd14ce287660d69e6f530c103ddade0"
+  },
+  "outputs/phase2/engine/supply_parcels.parquet": {
+   "bytes": 21139591,
+   "sha256": "4ce89bb0d54a555c920d9625d81d9724daa7e4d12f36a67d1b4fd0d2e5aefb91"
+  },
+  "outputs/phase2/engine/supply_provenance.json": {
+   "bytes": 540,
+   "sha256": "74e027634e53f4110c4f64e22bcc6a83bfbcdd49212bfdf8112bb0c104b1fdf9"
+  },
+  "outputs/phase2/engine/totals_vs_baseline.csv": {
+   "bytes": 1007,
+   "sha256": "703f71f60759439d8d925065f435d6b90e37f2dcc478a07880037ec5a64b55c8"
+  },
+  "outputs/phase2/engine/tract_levels.parquet": {
+   "bytes": 24776,
+   "sha256": "9586fe8090779bc53198540d0c692501ef1024857157e1d0f4ce5fd77259c877"
+  },
+  "outputs/phase2/engine/tract_outputs.parquet": {
+   "bytes": 1600322,
+   "sha256": "abe62539205fbf57bc41bba943c7abfb6ffe7a8214bae3f2c53c79373a1eff0b"
+  },
+  "outputs/phase2/forecasts/R10_2027/manifest.json": {
+   "bytes": 2480,
+   "sha256": "bfce8cf6ed4d900a75f29c746af75e8c43e059e7d805141bdff08bddbcaba9be"
+  },
+  "outputs/phase2/forecasts/R10_2027/summary.json": {
+   "bytes": 1554,
+   "sha256": "80e241de4bce3d055404782c113df96295b3ca18a271ee6dae3dab5b9753009b"
+  },
+  "outputs/phase2/forecasts/R9_2026/manifest.json": {
+   "bytes": 2630,
+   "sha256": "15c5d1679fed71985907a42ef1265f1f53fd84329668c76b59e623acf4585d1b"
+  },
+  "outputs/phase2/forecasts/R9_2026/recalibration.json": {
+   "bytes": 474,
+   "sha256": "33c4358f43c3d9671af7c835ed51ff7f92176213cbeabac7f63a168ded3f7119"
+  },
+  "outputs/phase2/forecasts/R9_2026/summary.json": {
+   "bytes": 1656,
+   "sha256": "5684c6736b7f289b74684397cbd5a797745033eb35b112c752d39c218f2b33a2"
+  },
+  "outputs/phase2/institutions/alternatives.csv": {
+   "bytes": 38881,
+   "sha256": "68fd32d43706aa81d56fc005a686a8772d89df3c4747d9c2d53f0324213b5328"
+  },
+  "outputs/phase2/institutions/bunching_counts.csv": {
+   "bytes": 1317,
+   "sha256": "bf7fa481a2aa0c7c38b1bfcf393181e9c70e9f02797c8ccef95b9c116c36ba4e"
+  },
+  "outputs/phase2/institutions/bunching_histogram.csv": {
+   "bytes": 4327,
+   "sha256": "96bef7510c03ccbb8029a73ecb55089f74891f26fcd9fd5ebfbe51c8fb19483a"
+  },
+  "outputs/phase2/institutions/bunching_tests.csv": {
+   "bytes": 429,
+   "sha256": "ce30b9953b145508ec136eabd7a94b78f5aaaf5621030f6c5ea8db796397ddb4"
+  },
+  "outputs/phase2/institutions/cases.csv": {
+   "bytes": 15685,
+   "sha256": "74ee6b4bc8e3708dbce46c08f415292efdbb2916f6116654c36b38b6de69a246"
+  },
+  "outputs/phase2/institutions/expert_review_queue.csv": {
+   "bytes": 24108,
+   "sha256": "75847111aaee372ee78cffca3386bd4687eab220333093c41c43a40d61b651b6"
+  },
+  "outputs/phase2/institutions/pilot_metrics.json": {
+   "bytes": 1427,
+   "sha256": "70ccf00e2a822c1c6ebe5799c039752636048547d21bdbd86ab36b94ecd3424c"
+  },
+  "outputs/phase2/institutions/r4_bootstrap.csv": {
+   "bytes": 3804,
+   "sha256": "eb21696a8e33a647c25a01ffc1fa89717fa328d09594b20a6fd388981fe0f7de"
+  },
+  "outputs/phase2/institutions/r4_scores.csv": {
+   "bytes": 1176,
+   "sha256": "f83c7c242034e143dea5ec25e7567011b731b5147ce0d6c1fe2f0c161780eb8d"
+  },
+  "outputs/phase2/institutions/realized_vs_feasible.csv": {
+   "bytes": 1432,
+   "sha256": "319eeeab5de5aaebf069ca891302570ed411992a65ba3dcfb3856cf769ae2d11"
+  },
+  "outputs/phase2/institutions/rule_records.csv": {
+   "bytes": 24402,
+   "sha256": "c2cdf258ec6512a41f05b1ca78962ba8be94de1dfb3c5f1029facec8874d3465"
+  },
+  "outputs/phase2/ledger/contract11_coding_counts.json": {
+   "bytes": 1044,
+   "sha256": "7ff8f825adcd9a67f0650227635d07531507543c46ba6152c89d7093bc58c121"
+  },
+  "outputs/phase2/ledger/contract11_comparison.csv": {
+   "bytes": 959,
+   "sha256": "aa55dba393470d6e932c9b98879783bad1a70a7be9dbf87a60e39bdda311cf67"
+  },
+  "outputs/phase2/ledger/contract11_rescore.csv": {
+   "bytes": 5805,
+   "sha256": "6a72ba2d401e60632c4ba7810a0e051c9da3a994d8d01457886ad36b70b53d02"
+  },
+  "outputs/phase2/ledger/results_ledger.csv": {
+   "bytes": 59580,
+   "sha256": "b9865ba176cd7686ebff1dbded5d1cc432214fecafd390759861a9ef20279adc"
+  },
+  "outputs/phase2/pipeline/delivery_schedule.json": {
+   "bytes": 10161,
+   "sha256": "83d3fa1d8f248b711c9bb8f50eed41cf5ee340715279a4810abf0de0f1906987"
+  },
+  "outputs/phase2/pipeline/inventory_meta.json": {
+   "bytes": 1626,
+   "sha256": "e6bd5b9ae45982c08ebb841910ab402f0b37ebaa8317a36d15c33bbd0a87c8dc"
+  },
+  "outputs/phase2/pipeline/reconcile_2025_completions.csv": {
+   "bytes": 1026,
+   "sha256": "dd8bd08183182112eb65fe4bf67b6665499ebd051d4c601c441175d17101fabd"
+  },
+  "outputs/phase2/pipeline/reconcile_cohorts.csv": {
+   "bytes": 492,
+   "sha256": "cacc4d9c184052eab9e86cacc52f2bf76aca7af786efd7073a5eacda424e7e93"
+  },
+  "outputs/phase2/pipeline/transitions.json": {
+   "bytes": 39944,
+   "sha256": "25adf3df8ea7e934d7632b28197098057f3bdd884c18f49018a1f0a5c44e61f1"
+  },
+  "outputs/phase2/projects/audit_exante_nondevelopers_brooklyn_2024.csv": {
+   "bytes": 3555,
+   "sha256": "625260733077f05b052b246f33cd97d68563bf24d120c52f85ce45863c1d7fbf"
+  },
+  "outputs/phase2/projects/audit_large_projects_2024.csv": {
+   "bytes": 17371,
+   "sha256": "2aee0abadc915c60c682039492ffa447e9ace63a7b03f54e7fd6efb6101846c2"
+  },
+  "outputs/phase2/projects/label_audit_bis_sample.csv": {
+   "bytes": 9143,
+   "sha256": "e2bbef6730a233723d94da2c2c0abb799e1b85828577fcbb2d78470aec9dd344"
+  },
+  "outputs/phase2/projects/label_audit_separate_foundation_by_year_boro.csv": {
+   "bytes": 972,
+   "sha256": "488a95db2958737826c0d0801efe90dde77ad3497e172a25cafde570c2d3345b"
+  },
+  "outputs/phase2/projects/project_edges.csv": {
+   "bytes": 215528,
+   "sha256": "57b8d627edc36c6242f5a73a1c3bfd9868da7ed40f15456a4892580c38dbb0dd"
+  },
+  "outputs/phase2/projects/ratio_bridge.csv": {
+   "bytes": 5332,
+   "sha256": "72512ebaf4ac1b9722b567747489983ec5e4efb9611fbfb4749e2a1f5199360a"
+  },
+  "outputs/phase2/projects/waterfall_brooklyn_2024.csv": {
+   "bytes": 1214,
+   "sha256": "f4d830671f4b078fca56e01336813cb5d7c5239638a34759998fe5445c08e1db"
+  },
+  "outputs/phase2/projects/waterfall_brooklyn_2024_overlaps.csv": {
+   "bytes": 676,
+   "sha256": "89f062241c7bee71276a6dde8399b75ae855e96f04a4d058b447bf9728deb64d"
+  },
+  "outputs/phase2/rezoning_audit/audit_summary.json": {
+   "bytes": 5169,
+   "sha256": "95d530233b3faec151f5b1a48b9e977c04399e0682cf6be9bbd93e74eb5526fc"
+  },
+  "outputs/phase2/rezoning_audit/cohort_level.csv": {
+   "bytes": 524,
+   "sha256": "ee1ba43242580eb11a2ea5aaa9dd359cf700e7a4b3aeaebe98e6b31f71a35120"
+  },
+  "outputs/phase2/rezoning_audit/per_area_cumulative.csv": {
+   "bytes": 1684,
+   "sha256": "4f6fcdc423588d7fee2847073f334b16fb1138c7e5c72c1d6c6b1de62df4357d"
+  },
+  "outputs/phase2/rezoning_audit/plan_level.csv": {
+   "bytes": 536,
+   "sha256": "e8cf2c9aaf71a1b4df002f182233bda0802d84660f969815d8d064506c690278"
+  },
+  "outputs/phase2/rezoning_audit/timing_vs_certification.csv": {
+   "bytes": 2004,
+   "sha256": "6147d7a79100c6a3a0648edc2aec94e17e1b282ddcf5f5f687b631faaf51da15"
+  },
+  "outputs/phase2/transport/gtfs_feed_info.json": {
+   "bytes": 1814,
+   "sha256": "4c510c7986bd9e7db4c3638663275c55e9f364cc8e62c079f2c362b0e2cd5fb1"
+  },
+  "outputs/phase2/transport/gtfs_peak_headways.parquet": {
+   "bytes": 133581,
+   "sha256": "e5de7eb4dfe7f5908254b06d4d6fc2265f46c40d98bca61696b2109b0797ee5a"
+  },
+  "outputs/phase2/transport/gtfs_peak_segments.parquet": {
+   "bytes": 230729,
+   "sha256": "cdec298453ad61b55fcc60d6ef2c4b429133c5fb47caff2eb560fa473adf859f"
+  },
+  "outputs/phase2/transport/gtfs_stops.parquet": {
+   "bytes": 453721,
+   "sha256": "38e1e1d45204c1cf8b4e595d09c8e2503a6d04c98afd634baf7e6fdfb490550e"
+  },
+  "outputs/phase2/transport/network_summary.json": {
+   "bytes": 6199,
+   "sha256": "b518ed57e24636cfd77308c6e0bb2f63ff13c53436603d28c9b5e9980b60f0f4"
+  },
+  "outputs/phase2/transport/scenario_accessibility.csv": {
+   "bytes": 716953,
+   "sha256": "d538609a3045b5c335d00e0059f9b7cb4a0c5e35c082ce334332fe3b9fc83a4b"
+  },
+  "outputs/phase2/transport/tract_points.parquet": {
+   "bytes": 131385,
+   "sha256": "bdf884e2a50ffcc077dc0894d24b9b242c5b3d1e0c4b30c0450f6cb44a315c41"
+  },
+  "outputs/phase2/transport/tt_base.npz": {
+   "bytes": 742452,
+   "sha256": "f03855d803637c1e0ed59f40bb3e8bdda2cfe14db0c4184917c4361bec6f9649"
+  },
+  "outputs/phase2/transport/tt_base_meta.json": {
+   "bytes": 410,
+   "sha256": "69c512b71576b987ecc6dbc179c7a77dff5a91913ae6714a9d905362b8c3e041"
+  },
+  "outputs/phase2/transport/tt_g_freq.npz": {
+   "bytes": 742561,
+   "sha256": "c7e5320b5d226ce57cf52443a980ba5c5536925d87327a85f44fb51501fb034b"
+  },
+  "outputs/phase2/transport/tt_g_freq_meta.json": {
+   "bytes": 414,
+   "sha256": "cd1047252a290cedba2a0b5cab790b3bfe94754de589a9af1c5e1c79709b8613"
+  },
+  "outputs/phase2/transport/tt_pre_sas1.npz": {
+   "bytes": 742446,
+   "sha256": "799ef469df828854a7f4597582538bf79808097d8aa8cb22966e69fed12378ab"
+  },
+  "outputs/phase2/transport/tt_pre_sas1_meta.json": {
+   "bytes": 416,
+   "sha256": "a044ff2f9b2b35bdd2be4958abe6faa5b18d102d996464ad9fa88f638fc8fd27"
+  },
+  "outputs/phase2/transport/tt_sas2.npz": {
+   "bytes": 742438,
+   "sha256": "f487168af55baffb5211d7be2237fe66f2e406d5a94e35fbede3af25a15acf84"
+  },
+  "outputs/phase2/transport/tt_sas2_meta.json": {
+   "bytes": 456,
+   "sha256": "93ba9c4b16098603a088968d423e55c476137eca34f0ff3a2629740613d352db"
+  },
+  "outputs/runs/assemblage/asm_choice.json": {
+   "bytes": 503,
+   "sha256": "14f1978b7e82baae9c2009a66121fb683c978b62ea9a3c9ba224f0e6a0c683ff"
+  },
+  "outputs/runs/assemblage/posthoc_bootstrap.csv": {
+   "bytes": 1402,
+   "sha256": "3baf2c945c5ffde35daf2071a14a4f77ed75d2ad0fb642e1c5c238d834c05600"
+  },
+  "outputs/runs/assemblage/posthoc_scores.csv": {
+   "bytes": 4765,
+   "sha256": "422f4a8eaa8204e6396c5cd3f2fcd7ba60b7182537f9292686d2006e400c01ac"
+  },
+  "outputs/runs/assemblage/posthoc_size_scores.csv": {
+   "bytes": 1607,
+   "sha256": "5d8b573ac3bd1d8b9038796df806f069974096a404422a32d1de3f3553aed85d"
+  },
+  "outputs/runs/assemblage/validation_bootstrap.csv": {
+   "bytes": 701,
+   "sha256": "92ed2d271bcdbf11d69b322a73eee995c182e1e962c45ff12eef7916fd2b87bd"
+  },
+  "outputs/runs/assemblage/validation_scores.csv": {
+   "bytes": 2562,
+   "sha256": "18c78e2c2247d07b98863e9ddd3eb71e43f1a163be4f3e56fd2fb76167994108"
+  },
+  "outputs/runs/assemblage/validation_size_scores.csv": {
+   "bytes": 923,
+   "sha256": "e00410bb5eab583800dca134200d1fd362b06f5531cd6d0757181cfa35acbebb"
+  },
+  "outputs/runs/benchmark_full/by_origin_scores.csv": {
+   "bytes": 2835,
+   "sha256": "280e0bf6a879b871a86bb0829b172a11f2c4863c0f23ef39ef7fad852836c1c2"
+  },
+  "outputs/runs/benchmark_full/error_breakdown.csv": {
+   "bytes": 3864,
+   "sha256": "38d97f63296c48cef372b0d82eb0143b285c5d83de232d2d78bdec650b8f76d5"
+  },
+  "outputs/runs/benchmark_full/frozen_choices.json": {
+   "bytes": 669,
+   "sha256": "930fd0c814123b5dab108ec8a307643a79f4ac80b3ed9da8a09080c4c33a7945"
+  },
+  "outputs/runs/benchmark_full/geo_transfer_scores.csv": {
+   "bytes": 1996,
+   "sha256": "46c8e24df31b0b32d6cb4ce86dea3bd97ff5858df335481e3689cfdaa384c821"
+  },
+  "outputs/runs/benchmark_full/m3_postcoy_sensitivity.csv": {
+   "bytes": 1138,
+   "sha256": "99d09f33e7673c4e53ecfc826f596a3bb3d9a20f9e24eec2285a297beb84de4d"
+  },
+  "outputs/runs/benchmark_full/representative_errors.csv": {
+   "bytes": 5293,
+   "sha256": "2b38259615c20ebcc38d59e0dc77a51c40c31e65bc896da89d3a4d3940097011"
+  },
+  "outputs/runs/benchmark_full/test_bootstrap.csv": {
+   "bytes": 2348,
+   "sha256": "386180804a0c6f136725926c7c5dadd89f3ad1ba07bae84346443ba8364f2279"
+  },
+  "outputs/runs/benchmark_full/test_bootstrap_ai_subset.csv": {
+   "bytes": 505,
+   "sha256": "f10b5cc4c280868013a07f680ced2209b9f2bd8d170fc35fd296bdc2bbf46138"
+  },
+  "outputs/runs/benchmark_full/test_calibration.csv": {
+   "bytes": 2866,
+   "sha256": "c98621f509b4bcdfc95f79ae9c678b96566151ba748bcd178ef3dfb0bcb8bf10"
+  },
+  "outputs/runs/benchmark_full/test_opened.json": {
+   "bytes": 1023,
+   "sha256": "43085db0164fd4d5bb69c741a94065599f99e5ee0b51b5b337817360a0e642a8"
+  },
+  "outputs/runs/benchmark_full/test_scores.csv": {
+   "bytes": 4559,
+   "sha256": "6c00e54b1995209e9060ed43c2b3fa2a86dbb4adda90ab248c3d918c46fd2f3e"
+  },
+  "outputs/runs/benchmark_full/validation_scores.csv": {
+   "bytes": 6433,
+   "sha256": "3dac7535721c1d525c63c1511861efc1d85e0a478091c8975299d7bdf680800b"
+  },
+  "outputs/runs/holdout_2024/bootstrap.csv": {
+   "bytes": 6672,
+   "sha256": "e0ac156193c1f4c6a5afa3231e99982d7298352651c2ede2e3c77b267f1d902a"
+  },
+  "outputs/runs/holdout_2024/calibration.csv": {
+   "bytes": 7335,
+   "sha256": "de3c2278b2831566c753418f43d0b116f6b1d100ede0c68349203b852509856f"
+  },
+  "outputs/runs/holdout_2024/decisions.json": {
+   "bytes": 2870,
+   "sha256": "2c5fddce9c04ff336b7730f57c4553bd5e1ccc27d5a8460aef1a6669f49df58d"
+  },
+  "outputs/runs/holdout_2024/holdout_opened.json": {
+   "bytes": 1069,
+   "sha256": "62e426f7fa0f09f6a41ca9d2326b726e5d9939b3561cfea9d98c9412abd7deb1"
+  },
+  "outputs/runs/holdout_2024/scores.csv": {
+   "bytes": 17549,
+   "sha256": "bfac1aadc2ae93f3ec2661ab9d9cc698a9230be2ae433082728a85e6c2c81330"
+  },
+  "outputs/runs/holdout_2024/size_scores.csv": {
+   "bytes": 2951,
+   "sha256": "538d6434a5cd81ff3a6cb8ce70b84c5665f9e399d17cc11fad794d8ce57cf15c"
+  },
+  "outputs/runs/recalibration/calibration_params.json": {
+   "bytes": 1215,
+   "sha256": "326544516e4ceb38911bdb8391de299671ea8ceef339594ec6b835d8776a9cac"
+  },
+  "outputs/runs/recalibration/posthoc_bootstrap.csv": {
+   "bytes": 4721,
+   "sha256": "ad3af0ff252432422841c6e74aa1e8937a6c0af1de39b5f5fcda758765ceb25f"
+  },
+  "outputs/runs/recalibration/posthoc_scores.csv": {
+   "bytes": 5930,
+   "sha256": "a3af11be94dd372af14aa0ec0367ca4fdb0ccf806bc0c52785626d1e00c23f6c"
+  },
+  "outputs/runs/rezoning/actions.csv": {
+   "bytes": 27136,
+   "sha256": "34e315866114e5f145614484b1c020a2443d808ab52b33efc3a8c8a98c716ed8"
+  },
+  "outputs/runs/rezoning/estimates.csv": {
+   "bytes": 5545,
+   "sha256": "ff25cf9c664a6bc0591e7923d069e38aa4cb82dbe59565763a4fcfbee56992c1"
+  },
+  "outputs/runs/rezoning/estimates.json": {
+   "bytes": 1369,
+   "sha256": "30ddfe4cc40f9965e0c521e7211fc972ae84905a6e2616e48b27ee399065d154"
+  },
+  "outputs/runs/rezoning/matching_audit_K10.csv": {
+   "bytes": 1092,
+   "sha256": "240a3b3a86dcdea025b09246d9234fe11f475a8e274961c61de9981167ada2d5"
+  },
+  "outputs/runs/rezoning/matching_audit_K5.csv": {
+   "bytes": 1092,
+   "sha256": "22b9baa7d5f88d404111c8e4cc7595b5bc24b1380fad7140ff8132992765dc95"
+  },
+  "outputs/runs/rezoning/treatment_meta.json": {
+   "bytes": 261,
+   "sha256": "a8abd187c104d4b9985abe84534106de096b9898c2d75e27355acc9b76939a13"
+  },
+  "outputs/runs/rezoning/treatment_summary.csv": {
+   "bytes": 450,
+   "sha256": "eea2e1baaa7b16c11710eb934717859b0e50657b6e279ca3c40aad736ee01d10"
+  },
+  "outputs/runs/sizefix/size_choice.json": {
+   "bytes": 240,
+   "sha256": "5821c37f9c0d60d9650191d021cfeb2be479859020aed58fbc0ae349a6e2bfc5"
+  },
+  "outputs/runs/sizefix/validation_size_scores.csv": {
+   "bytes": 1833,
+   "sha256": "d498d2acb0928f17052a7a61b260b89aba0242599f78aa7f094108874e5add85"
+  },
+  "outputs/scenarios/annual_city.csv": {
+   "bytes": 4005,
+   "sha256": "c26d43dea238bd636c12634cfb003a43b91be740f0d9e5037805b25c89329800"
+  },
+  "outputs/scenarios/annual_city_with_diffs.csv": {
+   "bytes": 4025,
+   "sha256": "60deb2b95121757d1582577097c737c7122733240ed469eab175d10bde219838"
+  },
+  "outputs/scenarios/checks.json": {
+   "bytes": 408,
+   "sha256": "7059b748477cb6286ccaa00d370d2c2b190f21156ef19bde0ab7e179d9c7c606"
+  },
+  "outputs/scenarios/diagnostics.json": {
+   "bytes": 6294,
+   "sha256": "7d90867038767d789676199c79f008cbee31bcbfdcb7c7a65aae0e9e49b993cb"
+  },
+  "outputs/scenarios/inputs_provenance.json": {
+   "bytes": 563,
+   "sha256": "ed0ba397c977061d2281dbbf1a7955df28ebb14cc80de5c2b5d52b4d461993a5"
+  },
+  "outputs/scenarios/parameters_provenance.csv": {
+   "bytes": 2864,
+   "sha256": "bedf81c1dc87b8bc8488681f24675f7c6d0e61896cc9ef24df23cba218c2130d"
+  },
+  "outputs/scenarios/sensitivity.csv": {
+   "bytes": 17642,
+   "sha256": "c9d28a912ea637254d36cf2c43883de5bd44116925dc7ff0caebc660c789732a"
+  },
+  "outputs/zoning/audit_vs_pluto_by_district.csv": {
+   "bytes": 47735,
+   "sha256": "31018513845430f81ecd8928e5a5c69eb689e3b149fb7d059830a51ccede0ef9"
+  },
+  "outputs/zoning/audit_vs_pluto_summary.csv": {
+   "bytes": 932,
+   "sha256": "65839f1c0381f06b42e8f7af2630ce4baa14720ccd74ca5b8af015d028c6ab31"
+  },
+  "outputs/zoning/extraction_records_all.csv": {
+   "bytes": 539549,
+   "sha256": "c882c4029d20d95fd01bce9b7419efb069c3eb449a3f1f39f297e464ddbbb500"
+  },
+  "outputs/zoning/reuse_check.csv": {
+   "bytes": 3059,
+   "sha256": "47a306af1451df91b715fa53dd68dbe2804edda5b3ac999742c2d79ac2a51cc2"
+  },
+  "outputs/zoning/review_queue.csv": {
+   "bytes": 69827,
+   "sha256": "3e2b40efc84871709799cbe5fae1d24cb335e23afe60de249c763d4008cb828b"
+  }
+ },
+ "notes": "Load with NYCHWM_ROOT=<this directory>. No downloads, fitting or LLM calls at runtime.",
+ "total_bytes": 33097874
+}

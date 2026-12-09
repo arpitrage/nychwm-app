@@ -1,0 +1,5 @@
+{"frozen_file": "outputs/phase2/coy/coy_exposure_lots.parquet",
+ "sha256": "6334b5206e3cb0f599db78c544fda34c196b3831e647c34830da0c3519dbfb3e",
+ "rule_table_sha256": "adfacda64089bfda1f2da6f24f26038de56a16f8c4a9065b0ffaf689fb13aff6",
+ "built_at_local": "2026-12-08T16:07:18", "retro_outcomes_first_read_at_local": "2026-12-08T16:07:29",
+ "note": "Exposure was built from rules and the pre-reform physical state only; no permit outcome was read before the build. The retrospective look (class E) was run after. Outcomes for permits issued 2027-01-01..2029-12-31 are reserved (class U) and have not been observed by anyone in this project."}

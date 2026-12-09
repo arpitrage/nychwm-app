@@ -1,0 +1,49 @@
+# Scenario model parameters. class: estimated | measured | calibrated | assumed. far_sigma is the only parameter taken
+# from a quasi-experimental estimate (rezoning event study); external literature values were not verified, so none are
+# labeled external.
+start: "2026-07-01"
+years: 5
+
+parameters:
+  baseline_hazard:      {value: "M2a + S4 operational fit (origins 2020,2021,2023,2025) applied to PLUTO 26v3 state", class: estimated,
+                         note: "predictive correlations; NOT a policy response"}
+  completion_lag:       {value: "outputs/audits/completion_lag_distribution.json", class: estimated,
+                         note: "share of permitted units with first CO in year k; NB permits 2012-2023"}
+  stock_2026:           {value: "DCP tract table: cenunits20 + net completions 2020(Apr-Dec)..2026H1", class: measured}
+  rental_share:         {value: "ACS 2020-24: (renter occ + for-rent vacant + rented-not-occ)/HU", class: measured,
+                         note: "applied to admin stock -> rental stock (calibrated)"}
+  rent_index_base:      {value: "ACS 2020-24 median gross rent (2024$), borough median if missing", class: measured,
+                         note: "period estimate for EXISTING rental stock incl. regulated units; not asking rents"}
+  occupancy_base:       {value: "ACS 2020-24 renter occ / (renter occ + for rent + rented not occ)", class: measured}
+  gsf_per_unit:         {value: 1000, range: [800, 1200], class: assumed, note: "gross sq ft per new unit incl. common area"}
+  new_unit_rental_share: {value: 0.8, range: [0.6, 1.0], class: assumed, note: "share of new units entering the rental segment; owner segment not cleared"}
+  land_cost_share:      {value: 0.25, range: [0.15, 0.35], class: assumed, note: "theta: land/acquisition share of total development cost"}
+  feasibility_sigma:    {value: 0.30, range: [0.15, 0.60], class: assumed, note: "dispersion of parcel profitability around the threshold (log points); construction-cost channel"}
+  far_sigma:            {value: 2.0, range: [0.059, 2.0], class: estimated,
+                         note: "FAR channel's dispersion, set from the rezoning event study (outputs/runs/rezoning/estimates.json): permit-hazard multiplier 0.99 [0.45, 2.69] for neighborhood upzonings (mean dlog FAR 0.64) -> +25% FAR multiplier 1.00 [0.76, 1.41]. Point estimate <= 1 maps to the 2.0 cap (near-zero hazard response); 0.059 matches the interval's upper end. Wide interval: the old assumed 0.15-0.60 lies inside it"}
+  feasibility_center:   {value: "median tract log rent", class: calibrated, note: "only relative tract rents matter; rent premium for new units cancels"}
+  far_use_share:        {value: 1.0, range: [0.5, 1.0], class: assumed, note: "share of added FAR used by projects that proceed; the event study's units-per-lot multiplier (2.29 [0.61, 10.4]) implies a size response above the 1.0 cap but is too noisy to set it"}
+  demand_alpha:         {value: 1.0, range: [0.5, 2.0], class: assumed, note: "rent coefficient in tract nested-logit demand"}
+  nest_lambda:          {value: 0.7, range: [0.5, 1.0], class: assumed, note: "nesting parameter (lower = more within-city substitution)"}
+  outside_share:        {value: 0.2, class: assumed, note: "outside-option share of potential renter households; anchors the city rent level"}
+  demand_growth:        {value: 0.005, range: [0.0, 0.01], class: assumed, note: "annual growth of potential renter households"}
+  demolition_rule:      {value: "existing units lost at permit only on lots with <=2 buildings and <=20 units; larger lots = infill", class: assumed,
+                         note: "baseline losses ~1.1-1.3k units/yr vs 0.6-2.3k/yr demolition net units in DCP 2010-2025"}
+  rent_adjust_speed:    {value: 0.5, range: [0.25, 1.0], class: assumed, note: "share of the gap to market-clearing rent closed each year; occupancy absorbs the rest"}
+  rent_feedback_on_permits: {value: true, class: assumed, note: "tract revenue moves with the modeled rent index"}
+
+interventions:
+  upzone25:
+    description: "Hypothetical +25% to the simplified residential FAR/capacity limit for supported parcels in the selected area"
+    far_multiplier: 1.25
+    supported: "zone family R, ResidFAR>0, lotarea>0, no special purpose district, no historic district/landmark, not a condo billing lot, district covered by current-vintage AI extraction"
+    default_area: "citywide"
+  cost10:
+    description: "Hypothetical 10% reduction in construction (hard+soft, non-land) cost for all modeled development"
+    cost_multiplier: 0.90
+
+sensitivity_grid:
+  feasibility_sigma: [0.15, 0.30, 0.60]
+  far_sigma: [0.059, 0.30, 2.0]   # event-study interval end, the old shared default, the estimate
+  demand_alpha: [0.5, 1.0, 2.0]
+  delivery: ["base", "slow"]      # slow = completion lag shifted one year later

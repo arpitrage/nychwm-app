@@ -1,0 +1,17 @@
+{
+  "network": "pre_sas1",
+  "stations": 13963,
+  "route_stop_nodes": 21392,
+  "tracts": 2327,
+  "edges": 741547,
+  "tracts_with_access": 2320,
+  "new_stations": [],
+  "dijkstra_seconds": 26.7,
+  "share_pairs_fallback": 0.006062314021107202,
+  "share_pairs_walk_only": 0.008698544339177855,
+  "I": 2327,
+  "Z": 85,
+  "zones_in": 78,
+  "mean_time_to_zone": 66.46609497070312,
+  "jobs_45min_mean": 1378149.7735456016
+}

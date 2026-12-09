@@ -1,0 +1,38 @@
+# WS3 tract household demand model (docs/phase2/transport_demand.md). class: observed | calibrated | assumed
+vintages:
+  base:   {acs_end_year: 2024, lodes_year: 2023, stock: "mid-2026 DCP tract stock (cenunits20 + completions 2020ap..2026H1)", role: "scenario initialization"}
+  r2019:  {acs_end_year: 2019, lodes_year: 2019, stock: "mid-2019 DCP stock (cenunits20 - 2020Q1 completions - comp2019/2)", role: "R8 replay start",
+           remote_office_days: acs_implied}
+# acs_implied: remote-capable office days = 5 * (1 - ACS worked-from-home share of workers / remote-capable share), i.e. all ACS
+# WFH attributed to the remote-capable group and read as full days at home (approximation: ACS records the usual mode last week).
+income_bands:                     # household income, ACS B19001 bins; dollars of the ACS final year
+  low:  {lines: [2, 10], label: "< $50k"}      # B19001_002..010
+  mid:  {lines: [11, 14], label: "$50k-125k"}  # 011..014
+  high: {lines: [15, 17], label: ">= $125k"}   # 015..017
+top_bin_mean: 350000              # assumed mean of the $200k+ bin
+arrangements:
+  nonworking: {worker: false, remote_capable: false, office_days: 0.0}
+  onsite:     {worker: true, remote_capable: false, office_days: 5.0}      # assumed: all workdays on site
+  remote:     {worker: true, remote_capable: true, office_days: 3.0}       # assumed 2026 hybrid average; range [2.0, 4.5]
+remote_capable_proxy: "ACS C24010 Management, business, science and arts occupations share of employed residents (occupation-based proxy; not a measure of actual remote work)"
+workers_per_3plus: 3.3            # assumed workers in '3 or more workers' households (B08202)
+vot_share_of_wage: 0.5            # assumed (USDOT-style convention for local personal travel; not re-verified here)
+hours_per_year: 2080
+alpha: 2.0                        # assumed coefficient on log housing cost; range [1.0, 4.0]
+nonworking_outside_share: 0.10    # assumed outside pool for nonworking households (share of potential mass)
+outside_zone_outside_share: 0.5   # assumed: for workplace zones outside NYC, half the potential pool lives outside NYC
+earnings_map:                     # LODES earnings segments -> household income bands (labeled imputation)
+  low:  {SE01: 1.0, SE02: 1.0, SE03: 0.0}
+  mid:  {SE01: 0.0, SE02: 0.5, SE03: 0.5}
+  high: {SE01: 0.0, SE02: 0.0, SE03: 1.0}
+vacancy_clip: [0.02, 0.35]
+mobility_source: "ACS B07003: 1 - (same house 1 year ago / population 1+), citywide, applied to households (observed persons rate)"
+solver: {tol: 1.0e-10, max_iter: 500}
+outside_commute:                  # outside-NYC residents' commute (assumed): enters the outside option's utility, so office-day
+  nyc_workplace_minutes: 75       # changes also move the outside option (in-commuters' door-to-door one-way minutes, assumed)
+  nyc_workplace_fare_one_way: 8.0 # assumed commuter-rail/bus fare
+  outside_workplace_minutes: 30   # residents outside NYC who work outside NYC (assumed)
+  outside_workplace_fare_one_way: 0.0
+vacancy_elasticity: 0.5           # assumed (step() only): occupied share = (1 - v0) * exp(eta * log_cost), capped at 0.995;
+                                  # in the short run part of a stock change is absorbed by vacancy instead of price. Range [0, 2].
+                                  # eta = 0 reproduces the fixed-occupancy mover market. solve_static keeps vacancy fixed.

@@ -1,0 +1,49 @@
+# WS3 transport configuration (docs/phase2/transport_demand.md). Every number is labeled observed / assumed / hypothetical.
+service_date: "20261202"          # a regular Wednesday inside every feed's calendar (subway feed 2026-11-01..2027-05-15; bus feeds to 2027-01-02)
+peak_window: ["07:00:00", "09:00:00"]   # weekday AM peak; headway = 120 min / departures in window (observed from GTFS)
+wait_cap_min: 15                  # assumed: expected wait = min(headway/2, cap)
+walk_m_per_min: 80                # assumed 4.8 km/h
+walk_detour: 1.3                  # assumed crow-fly -> network distance factor
+access_radius_m: 1000             # crow-fly radius for walk access/egress to subway stations and bus stops
+transfer_walk_radius_m: 250       # walking links between nearby stations/stops (plus GTFS transfers.txt)
+direct_walk_max_m: 3000           # pure-walk trips allowed up to this crow-fly distance
+fallback: {speed_km_h: 12, fixed_min: 10, note: "assumed other-mode fallback where no transit path within 180 min"}
+max_minutes: 180
+fare:
+  local_one_way: 3.00             # observed: mta.info/fares-tolls read 2026-12-08 ('The fare is $3 for most riders')
+  express_bus_one_way: 7.25       # observed, same page; NOT applied path-by-path (flat local fare used; limitation)
+  note: "flat $3 per one-way transit trip incl. free transfers; OMNY weekly cap ignored; PATH/commuter rail in outside-zone fares below"
+ferries:                          # manual links (not in MTA GTFS). Assumed from NYC DOT published service; not re-verified here.
+  - {name: "Staten Island Ferry", a: [40.6437, -74.0736], b: [40.7013, -74.0132], minutes: 25, headway: 15, status: assumed}
+outside_zones:                    # outside-NYC workplace zones: time = transit time to the best gateway station + onward minutes (assumed)
+  NJ_HUDSON:   {gateways: ["E01", "D17"], onward_min: 15, extra_fare: 3.00, note: "PATH from WTC/Cortlandt, Herald Sq"}
+  NJ_OTHER:    {gateways: ["A28", "A27", "127"], onward_min: 40, extra_fare: 6.00, note: "NJ Transit from Penn / Port Authority"}
+  NASSAU:      {gateways: ["A28", "G06"], onward_min: 35, extra_fare: 8.00, note: "LIRR from Penn / Jamaica"}
+  SUFFOLK:     {gateways: ["A28", "G06"], onward_min: 75, extra_fare: 12.00, note: "LIRR"}
+  WESTCHESTER: {gateways: ["631", "621"], onward_min: 35, extra_fare: 9.00, note: "Metro-North from Grand Central / 125 St"}
+  CT_OTHER:    {gateways: ["631"], onward_min: 75, extra_fare: 15.00, note: "Metro-North New Haven line"}
+  NY_OTHER:    {gateways: ["631", "A28"], onward_min: 90, extra_fare: 15.00, note: "other NY counties"}
+workplace_zones:
+  manhattan_cbd_clusters: 24      # Manhattan CDs 101-108 (south of ~110 St) split into k-means clusters of job-weighted tract points
+  other: "community district (majority-lot CD of the tract in PLUTO 24v4)"
+networks:
+  base: {status: observed, description: "Fall 2026 GTFS: subway + SIR + all MTA buses, weekday AM peak; SI Ferry manual link"}
+  sas2:
+    status: "real proposal, gaps filled as labeled assumptions"
+    description: "Second Avenue Subway Phase 2: Q extended from 96 St to 125 St with stations at 106 St, 116 St, 125 St/Lexington (transfer to 4/5/6 at 125 St)"
+    opening_year: 2032   # assumed (MTA target dates have moved; not verified in this session)
+    route: Q
+    after_stop: Q05      # existing 96 St (Second Ave)
+    stations:            # coordinates: 106/116 St interpolated along the 2nd Av grid from Q03-Q05 spacing (assumed); 125 St at the 4/5/6 125 St complex
+      - {id: SAS106, name: "106 St (2 Av)", lat: 40.79081, lon: -73.94241, run_min: 1.8}
+      - {id: SAS116, name: "116 St (2 Av)", lat: 40.79730, lon: -73.93767, run_min: 1.8}
+      - {id: SAS125, name: "125 St (Lexington Av)", lat: 40.804138, lon: -73.937594, run_min: 2.5, transfer_to: "621"}
+    headway: "same as Q at 96 St (observed)"
+  g_freq:
+    status: hypothetical
+    description: "Service improvement: G line peak headway set to 5 minutes (from the observed ~8-10)"
+    route_headway_min: {G: 5}
+  pre_sas1:
+    status: "reconstruction (benchmark R7 only)"
+    description: "Fall 2026 GTFS with Second Avenue Subway Phase 1 removed: Q service at Lexington Av/63 St, 72 St, 86 St, 96 St deleted; Q ends at 57 St-7 Av. Pre-2017 Q service to Astoria is NOT restored (W serves Astoria in 2026). Current GTFS is not historical service."
+    remove_route_stops: {Q: ["B08", "Q03", "Q04", "Q05"]}

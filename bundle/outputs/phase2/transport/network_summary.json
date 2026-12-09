@@ -1,0 +1,170 @@
+{
+  "base": {
+    "label": "Current network (fall 2026)",
+    "status": "observed",
+    "description": "Fall 2026 GTFS: subway + SIR + all MTA buses, weekday AM peak; SI Ferry manual link",
+    "opening_year": null,
+    "use": "scenario",
+    "graph": {
+      "stations": 13963,
+      "route_stop_nodes": 21400,
+      "edges": 741571,
+      "tracts_with_access": 2320,
+      "new_stations": [],
+      "share_pairs_fallback": 0.006062314021107202,
+      "share_pairs_walk_only": 0.00867398261362245
+    },
+    "tract_zone_pairs_changed": 0.0,
+    "tracts_gaining_over_1min_to_jobweighted_zone": 0,
+    "max_minutes_saved": -0.0,
+    "max_minutes_lost": 0.0,
+    "mean_access45": 1381171.541597483,
+    "resident_weighted_mean_change_access45": 0.0,
+    "feeds": {
+      "subway": {
+        "service_date": "20261202",
+        "active_service_ids": 1,
+        "trips_on_date": 8498,
+        "route_stop_nodes_in_peak": 1631,
+        "segments": 1614,
+        "feed_version": "20261028-fall-2026-pick-with-long-term-supplements",
+        "feed_start": "20261101",
+        "feed_end": "20270515"
+      },
+      "bx": {
+        "service_date": "20261202",
+        "active_service_ids": 4,
+        "trips_on_date": 9709,
+        "route_stop_nodes_in_peak": 2637,
+        "segments": 2608,
+        "feed_version": "20261009",
+        "feed_start": "20261012",
+        "feed_end": "20270102"
+      },
+      "b": {
+        "service_date": "20261202",
+        "active_service_ids": 7,
+        "trips_on_date": 13371,
+        "route_stop_nodes_in_peak": 5458,
+        "segments": 5419,
+        "feed_version": "20261009",
+        "feed_start": "20261012",
+        "feed_end": "20270102"
+      },
+      "m": {
+        "service_date": "20261202",
+        "active_service_ids": 5,
+        "trips_on_date": 8575,
+        "route_stop_nodes_in_peak": 2628,
+        "segments": 2682,
+        "feed_version": "20261009",
+        "feed_start": "20261012",
+        "feed_end": "20270102"
+      },
+      "q": {
+        "service_date": "20261202",
+        "active_service_ids": 5,
+        "trips_on_date": 7603,
+        "route_stop_nodes_in_peak": 1977,
+        "segments": 1902,
+        "feed_version": "20261009",
+        "feed_start": "20261012",
+        "feed_end": "20270102"
+      },
+      "si": {
+        "service_date": "20261202",
+        "active_service_ids": 3,
+        "trips_on_date": 4523,
+        "route_stop_nodes_in_peak": 3394,
+        "segments": 3337,
+        "feed_version": "20261009",
+        "feed_start": "20261012",
+        "feed_end": "20270102"
+      },
+      "busco": {
+        "service_date": "20261202",
+        "active_service_ids": 8,
+        "trips_on_date": 11378,
+        "route_stop_nodes_in_peak": 3675,
+        "segments": 3544,
+        "feed_version": "20261012",
+        "feed_start": "20261012",
+        "feed_end": "20270102"
+      }
+    }
+  },
+  "sas2": {
+    "label": "Second Avenue Subway Phase 2",
+    "status": "real proposal, gaps filled as labeled assumptions",
+    "description": "Second Avenue Subway Phase 2: Q extended from 96 St to 125 St with stations at 106 St, 116 St, 125 St/Lexington (transfer to 4/5/6 at 125 St)",
+    "opening_year": 2032,
+    "use": "scenario",
+    "graph": {
+      "stations": 13965,
+      "route_stop_nodes": 21406,
+      "edges": 741686,
+      "tracts_with_access": 2320,
+      "new_stations": [
+        "SAS106",
+        "SAS116",
+        "SAS125"
+      ],
+      "share_pairs_fallback": 0.006062314021107202,
+      "share_pairs_walk_only": 0.008666041604608297
+    },
+    "tract_zone_pairs_changed": 0.02346874289036629,
+    "tracts_gaining_over_1min_to_jobweighted_zone": 7,
+    "max_minutes_saved": 9.509777069091797,
+    "max_minutes_lost": 0.0,
+    "mean_access45": 1382961.1852382484,
+    "resident_weighted_mean_change_access45": 1789.6436407653734,
+    "feeds": "same feeds as base"
+  },
+  "g_freq": {
+    "label": "G line every 5 minutes",
+    "status": "hypothetical",
+    "description": "Service improvement: G line peak headway set to 5 minutes (from the observed ~8-10)",
+    "opening_year": null,
+    "use": "scenario",
+    "graph": {
+      "stations": 13963,
+      "route_stop_nodes": 21400,
+      "edges": 741571,
+      "tracts_with_access": 2320,
+      "new_stations": [],
+      "share_pairs_fallback": 0.006062314021107202,
+      "share_pairs_walk_only": 0.008642403252194073
+    },
+    "tract_zone_pairs_changed": 0.12056927627088652,
+    "tracts_gaining_over_1min_to_jobweighted_zone": 23,
+    "max_minutes_saved": 1.5000038146972656,
+    "max_minutes_lost": 0.0,
+    "mean_access45": 1385301.0197563018,
+    "resident_weighted_mean_change_access45": 4129.478158818798,
+    "feeds": "same feeds as base"
+  },
+  "pre_sas1": {
+    "label": "Before Second Avenue Subway Phase 1 (reconstruction)",
+    "status": "reconstruction (benchmark R7 only)",
+    "description": "Fall 2026 GTFS with Second Avenue Subway Phase 1 removed: Q service at Lexington Av/63 St, 72 St, 86 St, 96 St deleted; Q ends at 57 St-7 Av. Pre-2017 Q service to Astoria is NOT restored (W serves Astoria in 2026). Current GTFS is not historical service.",
+    "opening_year": null,
+    "use": "benchmark R7 only (not a policy scenario)",
+    "graph": {
+      "stations": 13963,
+      "route_stop_nodes": 21392,
+      "edges": 741547,
+      "tracts_with_access": 2320,
+      "new_stations": [],
+      "share_pairs_fallback": 0.006062314021107202,
+      "share_pairs_walk_only": 0.008698544339177855
+    },
+    "tract_zone_pairs_changed": 0.0385449581637554,
+    "tracts_gaining_over_1min_to_jobweighted_zone": 0,
+    "max_minutes_saved": -0.0,
+    "max_minutes_lost": 12.220588684082031,
+    "mean_access45": 1378149.7735456016,
+    "resident_weighted_mean_change_access45": -3021.768051881446,
+    "feeds": "same feeds as base"
+  },
+  "_notes": "Frequency-based weekday AM-peak approximation of the fall-2026 MTA GTFS (subway, SIR, all MTA buses) plus a manual Staten Island Ferry link; walk access/egress within 1 km; assumed fallback for unreachable pairs. Current GTFS is not historical service. Outside-NYC zones use assumed onward times from gateway stations. A plain travel-time multiplier in demand.py is a sensitivity, not transit modeling."
+}

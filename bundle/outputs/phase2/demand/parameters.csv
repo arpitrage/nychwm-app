@@ -1,0 +1,21 @@
+parameter,value,range,class,note
+alpha,2.0,"[1.0, 4.0]",assumed,coefficient on log housing-cost index in location utility; NOT cited or estimated
+gamma_low/mid/high,"{""low"": 19.021, ""mid"": 23.748, ""high"": 18.257}",,calibrated,"matches LODES mean commute minutes on the model matrix (initialization, not identification)"
+"A[i,g], Vout[z,g]",arrays,,calibrated,exact fit to baseline tract households by group and outside shares
+office_days onsite,5.0,,assumed,all workdays on site
+office_days remote-capable (2026),3.0,"[2.0, 4.5]",assumed,hybrid average; ACS WFH does not identify hybrid days
+remote-capable share,0.468,,observed proxy,"ACS C24010 management/business/science/arts share of employed residents; occupation proxy, not actual remote work"
+group composition,independence within tract,,imputed,income x work status x occupation joint not observed
+workers per working household,1.587,,observed (ACS B08202) + assumed 3.3 for 3+,scales commute cost
+VOT share of wage,0.5,,assumed,conventional; not re-verified in this session
+band incomes,"{""low"": 23143, ""mid"": 83996, ""high"": 259498}",,observed (ACS B19001 bins) + assumed top-bin mean $350k,
+transit fare one way,3.0,,observed,"mta.info/fares-tolls, 2026-12-08; flat, OMNY cap ignored"
+outside commute (to NYC jobs),"75 min, $8 one way",,assumed,enters the outside option
+outside commute (to outside jobs),"30 min, $0",,assumed,
+nonworking outside share,0.1,,assumed,potential pool for nonworkers
+out-of-city workplace outside share,0.5,,assumed,
+in-commuter pool,1399118,,observed (LODES 2023 JT01) scaled to ACS households,
+vacancy v0,"tract ACS vacant share, clipped [0.02,0.35]",,observed,occupied target = stock x (1 - v0)
+mobility,0.0982,,observed (ACS B07003 persons) applied to households,step() only
+vacancy_elasticity,0.5,"[0, 2]",assumed,step() only: short-run occupancy response
+earnings map,SE01+SE02->low; SE02/SE03->mid; SE03->high,,imputed,LODES earnings segments to household income bands

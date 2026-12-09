@@ -1,0 +1,37 @@
+# Workstream 2: institutional alternatives pilot, City of Yes exposure, rezoning audit.
+# Read by humans and by docs; the code (src/nychwm/{institutions,coy,rezoning_audit}.py) carries the same constants.
+extraction:
+  method: "in-session Claude extraction (Claude Code fork, model claude-opus-5-5); no paid API"
+  excerpt_rule: "every rule record carries a verbatim excerpt located by regex in a cached source; no excerpt -> confidence unverified/unavailable"
+  expert_review: "none performed; outputs/phase2/institutions/expert_review_queue.csv has blank reviewer fields"
+documents:
+  zr_pre: {id: zr_2024_10_02, applies: "2016-03-22..2024-12-04 for the FAR tables (phase-1 section-hash check: FAR tokens unchanged 2019-2024)"}
+  zr_post: {id: zr_2025_03_21, applies: "2024-12-05.."}
+  hpd_485x: {id: hpd_485x_page, note: "secondary source; RPTL 485-x statute fetch returned HTTP 403 and was not retried"}
+  hpd_ih: {id: hpd_inclusionary_page}
+pilot:
+  case_groups:
+    brooklyn_2024_large: "all Brooklyn lots with an NB event of >=100 units in the 2024 holdout labels (14)"
+    large_2025: "largest 2025-origin NB events per borough: MN 2, BX 3, BK 2, QN 3, SI 1 (10 distinct lots realized)"
+    threshold_485x: "NB filings after 2024-04-20 with 95-105 or 145-155 proposed units, one per block (5 found)"
+    nondeveloper_2024: "private, non-institutional, R6+ lots 20k-300k sf, FAR utilization < 0.3, no 2024 event (8)"
+  alternatives: [A0_wait_no_build, A1_as_of_right_existing_lot, A2_common_owner_block_assemblage,
+                 A3_affordability_linked_density, A4_conversion, T_485x_option_at_scale]
+  gsf_per_unit: 1000
+  realized_outcome_is_post_origin: true
+r4_comparison:
+  specs: {R1_structured: "base+asm", R2_plus_pipeline: "base+asm+pipeline", R3_plus_alternatives: "base+asm+pipeline+alt"}
+  alt_features: [alt_far_std, alt_far_aff, alt_cap_std_sqft, alt_cap_aff_sqft, alt_asm_cap_aff_sqft, alt_mih_area,
+                 alt_conv_eligible, alt_conv_sqft]
+  folds: [{fit: [2020, 2021], score: 2023}, {fit: [2020, 2021, 2023], score: 2025}]
+  hyperparameters: "frozen phase-1 M2 choices for all three specs; size model S4"
+  evidence_class: E
+bunching:
+  thresholds: [6, 11, 30, 100, 150]
+  periods: {pre_421a: "2019-01-01..2022-06-15", gap: "2022-06-16..2024-04-19", post_485x: "2024-04-20..2026-06-30"}
+  role: "diagnostic hypothesis test of excess mass; not a regression-discontinuity design"
+coy:
+  adoption: "2024-12-05"
+  physical_state: "PLUTO 24v4"
+  retro_window: {pre: "2023-07-01..2024-12-04", post: "2024-12-05..2026-06-30", class: E}
+  reserved_window: {permits: "2027-01-01..2029-12-31", class: U}

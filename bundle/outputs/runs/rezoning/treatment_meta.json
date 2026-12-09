@@ -1,0 +1,12 @@
+{
+  "control_pool": 688304,
+  "stable_zone_lots": 828052,
+  "lookup_zones": 171,
+  "zone1_missing": 67,
+  "intensive_dlogfar": {
+    "mean": 0.6833967263160395,
+    "median": 0.5596157879354227,
+    "p10": 0.1996130539040158,
+    "p90": 1.1631508098056809
+  }
+}

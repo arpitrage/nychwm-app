@@ -1,0 +1,17 @@
+{
+  "network": "base",
+  "stations": 13963,
+  "route_stop_nodes": 21400,
+  "tracts": 2327,
+  "edges": 741571,
+  "tracts_with_access": 2320,
+  "new_stations": [],
+  "dijkstra_seconds": 32.3,
+  "share_pairs_fallback": 0.006062314021107202,
+  "share_pairs_walk_only": 0.00867398261362245,
+  "I": 2327,
+  "Z": 85,
+  "zones_in": 78,
+  "mean_time_to_zone": 66.43222045898438,
+  "jobs_45min_mean": 1381171.541597483
+}

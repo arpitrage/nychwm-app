@@ -1,0 +1,9 @@
+cohort,linked_jobs,link_methods,treated,controls_pool,dropped_no_match,logit_risk_sd
+2016,12346,"{'exact_bbl': 8042, 'apportionment_bbl': 4082, 'spatial_nearest_same_block': 222}",1614,682708,0,1.7758216783393488
+2017,12241,"{'exact_bbl': 7945, 'apportionment_bbl': 4070, 'spatial_nearest_same_block': 226}",741,682773,2,1.8156760965810155
+2018,11763,"{'exact_bbl': 7798, 'apportionment_bbl': 3791, 'spatial_nearest_same_block': 174}",488,682782,0,1.7582682387546607
+2019,11515,"{'exact_bbl': 7735, 'apportionment_bbl': 3626, 'spatial_nearest_same_block': 154}",229,682881,0,1.7840361370455269
+2020,10349,"{'exact_bbl': 7297, 'apportionment_bbl': 2953, 'spatial_nearest_same_block': 99}",27,682888,0,1.748387123152612
+2021,9567,"{'exact_bbl': 7176, 'apportionment_bbl': 2316, 'spatial_nearest_same_block': 75}",795,683658,1,1.7576516398692874
+2022,7898,"{'exact_bbl': 5997, 'apportionment_bbl': 1844, 'spatial_nearest_same_block': 57}",255,683658,0,1.7374527004891942
+2023,6455,"{'exact_bbl': 5058, 'apportionment_bbl': 1367, 'spatial_nearest_same_block': 30}",103,683658,0,1.732279942656693

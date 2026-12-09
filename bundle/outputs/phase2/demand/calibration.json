@@ -1,0 +1,32 @@
+{
+  "vintage": "base",
+  "I": 2231,
+  "G": 9,
+  "Z": 86,
+  "nyc_households": 3458925.309823936,
+  "outside_pool": 1399117.8691705428,
+  "gamma_band": {
+    "low": 19.021296980218175,
+    "mid": 23.74791887390607,
+    "high": 18.25736143003042
+  },
+  "lodes_mean_commute_min_by_band": {
+    "low": 56.00160088225992,
+    "mid": 53.03170075951352,
+    "high": 51.90665033732356
+  },
+  "acs_mean_commute_min_reported": 44.03732552027865,
+  "calibration_max_rel_error": 7.047686642650709e-12,
+  "static_solve_seconds": 0.028,
+  "step_seconds": 0.01,
+  "static_resid": 2.999822612537173e-12,
+  "step_zero_shock_max_abs_log_cost": 0.0,
+  "wfh_share_acs": 0.16893858237553747,
+  "transit_share_acs": 0.4400563190584692,
+  "remote_capable_share_proxy": 0.46803923530087593,
+  "nonworking_hh_share": 0.2734486912163086,
+  "mobility": 0.09817850418012519,
+  "wph": 1.5873843392423834,
+  "what_is_calibrated": "A[i,g] reproduces imputed ACS households by tract and group exactly; Vout[z,g] reproduces the LODES share of each workplace zone's jobs held by non-NYC residents (assumed shares for out-of-city zones and nonworkers); gamma[band] matches the LODES mean commute time of NYC-resident workers on the model's own travel-time matrix. This is initialization: it does not identify any response elasticity.",
+  "gap_note": "LODES-on-matrix mean commute (52-56 min) exceeds the ACS self-reported mean (44 min): the matrix is transit/walk only, measured to job-weighted zone centroids, and LODES includes drivers. gamma is calibrated on the matrix."
+}

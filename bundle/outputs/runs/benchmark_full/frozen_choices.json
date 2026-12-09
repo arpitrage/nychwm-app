@@ -1,0 +1,32 @@
+{
+  "choices": {
+    "M1": {
+      "C": 0.01
+    },
+    "M2": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 31,
+      "min_samples_leaf": 200,
+      "l2_regularization": 1.0,
+      "max_iter": 400
+    },
+    "M2_pipeline": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 31,
+      "min_samples_leaf": 200,
+      "l2_regularization": 1.0,
+      "max_iter": 400
+    },
+    "M3": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 31,
+      "min_samples_leaf": 200,
+      "l2_regularization": 1.0,
+      "max_iter": 400
+    }
+  },
+  "frozen_at": "2026-12-07T13:49:50",
+  "panel_hash": "316f2f4e578a72f2",
+  "has_ai": true,
+  "contract_version": "1.0"
+}

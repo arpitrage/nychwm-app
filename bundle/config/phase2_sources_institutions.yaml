@@ -1,0 +1,44 @@
+# WS2 (institutions, City of Yes exposure, rezoning audit) source registry. Every URL was discovered on 2026-12-08 from the
+# NYC Open Data catalog API (api.us.socrata.com/api/catalog/v1) or is a URL given in the phase-2 spec. The acquisition step
+# records the actual HTTP result in data/acquisition_log.jsonl. publication_evidence is from Socrata metadata where present.
+sources:
+  - id: dcp_transit_zones_2025
+    url: "https://data.cityofnewyork.us/resource/6ztr-wgff.geojson?$limit=100000"
+    publication_evidence: "Socrata 6ztr-wgff created/published 2025-12-09 (after City of Yes adoption 2024-12-05)"
+    intended_use: coy_exposure
+    role: "Manhattan Core/LIC parking areas, Inner and Outer Transit Zone, Special 25-241 areas (parking channel)"
+  - id: dcp_transit_zones_2025_meta
+    url: "https://data.cityofnewyork.us/api/views/6ztr-wgff.json"
+    intended_use: documentation
+  - id: dcp_greater_transit_zone_2025
+    url: "https://data.cityofnewyork.us/resource/vhqf-adkz.geojson?$limit=100000"
+    publication_evidence: "Socrata vhqf-adkz published 2025-12-09"
+    intended_use: coy_exposure
+    role: "Greater Transit Zone incl. the qualifying-residential-site variant (gtz_qs) for ZR 12-10"
+  - id: dcp_greater_transit_zone_2025_meta
+    url: "https://data.cityofnewyork.us/api/views/vhqf-adkz.json"
+    intended_use: documentation
+  - id: dcp_appendix_i_transit_zones
+    url: "https://data.cityofnewyork.us/resource/dpnc-b2hd.geojson?$limit=100000"
+    publication_evidence: "Socrata dpnc-b2hd created 2016-07-05, rows updated 2025-12-09 (pre-reform Transit Zone = Appendix I boundary)"
+    intended_use: coy_exposure
+    role: "pre-reform Transit Zone (ZQA 2016 parking waivers for affordable/senior housing)"
+  - id: dcp_appendix_i_transit_zones_meta
+    url: "https://data.cityofnewyork.us/api/views/dpnc-b2hd.json"
+    intended_use: documentation
+  - id: hpd_inclusionary_page
+    url: "https://www.nyc.gov/site/hpd/services-and-information/inclusionary-housing.page"
+    intended_use: institution
+    role: "MIH / UAP program description (verification of UAP affordability terms)"
+  - id: hpd_485x_page
+    url: "https://www.nyc.gov/site/hpd/services-and-information/tax-incentives-485-x.page"
+    intended_use: institution
+  - id: nysenate_rptl_485x
+    url: "https://www.nysenate.gov/legislation/laws/RPT/485-X"
+    intended_use: institution
+    role: "statutory text of RPTL 485-x (thresholds by size, geography, tenure; wages)"
+  - id: dcp_nta2020
+    url: "https://data.cityofnewyork.us/resource/9nt8-h7nd.geojson?$limit=1000"
+    publication_evidence: "Socrata 9nt8-h7nd (2020 NTAs), rows updated 2026-11-02"
+    intended_use: institution
+    role: "485-x Zone A / Zone B are defined by NTA codes (HPD 485-x page)"

@@ -1,0 +1,21 @@
+{
+  "network": "sas2",
+  "stations": 13965,
+  "route_stop_nodes": 21406,
+  "tracts": 2327,
+  "edges": 741686,
+  "tracts_with_access": 2320,
+  "new_stations": [
+    "SAS106",
+    "SAS116",
+    "SAS125"
+  ],
+  "dijkstra_seconds": 25.9,
+  "share_pairs_fallback": 0.006062314021107202,
+  "share_pairs_walk_only": 0.008666041604608297,
+  "I": 2327,
+  "Z": 85,
+  "zones_in": 78,
+  "mean_time_to_zone": 66.41564178466797,
+  "jobs_45min_mean": 1382961.1852382484
+}

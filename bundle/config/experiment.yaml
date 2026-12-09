@@ -1,0 +1,58 @@
+# Frozen experiment configuration (see docs/experiment_contract.md). Written BEFORE any model comparison.
+contract_version: "1.0"
+frozen_at: "2026-12-07"
+seed: 20261207
+
+origins:
+  # origin date -> PLUTO vintage published before it, ACS release published before it,
+  # as-of Housing DB release published before it (pipeline variant only), ZR snapshot dated before it.
+  2020: {date: "2020-01-01", pluto: "19v2", acs_end_year: 2018, hdb_asof: null,  zr: "zr_2019_12_23", role: train}
+  2021: {date: "2021-01-01", pluto: "20v8", acs_end_year: 2019, hdb_asof: "20q2", zr: "zr_2020_12_21", role: train}
+  2023: {date: "2023-01-01", pluto: "22v3", acs_end_year: 2021, hdb_asof: "22q2", zr: "zr_2021_11_29", role: validation}
+  2025: {date: "2025-01-01", pluto: "24v4", acs_end_year: 2023, hdb_asof: "24q2", zr: "zr_2024_10_02", role: test}
+
+horizon_months: 12
+label_source: "hdb_26q2_project"        # 26q2.1, inactive included; reconstructed historical benchmark
+label_coverage_end: "2026-06-30"        # 2025 window ends 2025-12-31 -> matured 6 months before data cutoff
+
+fits:
+  validation_fit: {train_origins: [2020, 2021], eval_origin: 2023}
+  test_fit:       {train_origins: [2020, 2021, 2023], eval_origin: 2025}
+
+event:
+  job_type: "New Building"
+  min_classaprop: 1                     # proposed Class A units >= 1
+  permit_field: "datepermit"            # first partial permit (DOB status Q)
+  keep_withdrawn_after_permit: true     # genuine permit events are kept even if later withdrawn/inactive
+  dedupe: "same BBL & same BIN & NB & proposed units within max(1, 5%) & permits within 365 days -> keep earliest"
+
+risk_set:
+  require_lotarea_gt: 0
+  exclude_active_pipeline: "lot linked to an NB job permitted in [origin-5y, origin) and not completed before origin"
+
+linking:
+  order: [exact_bbl, apportionment_bbl_later_vintage, spatial_nearest_same_block]
+  spatial_max_ft: 250
+  ambiguous_if_second_within_ft: 15
+
+primary_metric: "event log loss on the sealed test origin (natural prevalence)"
+secondary_metrics: [brier, average_precision, top_decile_event_capture, top_decile_unit_capture,
+                    parcel_unit_mae, tract_unit_mae, city_aggregate_bias, borough_aggregate_bias]
+uncertainty:
+  method: "paired cluster bootstrap over community districts"
+  reps: 500
+geo_holdout:
+  method: "hold out ~20% of community districts (seeded) entirely from fitting; evaluate on them at 2025"
+  share: 0.2
+
+tuning:
+  budget: "fixed small grid, chosen on validation log loss only"
+  m1_logit_C: [0.01, 0.1, 1.0]
+  m2_grid:
+    - {learning_rate: 0.05, max_leaf_nodes: 31, min_samples_leaf: 200, l2_regularization: 1.0, max_iter: 400}
+    - {learning_rate: 0.05, max_leaf_nodes: 63, min_samples_leaf: 100, l2_regularization: 1.0, max_iter: 400}
+    - {learning_rate: 0.1,  max_leaf_nodes: 15, min_samples_leaf: 400, l2_regularization: 0.0, max_iter: 300}
+  early_stopping: "internal 10% validation split of the training origins (never the evaluation origin)"
+
+smoke:
+  boros: ["5"]   # Staten Island only; real data

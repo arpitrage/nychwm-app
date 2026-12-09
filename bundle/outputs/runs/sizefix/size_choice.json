@@ -1,0 +1,10 @@
+{
+  "choice": "S4",
+  "rule": "min Poisson deviance on 2023 validation events; tie (<=2%) -> 50+ size ratio closest to 1",
+  "tied": [
+    "S2",
+    "S4"
+  ],
+  "frozen_at": "2026-12-07T15:20:39",
+  "protocol": "docs/size_fix_protocol.md"
+}

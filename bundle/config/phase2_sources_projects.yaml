@@ -1,0 +1,32 @@
+# WS1 (projects / pipeline) source registry. Entry points supplied in the phase-2 spec; each fetch is cached, hashed and
+# logged to data/acquisition_log.jsonl by nychwm.acquire.fetch. Publication dates are verified from the Socrata metadata
+# (createdAt / publicationDate / rowsUpdatedAt), never assumed.
+sources:
+  - {id: hdb_projects_meta_2026, url: "https://data.cityofnewyork.us/api/views/br6q-ssj3.json", intended_use: documentation,
+     role: "Housing Database project-level files metadata (definitions, dates)"}
+  - {id: tax421a_ext_loi_meta, url: "https://data.cityofnewyork.us/api/views/pq4c-wbq4.json", intended_use: documentation,
+     role: "421-a extension letters of intent: metadata (first public date, column definitions)"}
+  - {id: tax421a_ext_loi, url: "https://data.cityofnewyork.us/api/views/pq4c-wbq4/rows.csv?accessType=DOWNLOAD", intended_use: audit,
+     role: "421-a extension letters of intent (registrations of intent; diagnosis only, never an earlier-origin predictor)"}
+  - {id: tax485x_reg_meta, url: "https://data.cityofnewyork.us/api/views/rrtd-iyd7.json", intended_use: documentation,
+     role: "485-x prospective registrations: metadata"}
+  - {id: tax485x_reg, url: "https://data.cityofnewyork.us/api/views/rrtd-iyd7/rows.csv?accessType=DOWNLOAD", intended_use: audit,
+     role: "485-x prospective registrations (reported intentions)"}
+  - {id: hpd_421a_page, url: "https://www.nyc.gov/site/hpd/services-and-information/tax-incentives-421-a.page", intended_use: documentation,
+     role: "HPD 421-a program page (rules, deadlines)"}
+  - {id: hpd_485x_page, url: "https://www.nyc.gov/site/hpd/services-and-information/tax-incentives-485-x.page", intended_use: documentation,
+     role: "HPD 485-x program page"}
+  - {id: rpt_485x_statute, url: "https://www.nysenate.gov/legislation/laws/RPT/485-X", intended_use: documentation,
+     role: "NY Real Property Tax Law 485-X (statute text)"}
+  # added after the first audit pass: the 2024 Brooklyn large projects carry HPD project ids, so HPD's public production
+  # records (with project start dates) and DOB permit-level records (to see foundation vs NB permits) are needed
+  - {id: hpd_production_bldg_meta, url: "https://data.cityofnewyork.us/api/views/hg8x-zxpr.json", intended_use: documentation,
+     role: "Affordable Housing Production by Building: metadata"}
+  - {id: hpd_production_bldg, url: "https://data.cityofnewyork.us/api/views/hg8x-zxpr/rows.csv?accessType=DOWNLOAD", intended_use: audit,
+     role: "HPD-financed production by building (project start = financing close); public with lag; audit/diagnosis"}
+  - {id: dob_now_permits_meta, url: "https://data.cityofnewyork.us/api/views/rbx6-tga4.json", intended_use: documentation,
+     role: "DOB NOW: Build approved permits metadata (work types incl. foundation)"}
+  - {id: dob_bis_permits_meta, url: "https://data.cityofnewyork.us/api/views/ipu4-2q9a.json", intended_use: documentation,
+     role: "DOB Permit Issuance (BIS) metadata (permit type/subtype incl. FO)"}
+  - {id: dob_now_filings_meta, url: "https://data.cityofnewyork.us/api/views/w9ak-ipjd.json", intended_use: documentation,
+     role: "DOB NOW: Build job application filings metadata"}

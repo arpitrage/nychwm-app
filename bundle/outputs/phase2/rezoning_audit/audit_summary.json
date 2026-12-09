@@ -1,0 +1,121 @@
+{
+  "reproduce": {
+    "reproduced_multiplier": 0.991935483870967,
+    "frozen_multiplier": 0.991935483870967,
+    "identical": true,
+    "lo95": 0.45020647321428553,
+    "hi95": 2.6891559829059752
+  },
+  "anticipation": {
+    "n_lots": 1931,
+    "treated_events_e_minus1": 0.0,
+    "expected_at_treated_ref_rate": 3.9999999999999996,
+    "p_zero_if_treated_ref_rate": 0.01831563888873419,
+    "expected_at_control_e_minus1_rate": 6.6,
+    "p_zero_if_control_rate": 0.0013603680375478939,
+    "control_ref_rate_per_1000": 1.415501467288106,
+    "event_profile": {
+      "-4": {
+        "treated_per_1000": 1.0357327809425168,
+        "control_per_1000": 0.5178663904712584,
+        "treated_events": 2.0
+      },
+      "-3": {
+        "treated_per_1000": 1.5535991714137751,
+        "control_per_1000": 1.9678922837907822,
+        "treated_events": 3.0
+      },
+      "-2": {
+        "treated_per_1000": 3.625064733298809,
+        "control_per_1000": 1.7607457276022784,
+        "treated_events": 7.0
+      },
+      "-1": {
+        "treated_per_1000": 0.0,
+        "control_per_1000": 3.4179181771103053,
+        "treated_events": 0.0
+      },
+      "0": {
+        "treated_per_1000": 1.0357327809425168,
+        "control_per_1000": 0.8285862247540136,
+        "treated_events": 2.0
+      },
+      "1": {
+        "treated_per_1000": 3.1071983428275503,
+        "control_per_1000": 2.9000517866390476,
+        "treated_events": 6.0
+      },
+      "2": {
+        "treated_per_1000": 1.5535991714137751,
+        "control_per_1000": 1.5535991714137751,
+        "treated_events": 3.0
+      },
+      "3": {
+        "treated_per_1000": 4.6607975142413265,
+        "control_per_1000": 1.9678922837907817,
+        "treated_events": 9.0
+      }
+    },
+    "reading": "Zero treated permits in e=-1 against 4.0 expected at the treated reference rate (probability 0.018 under no change): modest evidence of a pre-adoption dip, i.e. waiting for the new rules (a form of anticipation). It says nothing about pre-trends: e=-2 is above the reference mean, and the e=-2 vs e=-4,-3 contrast (1.98 [0.43, 12.2]) is uninformative. Pre-trends are not ruled out, and the reference window may itself include anticipation responses to announcements before certification."
+  },
+  "leakage": {
+    "training_rows": 1708657,
+    "training_events": 1562,
+    "events_on_primary_treated_lots": 8,
+    "events_on_any_upzoned_candidate": 25,
+    "events_inside_any_mih_area": 70,
+    "share_events_inside_mih": 0.04481434058898848,
+    "reading": "The nuisance (risk) model was trained on outcomes dated after most adoptions. Features are origin-dated, so no treated lot's own post-period outcome enters its own score directly, but the score function partly learned from post-rezoning permits in rezoned areas. The direction of any bias is toward higher scores for lots that resemble rezoned lots, i.e. matched controls drawn from higher-risk lots, which biases the multiplier toward 1 or below. A pre-period-only nuisance fit was not possible with phase-1 labels (the earliest contract origin is 2020)."
+  },
+  "plans": {
+    "plans_total": 6,
+    "plans_with_finite_positive_ratio": 3,
+    "plan_weighted_geomean": 0.6484303792952126,
+    "signflip_p_two_sided": 0.75,
+    "signflip_min_attainable_p": 0.25,
+    "plans_with_any_treated_event": 6
+  },
+  "cohort_equal_weight_geomean": 0.6590622751637277,
+  "rebuild_check_primary_multiplier": 0.9919354838709679,
+  "not_yet_treated": {
+    "available": true,
+    "treated_lots": 1931,
+    "nyt_control_lots": 716,
+    "nyt_later_actions": 72,
+    "multiplier": 1.285714285714286,
+    "lo95": 0.5145977011494253,
+    "hi95": 4.108710407239817,
+    "units_multiplier": 14.581865545720968,
+    "share_boot_undefined": 0.0,
+    "t_ref_per_1000": 2.0714655618850335,
+    "t_post_per_1000": 3.1071983428275507,
+    "c_ref_per_1000": 0.6214396685655103,
+    "c_post_per_1000": 0.7250129466597618
+  },
+  "sigma_far_mapping": {
+    "estimand": "permit-hazard multiplier, years 1-3 vs -4..-2, intensive-margin lots in DCP neighborhood plans 2016-2021",
+    "treatment_population": "1,931 lots in 6 plans; East New York (1,041) and East Harlem (660) are 88%",
+    "mean_dlogfar": 0.6445401461185548,
+    "log_elasticity": {
+      "point": -0.0125627709637357,
+      "lo95": -1.2381679820699762,
+      "hi95": 1.534780089861174
+    },
+    "mapping": "elasticity = log(m)/mean dlogFAR; multiplier at +25% FAR = exp(elasticity*log 1.25); sigma solves M(1.25; sigma) = 2*logistic(a/sigma), a = -log(0.75 + 0.25/1.25), evaluated at the median tract",
+    "imposed_bounds": [
+      0.05,
+      2.0
+    ],
+    "point_maps_to": "2.0 (cap: point multiplier < 1)",
+    "upper_ci_maps_to": 0.05913091120960543,
+    "excluded_responses": [
+      "project size given a permit (units multiplier 2.29 [0.61, 10.4] not used)",
+      "extensive margin (newly allowed housing)",
+      "owner-requested site rezonings",
+      "timing shifts / anticipation before adoption",
+      "spillovers to nearby lots",
+      "delivery/completion"
+    ],
+    "status": "weakly identified calibration of one simulator parameter for this treatment population; not a universal elasticity"
+  }
+}

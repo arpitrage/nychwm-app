@@ -1,0 +1,54 @@
+{
+  "id": "R10_2027",
+  "issued_at": "2026-12-08T21:31:02+00:00",
+  "forecast_origin": "2027-01-01",
+  "window": "2027-01-01 to 2027-12-31",
+  "information_set": "PLUTO 26v3 (Oct 2026 data); ACS 2020-24; Housing DB 26q2.1 (2026-11) for job history and active pipeline; NB permits issued 2026-07..12 are NOT observed at issuance (they remain in the risk set)",
+  "fit_origins": [
+    2020,
+    2021,
+    2023,
+    2024,
+    2025
+  ],
+  "label_source_for_fit": "HDB 26q2.1 (contract v1.0 labels; revisions after 2026-01-01 included for R9)",
+  "future_labels": "Housing DB 28q2 or later (first NB permit with Class A proposed >= 1 in 2027)",
+  "primary": "M2a + S4",
+  "evidence_class": "F",
+  "frozen_hyperparameters": {
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 200,
+    "l2_regularization": 1.0,
+    "max_iter": 400
+  },
+  "acs_coding": "contract v1.1",
+  "scoring_protocol": "docs/phase2/forecast_protocol.md",
+  "file_sha256": {
+    "models.pkl": "c0acbbde2e611d98e8b83e96998c8dc886020df77e00ccbb0150e26de0d1da1e",
+    "predictions.parquet": "00433a43ad8adc8e751800178ae48ab4804bd7672df32ba9a991bf558ecd1d48",
+    "summary.json": "80e241de4bce3d055404782c113df96295b3ca18a271ee6dae3dab5b9753009b"
+  },
+  "code_sha256": {
+    "forecast.py": "7c107983fbf0a9d66c9f06b110af808237eadc53e8ff753b532575570945e65c",
+    "models.py": "f42a40cbedb7cb2ccb85ed18338e2cb278c343220f270020a56409aec4f24501",
+    "panel.py": "404f33442a0d5c69bfca4efaa7dd6f7aaac8244921d59380b528b06a9a9f87e9",
+    "sizefix.py": "e101f7fdc00c59d24453b719579d22ae5895d5eeb9c00de35c4f74905c17ea47",
+    "assemblage.py": "fc0df3c08bb1a8bc14e3b970b7323d4455bf9ef9ef7a9fd8b83531d49014ec5f",
+    "recalib.py": "6d0ce6805f39af6ddb95b8d92957541e837212e099780b96ed5cf90ddba88b55",
+    "contract11.py": "df0ab00e22b778da651b27e3c8e830e98ab7950d1c58b8294d65804fde2fb0e4"
+  },
+  "input_sha256": {
+    "pluto_26v3.parquet": "993e637419c76ee4305e655142c393c1fd7929009a6a7da049240dc8e1771a43",
+    "hdb_26q2_project.parquet": "e3b909479079a30fd7f83e3210866bc0b4920797756801445c186041f22be3bf",
+    "panel_full.parquet": "c26354637ed7087de75939b26700421a70d9dc913aa894365b31e079914955fb",
+    "panel_h2024.parquet": "466c9230ee589d830433ad90096e954fc880bf59db202d2fcc45d1f2c144bb53",
+    "acs5_tracts.parquet": "046ceb633bdad9e5eee7a5247b5b10578a6b4fcc612289dc078a90ea4b89ddd9"
+  },
+  "env": {
+    "python": "3.12.14",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2"
+  }
+}

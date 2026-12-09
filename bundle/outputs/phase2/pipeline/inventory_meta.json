@@ -1,0 +1,79 @@
+[
+ {
+  "asof": "2020-06-30",
+  "source": "as-of release 20q2",
+  "jobs": 11195,
+  "projects": 10655,
+  "units_by_stage": {
+   "filed": 69189.0,
+   "partially_completed": 1005.0,
+   "permitted": 92810.0
+  }
+ },
+ {
+  "asof": "2020-12-31",
+  "source": "as-of release 20q4",
+  "jobs": 10676,
+  "projects": 10151,
+  "units_by_stage": {
+   "filed": 68808.0,
+   "partially_completed": 994.0,
+   "permitted": 87895.0
+  }
+ },
+ {
+  "asof": "2022-06-30",
+  "source": "as-of release 22q2",
+  "jobs": 10066,
+  "projects": 9642,
+  "units_by_stage": {
+   "filed": 50244.0,
+   "partially_completed": 1800.0,
+   "permitted": 128199.0
+  }
+ },
+ {
+  "asof": "2024-06-30",
+  "source": "as-of release 24q2",
+  "jobs": 16102,
+  "projects": 14945,
+  "units_by_stage": {
+   "filed": 77453.0,
+   "partially_completed": 1381.0,
+   "permitted": 121231.0
+  }
+ },
+ {
+  "asof": "2026-06-30",
+  "source": "as-of release 26q2",
+  "jobs": 9706,
+  "projects": 9238,
+  "units_by_stage": {
+   "filed": 75413.0,
+   "partially_completed": 1271.0,
+   "permitted": 91502.0
+  }
+ },
+ {
+  "asof": "2025-01-01",
+  "source": "retrospective reconstruction from 26q2.1 dates (later withdrawals known; not what was public at the date)",
+  "jobs": 8252,
+  "projects": 7888,
+  "units_by_stage": {
+   "filed": 47718.0,
+   "partially_completed": 758.0,
+   "permitted": 102845.0
+  }
+ },
+ {
+  "asof": "2026-01-01",
+  "source": "retrospective reconstruction from 26q2.1 dates (later withdrawals known; not what was public at the date)",
+  "jobs": 9188,
+  "projects": 8776,
+  "units_by_stage": {
+   "filed": 73009.0,
+   "partially_completed": 1007.0,
+   "permitted": 84405.0
+  }
+ }
+]

@@ -1,0 +1,72 @@
+{
+  "subway": {
+    "service_date": "20261202",
+    "active_service_ids": 1,
+    "trips_on_date": 8498,
+    "route_stop_nodes_in_peak": 1631,
+    "segments": 1614,
+    "feed_version": "20261028-fall-2026-pick-with-long-term-supplements",
+    "feed_start": "20261101",
+    "feed_end": "20270515"
+  },
+  "bx": {
+    "service_date": "20261202",
+    "active_service_ids": 4,
+    "trips_on_date": 9709,
+    "route_stop_nodes_in_peak": 2637,
+    "segments": 2608,
+    "feed_version": "20261009",
+    "feed_start": "20261012",
+    "feed_end": "20270102"
+  },
+  "b": {
+    "service_date": "20261202",
+    "active_service_ids": 7,
+    "trips_on_date": 13371,
+    "route_stop_nodes_in_peak": 5458,
+    "segments": 5419,
+    "feed_version": "20261009",
+    "feed_start": "20261012",
+    "feed_end": "20270102"
+  },
+  "m": {
+    "service_date": "20261202",
+    "active_service_ids": 5,
+    "trips_on_date": 8575,
+    "route_stop_nodes_in_peak": 2628,
+    "segments": 2682,
+    "feed_version": "20261009",
+    "feed_start": "20261012",
+    "feed_end": "20270102"
+  },
+  "q": {
+    "service_date": "20261202",
+    "active_service_ids": 5,
+    "trips_on_date": 7603,
+    "route_stop_nodes_in_peak": 1977,
+    "segments": 1902,
+    "feed_version": "20261009",
+    "feed_start": "20261012",
+    "feed_end": "20270102"
+  },
+  "si": {
+    "service_date": "20261202",
+    "active_service_ids": 3,
+    "trips_on_date": 4523,
+    "route_stop_nodes_in_peak": 3394,
+    "segments": 3337,
+    "feed_version": "20261009",
+    "feed_start": "20261012",
+    "feed_end": "20270102"
+  },
+  "busco": {
+    "service_date": "20261202",
+    "active_service_ids": 8,
+    "trips_on_date": 11378,
+    "route_stop_nodes_in_peak": 3675,
+    "segments": 3544,
+    "feed_version": "20261012",
+    "feed_start": "20261012",
+    "feed_end": "20270102"
+  }
+}

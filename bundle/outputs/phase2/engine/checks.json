@@ -1,0 +1,103 @@
+{
+  "baseline": {
+    "all_converged": true,
+    "max_rel_residual": 9.861121390025905e-11,
+    "nonnegative_stock": true,
+    "survival_mass_ok": true,
+    "no_site_developed_twice": true,
+    "household_conservation_err": 1.280568540096283e-09,
+    "stock_identity": true,
+    "new_cohort_units_delivered_not_above_permitted": true
+  },
+  "zero_shock": {
+    "all_converged": true,
+    "max_rel_residual": 9.861121390025905e-11,
+    "nonnegative_stock": true,
+    "survival_mass_ok": true,
+    "no_site_developed_twice": true,
+    "household_conservation_err": 1.280568540096283e-09,
+    "stock_identity": true,
+    "new_cohort_units_delivered_not_above_permitted": true
+  },
+  "upzone25": {
+    "all_converged": true,
+    "max_rel_residual": 9.959131649323262e-11,
+    "nonnegative_stock": true,
+    "survival_mass_ok": true,
+    "no_site_developed_twice": true,
+    "household_conservation_err": 1.280568540096283e-09,
+    "stock_identity": true,
+    "new_cohort_units_delivered_not_above_permitted": true
+  },
+  "cost10": {
+    "all_converged": true,
+    "max_rel_residual": 9.815656299024591e-11,
+    "nonnegative_stock": true,
+    "survival_mass_ok": true,
+    "no_site_developed_twice": true,
+    "household_conservation_err": 1.280568540096283e-09,
+    "stock_identity": true,
+    "new_cohort_units_delivered_not_above_permitted": true
+  },
+  "remote_minus1": {
+    "all_converged": true,
+    "max_rel_residual": 9.891868589870629e-11,
+    "nonnegative_stock": true,
+    "survival_mass_ok": true,
+    "no_site_developed_twice": true,
+    "household_conservation_err": 1.6298145055770874e-09,
+    "stock_identity": true,
+    "new_cohort_units_delivered_not_above_permitted": true
+  },
+  "transit": {
+    "all_converged": true,
+    "max_rel_residual": 9.815656299024591e-11,
+    "nonnegative_stock": true,
+    "survival_mass_ok": true,
+    "no_site_developed_twice": true,
+    "household_conservation_err": 1.7462298274040222e-09,
+    "stock_identity": true,
+    "new_cohort_units_delivered_not_above_permitted": true
+  },
+  "transit+upzone25": {
+    "all_converged": true,
+    "max_rel_residual": 9.959131649323262e-11,
+    "nonnegative_stock": true,
+    "survival_mass_ok": true,
+    "no_site_developed_twice": true,
+    "household_conservation_err": 1.280568540096283e-09,
+    "stock_identity": true,
+    "new_cohort_units_delivered_not_above_permitted": true
+  },
+  "service": {
+    "all_converged": true,
+    "max_rel_residual": 9.836524233370983e-11,
+    "nonnegative_stock": true,
+    "survival_mass_ok": true,
+    "no_site_developed_twice": true,
+    "household_conservation_err": 1.280568540096283e-09,
+    "stock_identity": true,
+    "new_cohort_units_delivered_not_above_permitted": true
+  },
+  "remote_minus1+upzone25": {
+    "all_converged": true,
+    "max_rel_residual": 9.750816410648819e-11,
+    "nonnegative_stock": true,
+    "survival_mass_ok": true,
+    "no_site_developed_twice": true,
+    "household_conservation_err": 1.1641532182693481e-09,
+    "stock_identity": true,
+    "new_cohort_units_delivered_not_above_permitted": true
+  },
+  "coy_uap": {
+    "all_converged": true,
+    "max_rel_residual": 9.815656299024591e-11,
+    "nonnegative_stock": true,
+    "survival_mass_ok": true,
+    "no_site_developed_twice": true,
+    "household_conservation_err": 1.6298145055770874e-09,
+    "stock_identity": true,
+    "new_cohort_units_delivered_not_above_permitted": true
+  },
+  "zero_shock_reproduces_baseline": true
+}

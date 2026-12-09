@@ -1,0 +1,7 @@
+project,lots,blocks,treated_events_ref,treated_events_post,multiplier,lo95,hi95,loo
+East Harlem Neighborhood Rezoning,660,51,7.0,1.0,0.13571428571428573,0.0,0.75,1.7809523809523795
+East New York Community Plan (CD5),1041,126,2.0,9.0,2.109375,0.41666666666666663,,0.78
+Gowanus Neighborhood Plan,10,2,0.0,1.0,,,,0.9368279569892467
+Inwood Rezoning,17,7,0.0,1.0,,,,0.9521857923497261
+Jerome Avenue Rezoning,156,32,3.0,5.0,0.9523809523809523,0.0,,0.9717171717171713
+Special Bay Street Corridor District,47,5,0.0,1.0,inf,,,0.8972222222222215

@@ -1,0 +1,190 @@
+{
+  "baseline": [
+    {
+      "year": 1,
+      "max_abs_clearing_residual": 1.0913936421275139e-11,
+      "max_rel_clearing_residual": 3.552713678800501e-15,
+      "min_stock": 0.9967644617277313,
+      "min_rental": 1.0,
+      "max_parcel_cum_prob": 0.6776984457445632,
+      "min_survival": 0.32230155425543683
+    },
+    {
+      "year": 2,
+      "max_abs_clearing_residual": 1.000444171950221e-11,
+      "max_rel_clearing_residual": 3.0438868848228664e-15,
+      "min_stock": 0.995939118380745,
+      "min_rental": 1.0,
+      "max_parcel_cum_prob": 0.8963651478477664,
+      "min_survival": 0.10363485215223359
+    },
+    {
+      "year": 3,
+      "max_abs_clearing_residual": 8.185452315956354e-12,
+      "max_rel_clearing_residual": 2.69936735229513e-15,
+      "min_stock": 0.9998154245765907,
+      "min_rental": 1.0001050701102991,
+      "max_parcel_cum_prob": 0.9668811757532727,
+      "min_survival": 0.03311882424672728
+    },
+    {
+      "year": 4,
+      "max_abs_clearing_residual": 1.1823431123048067e-11,
+      "max_rel_clearing_residual": 3.494450572688209e-15,
+      "min_stock": 1.0005077799931879,
+      "min_rental": 1.0004062239945501,
+      "max_parcel_cum_prob": 0.989412256898836,
+      "min_survival": 0.010587743101163994
+    },
+    {
+      "year": 5,
+      "max_abs_clearing_residual": 8.640199666842818e-12,
+      "max_rel_clearing_residual": 3.857379852129088e-15,
+      "min_stock": 1.000975353873074,
+      "min_rental": 1.0007802830984591,
+      "max_parcel_cum_prob": 0.9965910241535227,
+      "min_survival": 0.0034089758464772597
+    }
+  ],
+  "zero_shock": [
+    {
+      "year": 1,
+      "max_abs_clearing_residual": 1.0913936421275139e-11,
+      "max_rel_clearing_residual": 3.552713678800501e-15,
+      "min_stock": 0.9967644617277313,
+      "min_rental": 1.0,
+      "max_parcel_cum_prob": 0.6776984457445632,
+      "min_survival": 0.32230155425543683
+    },
+    {
+      "year": 2,
+      "max_abs_clearing_residual": 1.000444171950221e-11,
+      "max_rel_clearing_residual": 3.0438868848228664e-15,
+      "min_stock": 0.995939118380745,
+      "min_rental": 1.0,
+      "max_parcel_cum_prob": 0.8963651478477664,
+      "min_survival": 0.10363485215223359
+    },
+    {
+      "year": 3,
+      "max_abs_clearing_residual": 8.185452315956354e-12,
+      "max_rel_clearing_residual": 2.69936735229513e-15,
+      "min_stock": 0.9998154245765907,
+      "min_rental": 1.0001050701102991,
+      "max_parcel_cum_prob": 0.9668811757532727,
+      "min_survival": 0.03311882424672728
+    },
+    {
+      "year": 4,
+      "max_abs_clearing_residual": 1.1823431123048067e-11,
+      "max_rel_clearing_residual": 3.494450572688209e-15,
+      "min_stock": 1.0005077799931879,
+      "min_rental": 1.0004062239945501,
+      "max_parcel_cum_prob": 0.989412256898836,
+      "min_survival": 0.010587743101163994
+    },
+    {
+      "year": 5,
+      "max_abs_clearing_residual": 8.640199666842818e-12,
+      "max_rel_clearing_residual": 3.857379852129088e-15,
+      "min_stock": 1.000975353873074,
+      "min_rental": 1.0007802830984591,
+      "max_parcel_cum_prob": 0.9965910241535227,
+      "min_survival": 0.0034089758464772597
+    }
+  ],
+  "upzone25": [
+    {
+      "year": 1,
+      "max_abs_clearing_residual": 1.2732925824820995e-11,
+      "max_rel_clearing_residual": 3.9458792343087065e-15,
+      "min_stock": 0.9967209299425107,
+      "min_rental": 1.0,
+      "max_parcel_cum_prob": 0.6859013625514425,
+      "min_survival": 0.3140986374485575
+    },
+    {
+      "year": 2,
+      "max_abs_clearing_residual": 9.549694368615746e-12,
+      "max_rel_clearing_residual": 3.1294330553058476e-15,
+      "min_stock": 0.9959778781708897,
+      "min_rental": 1.0,
+      "max_parcel_cum_prob": 0.9015824313164098,
+      "min_survival": 0.09841756868359017
+    },
+    {
+      "year": 3,
+      "max_abs_clearing_residual": 8.185452315956354e-12,
+      "max_rel_clearing_residual": 3.0837978297873453e-15,
+      "min_stock": 1.0001313377088468,
+      "min_rental": 1.0001050701670775,
+      "max_parcel_cum_prob": 0.9693551637090898,
+      "min_survival": 0.030644836290910235
+    },
+    {
+      "year": 4,
+      "max_abs_clearing_residual": 1.000444171950221e-11,
+      "max_rel_clearing_residual": 4.22964569874249e-15,
+      "min_stock": 1.000507780370859,
+      "min_rental": 1.0004062242966874,
+      "max_parcel_cum_prob": 0.9904413543408825,
+      "min_survival": 0.00955864565911749
+    },
+    {
+      "year": 5,
+      "max_abs_clearing_residual": 5.4569682106375694e-12,
+      "max_rel_clearing_residual": 3.1086244689504383e-15,
+      "min_stock": 1.0009753455759969,
+      "min_rental": 1.0007802764607976,
+      "max_parcel_cum_prob": 0.996982768665743,
+      "min_survival": 0.003017231334257002
+    }
+  ],
+  "cost10": [
+    {
+      "year": 1,
+      "max_abs_clearing_residual": 1.000444171950221e-11,
+      "max_rel_clearing_residual": 2.886579864025407e-15,
+      "min_stock": 0.9961922123744117,
+      "min_rental": 1.0,
+      "max_parcel_cum_prob": 0.7536576206793713,
+      "min_survival": 0.24634237932062875
+    },
+    {
+      "year": 2,
+      "max_abs_clearing_residual": 8.185452315956354e-12,
+      "max_rel_clearing_residual": 3.9968028886505635e-15,
+      "min_stock": 0.9951327829185203,
+      "min_rental": 1.0,
+      "max_parcel_cum_prob": 0.9383546369120208,
+      "min_survival": 0.06164536308797919
+    },
+    {
+      "year": 3,
+      "max_abs_clearing_residual": 1.0913936421275139e-11,
+      "max_rel_clearing_residual": 2.873723418986418e-15,
+      "min_stock": 0.99964027083377,
+      "min_rental": 1.0001237627571589,
+      "max_parcel_cum_prob": 0.9839714250993522,
+      "min_survival": 0.016028574900647845
+    },
+    {
+      "year": 4,
+      "max_abs_clearing_residual": 8.185452315956354e-12,
+      "max_rel_clearing_residual": 3.114509705590172e-15,
+      "min_stock": 1.0005992640051624,
+      "min_rental": 1.0004794112041298,
+      "max_parcel_cum_prob": 0.9955827719874918,
+      "min_survival": 0.00441722801250816
+    },
+    {
+      "year": 5,
+      "max_abs_clearing_residual": 9.094947017729282e-12,
+      "max_rel_clearing_residual": 2.9127128478857765e-15,
+      "min_stock": 1.0011548823644862,
+      "min_rental": 1.0009239058915889,
+      "max_parcel_cum_prob": 0.9987152857881478,
+      "min_survival": 0.0012847142118521536
+    }
+  ]
+}

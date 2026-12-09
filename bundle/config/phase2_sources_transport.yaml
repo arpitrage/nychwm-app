@@ -1,0 +1,26 @@
+# WS3 sources (transport + demand). URLs verified 2026-12-08: MTA links read from https://www.mta.info/developers
+# (rendered in a browser; the page blocks plain HTTP clients), LODES links from directory listings under
+# https://lehd.ces.census.gov/data/lodes/LODES8/. Fetched with nychwm.acquire.fetch (cached, hashed, logged).
+sources:
+  - {id: gtfs_subway, url: "https://rrgtfsfeeds.s3.amazonaws.com/gtfs_subway.zip", intended_use: transport,
+     publication_evidence: "HTTP Last-Modified 2026-10-28 (regular GTFS, NYCT subway incl. Staten Island Railway)"}
+  - {id: gtfs_bus_bx, url: "https://rrgtfsfeeds.s3.amazonaws.com/gtfs_bx.zip", intended_use: transport, publication_evidence: "Last-Modified 2026-10-16"}
+  - {id: gtfs_bus_b, url: "https://rrgtfsfeeds.s3.amazonaws.com/gtfs_b.zip", intended_use: transport, publication_evidence: "Last-Modified 2026-10-16"}
+  - {id: gtfs_bus_m, url: "https://rrgtfsfeeds.s3.amazonaws.com/gtfs_m.zip", intended_use: transport, publication_evidence: "Last-Modified 2026-10-16"}
+  - {id: gtfs_bus_q, url: "https://rrgtfsfeeds.s3.amazonaws.com/gtfs_q.zip", intended_use: transport, publication_evidence: "Last-Modified 2026-10-16"}
+  - {id: gtfs_bus_si, url: "https://rrgtfsfeeds.s3.amazonaws.com/gtfs_si.zip", intended_use: transport, publication_evidence: "Last-Modified 2026-10-16"}
+  - {id: gtfs_bus_busco, url: "https://rrgtfsfeeds.s3.amazonaws.com/gtfs_busco.zip", intended_use: transport, publication_evidence: "Last-Modified 2026-10-16 (MTA Bus Company)"}
+  - {id: lodes8_ny_od_main_jt01_2023, url: "https://lehd.ces.census.gov/data/lodes/LODES8/ny/od/ny_od_main_JT01_2023.csv.gz", intended_use: demand,
+     publication_evidence: "Last-Modified 2025-12-03; LODES8 (2020 blocks); primary jobs; reference April 1 2023 job counts"}
+  - {id: lodes8_ny_od_aux_jt01_2023, url: "https://lehd.ces.census.gov/data/lodes/LODES8/ny/od/ny_od_aux_JT01_2023.csv.gz", intended_use: demand, publication_evidence: "Last-Modified 2025-12-03; residence outside NY, workplace in NY"}
+  - {id: lodes8_nj_od_aux_jt01_2023, url: "https://lehd.ces.census.gov/data/lodes/LODES8/nj/od/nj_od_aux_JT01_2023.csv.gz", intended_use: demand, publication_evidence: "Last-Modified 2025-12-03; residence outside NJ (incl. NYC), workplace in NJ"}
+  - {id: lodes8_ct_od_aux_jt01_2023, url: "https://lehd.ces.census.gov/data/lodes/LODES8/ct/od/ct_od_aux_JT01_2023.csv.gz", intended_use: demand, publication_evidence: "Last-Modified 2025-12-03; residence outside CT, workplace in CT"}
+  - {id: lodes8_ny_od_main_jt01_2019, url: "https://lehd.ces.census.gov/data/lodes/LODES8/ny/od/ny_od_main_JT01_2019.csv.gz", intended_use: benchmark, publication_evidence: "Last-Modified 2023-03-31 (R8 replay)"}
+  - {id: lodes8_ny_od_aux_jt01_2019, url: "https://lehd.ces.census.gov/data/lodes/LODES8/ny/od/ny_od_aux_JT01_2019.csv.gz", intended_use: benchmark, publication_evidence: "Last-Modified 2023-03-31 (R8 replay)"}
+  - {id: lodes8_nj_od_aux_jt01_2019, url: "https://lehd.ces.census.gov/data/lodes/LODES8/nj/od/nj_od_aux_JT01_2019.csv.gz", intended_use: benchmark, publication_evidence: "Last-Modified 2023-03-31 (R8 replay)"}
+  - {id: lodes8_ny_xwalk, url: "https://lehd.ces.census.gov/data/lodes/LODES8/ny/ny_xwalk.csv.gz", intended_use: demand, publication_evidence: "Last-Modified 2026-10-14; 2020 block geography crosswalk with block internal points"}
+  - {id: lodes_techdoc, url: "https://lehd.ces.census.gov/doc/help/onthemap/LODESTechDoc.pdf", intended_use: documentation, publication_evidence: "LODES technical documentation"}
+  - {id: census_rel_tract20_tract10, url: "https://www2.census.gov/geo/docs/maps-data/data/rel2020/tract/tab20_tract20_tract10_natl.txt", intended_use: benchmark,
+     publication_evidence: "Census 2020 tract relationship file (2020 <-> 2010 tracts); used to move ACS 2015-19 to 2020 tracts for R8"}
+  - {id: take_q_train_lincoln_wp, url: "https://storage.pardot.com/153411/1621524562SDwMyH5U/gupta_wp20ag1.pdf", intended_use: benchmark,
+     publication_evidence: "Lincoln Institute Working Paper WP20AG1 (June 2020), linked from https://www.lincolninst.edu/publications/working-papers/take-q-train via go.lincolninst.edu/gupta_wp20ag1.pdf; NBER w26789 PDF returned HTTP 504 on 2026-12-08"}

@@ -1,0 +1,18 @@
+{
+  "event": "M2a",
+  "size": "S4",
+  "event_rule": "adopt M2a if 95% CI of M2a-M2 validation log loss entirely < 0",
+  "event_evidence": [
+    -0.000244557454091373,
+    -0.0003849774222441899,
+    -0.00012799853870716795
+  ],
+  "size_rule": "adopt S4a if 2023 Poisson deviance > 2% below S4",
+  "size_evidence": {
+    "S4": 11.479898116629794,
+    "S4a": 11.770248889982932,
+    "rel_change": 0.02529210367577517
+  },
+  "frozen_at": "2026-12-07T18:22:57",
+  "protocol": "docs/assemblage_protocol.md"
+}

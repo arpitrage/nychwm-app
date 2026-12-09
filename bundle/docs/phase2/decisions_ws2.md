@@ -1,0 +1,23 @@
+# Workstream 2 decisions (City of Yes, rezoning audit, institutional pilot)
+
+This file records WS2 decisions. `docs/decision_log.md` belongs to the integrator and is not edited here.
+Dates are 2026-12-08.
+
+| # | Decision | Reason | Pre-registered? |
+|---|---|---|---|
+| W2-1 | The CoY physical state is frozen at PLUTO 24v4 (released 2024-12-23). Pre rules come from ZR 2024-10-02 and post rules from ZR 2025-03-21. | 24v4 is the first PLUTO after adoption, and its physical fields reflect the state at adoption. The ZR snapshots bracket adoption. | yes (before any outcome was read) |
+| W2-2 | Exposure is computed channel by channel from cited rule tables, never from differences between successive PLUTO `residfar` values. | The spec says so. In MIH areas PLUTO reports a single FAR that mixes channels. | yes |
+| W2-3 | Special purpose districts, split lots, paired M/R districts and untabulated districts are unsupported, and their capacities are missing rather than imputed. | Their own rules override the base tables. Imputing them would invent coverage. | yes |
+| W2-4 | Wide-street frontage is not measured. Narrow-street values are used, and non-corner lots of ≥5,000 sf in the GTZ are `unknown_wide_street` for the QRS test. | No citywide wide-street layer was retrieved. | yes |
+| W2-5 | QRS floor area above FAR/1.2 on sites with >50,000 sf permitted goes to the affordable channel. | ZR 12-10, closing paragraph of the QRS definition. | yes |
+| W2-6 | The exposure file is frozen by hash before the retrospective outcome read: build at 16:07:18, first outcome read at 16:07:29. Permits from 2027 to 2029 are reserved as class U. | Writing a protocol now does not make 2025–26 outcomes prospective. Those stay class E. | yes |
+| W2-7 | Known quirk, not fixed after the freeze: unsupported lots carry `qrs_status = not_low_density`. | Fixing it would change the frozen file. Consumers filter on `supported`. | n/a |
+| W2-8 | The rezoning audit reads the frozen phase-1 run and writes only to `outputs/phase2/rezoning_audit/`. Phase-1 statements are corrected in `docs/phase2/rezoning_audit.md`, not in phase-1 docs. | File ownership. `estimates.json` is frozen. | n/a |
+| W2-9 | The not-yet-treated comparison uses lots in MIH actions adopted at least 4 years after the treated cohort, so that the post window (1–3) never overlaps their own treatment. | This is the standard staggered-adoption restriction. It was chosen before running. | yes (audit design) |
+| W2-10 | σ_FAR is reported as a weakly identified calibration with the interval [0.059, 2.0], and the point is not recommended. | The point estimate maps to the imposed cap. | after phase-1 results (audit) |
+| W2-11 | Pilot extraction is done in-session by Claude, with no paid API, and every rule record needs a verbatim excerpt found in a cached source. Nothing is marked expert-reviewed. | The spec says: use existing authorized model access only, and do not manufacture approval. | yes |
+| W2-12 | The 485-x statute (nysenate.gov) returned HTTP 403. The retry with a browser user agent was refused by the session's permission policy and was not attempted another way. HPD's program page is used as a secondary source, and the statute record is `unavailable`. | The spec says: do not invent retrievals. | n/a |
+| W2-13 | Pilot cases are 37 across 4 groups (`config/phase2_institutions.yaml`). The realized outcome is learned after the origin and is used only for reliability checks, never as an input to the alternatives. | This separates what is known at origin from what is learned later. | yes |
+| W2-14 | The 485-x bunching analysis is a diagnostic test for excess mass below thresholds, not a design for identifying effects. | Projects choose their size, so a threshold is not an exogenous discontinuity. | yes |
+| W2-15 | R4 uses one set of hyperparameters (the frozen phase-1 M2 choices) for all three specs, the S4 size model, and folds 2020+2021 → 2023 and 2020+2021+2023 → 2025. All of it is class E. | This keeps the comparison common-sample and like-for-like. The 2025 labels have already been opened in phase 1. | yes (before fitting) |
+| W2-16 | Rule-derived alternative features for the R4 comparison are lot-level: standard and affordable FAR and capacity, assemblage capacity, MIH at origin, conversion eligibility. They come from the rule tables of the regime in force at each origin. They are computed for every lot, not only the 37 pilot cases. | The pilot has too few cases for a predictive comparison. The scalable part of the alternatives, rule-derived feasible capacity, is what can be tested. | yes |

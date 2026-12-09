@@ -1,0 +1,19 @@
+group,category,units,units_alt_order_visible_first
+events >=100 units,linkage,1381.9235666436225,368.4051402021255
+events >=100 units,visible_commenced,918.5026042757872,918.5026042757872
+events >=100 units,visible_filed,1765.0374841389403,2778.5559105804373
+events >=100 units,revised_size,142.0,142.0
+events >=100 units,exceptional_permissions,215.20279546426832,215.20279546426832
+events >=100 units,institutional,0.0,0.0
+events >=100 units,unexplained,0.0,0.0
+events >=100 units,negative residuals (event lots over-predicted),0.0,
+events <100 units,linkage,318.9412853359647,52.04224931332966
+events <100 units,visible_commenced,333.56682651552495,341.6885453652811
+events <100 units,visible_filed,1412.5470535871636,1671.3243707600427
+events <100 units,revised_size,0.0,0.0
+events <100 units,exceptional_permissions,49.05403097327115,49.05403097327115
+events <100 units,institutional,82.09584780875385,82.09584780875385
+events <100 units,unexplained,147.92303199531128,147.92303199531128
+events <100 units,negative residuals (event lots over-predicted),-2.550865291595957,
+lots without a 2024 event,expected units that did not occur,-3759.6450950394783,
+TOTAL,observed 6896 - expected 3891,3004.598566407534,

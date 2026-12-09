@@ -1,0 +1,47 @@
+{
+  "cases": 37,
+  "by_group": {
+    "brooklyn_2024_large": 14,
+    "large_2025": 10,
+    "nondeveloper_2024": 8,
+    "threshold_485x": 5
+  },
+  "alternatives": 182,
+  "alternatives_by_confidence": {
+    "low": 47,
+    "medium": 41,
+    "high": 37,
+    "missing": 37,
+    "unsupported": 20
+  },
+  "coverage_a1_computed": 0.4594594594594595,
+  "coverage_a3_computed": 0.47368421052631576,
+  "shared_rule_records": 30,
+  "rule_excerpts_found": 29,
+  "structured_crosscheck_a1_far_vs_pluto_residfar_agree": 0.6470588235294118,
+  "structured_crosscheck_n": 17,
+  "developed_cases": 31,
+  "developed_cases_with_computed_alternative": 16,
+  "realized_within_max_feasible_x1_2": 0.5625,
+  "realized_exceeds_single_lot_as_of_right": 0.875,
+  "a1_vs_pluto_disagreements": [
+    {
+      "res_district": "R3-2",
+      "residfar": 0.5,
+      "rule_far": 0.6,
+      "n": 1
+    },
+    {
+      "res_district": "R6",
+      "residfar": 2.43,
+      "rule_far": 2.2,
+      "n": 5
+    }
+  ],
+  "review_queue_items": 145,
+  "expert_reviewed": 0,
+  "compute_seconds": 4.8,
+  "api_cost_usd": 0.0,
+  "labor_note": "Rule reading, case design and code: one in-session agent run on 2026-12-08 (about 1.5 hours of agent time for the pilot including the City of Yes rule reading it reuses). No human time; no expert time.",
+  "reliability_note": "The PLUTO cross-check compares two independent derivations of base FAR; agreement is not legal validation."
+}

@@ -1,0 +1,11 @@
+{
+  "zero_shock_reproduces_baseline": true,
+  "nonnegative_stocks": true,
+  "no_parcel_developed_more_than_once": true,
+  "feasible_set_weakly_expands_under_upzoning": true,
+  "unexposed_parcels_unchanged_capacity": true,
+  "max_rel_market_clearing_residual": 4.22964569874249e-15,
+  "market_clearing_converged(<1e-8)": true,
+  "no_same_year_completion_of_new_permits": true,
+  "stock_identity_holds": true
+}

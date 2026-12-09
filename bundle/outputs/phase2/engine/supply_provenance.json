@@ -1,0 +1,15 @@
+{
+  "lock": {
+    "locked_parcels": 6882,
+    "locked_expected_units_yr": 3378.235858772821,
+    "locked_expected_events_yr": 130.57129974947003
+  },
+  "source": "outputs/phase2/forecasts/R10_2027 (M2a + S4, fit 2020-2025, origin 2027-01-01)",
+  "parcels": 848187,
+  "supported": 673902,
+  "nonres_supported": 16100,
+  "coy_attached": true,
+  "expected_permits_yr1": 790.1114681134949,
+  "expected_units_yr1": 12882.559037051946,
+  "pipeline": "WS1: inventory_2026-06-30.parquet, delivery_schedule.json, inherited_deliveries_2026.parquet"
+}

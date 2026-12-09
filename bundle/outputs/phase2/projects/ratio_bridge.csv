@@ -1,0 +1,26 @@
+window,reported,event_model,size_model,fit_origins,recalibration,sample,evidence_class,ratio_city,ratio_brooklyn,source,why_different
+2025,"0.54 (10,016 of 18,379)",M2,S0 (M2's own hurdle size),2020+2021+2023,none,"eligible lots, all boroughs (855,160)",A (archived single opening),0.5449918588159153,,runs/benchmark_full/test_scores.csv (M2),archived test used M2's own size model (S0); S4 was chosen later on 2023 validation
+2024,0.82,M2,S4,2020+2021,none,"eligible lots (854,671); ACS year-built harmonized (primary)",A (archived single opening),0.8222339708236658,,"runs/holdout_2024/scores.csv (primary, M2+S4)",
+2024,(secondary) 0.76,M2,S4,2020+2021,none,eligible lots; ACS year-built as built (sensitivity),A (archived sensitivity),0.7562799000541258,,"runs/holdout_2024/scores.csv (secondary, M2+S4)",
+2024,0.82 / Bk 0.56,M2,S4,2020+2021,none,"eligible lots, all boroughs",E (post-hoc rescoring of opened window),0.8222339708236658,0.5642983517390467,runs/assemblage/posthoc_scores.csv,
+2024,0.81 / Bk 0.57,M2a,S4,2020+2021,none,"eligible lots, all boroughs",E (post-hoc rescoring of opened window),0.8114844570809394,0.5728664027566546,runs/assemblage/posthoc_scores.csv,
+2024,,M2,S4a,2020+2021,none,"eligible lots, all boroughs",E (post-hoc rescoring of opened window),0.8441460398598913,0.5690097544014648,runs/assemblage/posthoc_scores.csv,
+2024,,M2a,S4a,2020+2021,none,"eligible lots, all boroughs",E (post-hoc rescoring of opened window),0.8160574788020518,0.5663107478363919,runs/assemblage/posthoc_scores.csv,
+2025,0.59 / Bk 0.53,M2,S4,2020+2021+2023,none,"eligible lots, all boroughs",E (post-hoc rescoring of opened window),0.5871363801489775,0.5345252621629984,runs/assemblage/posthoc_scores.csv,
+2025,0.71 / Bk 0.53,M2a,S4,2020+2021+2023,none,"eligible lots, all boroughs",E (post-hoc rescoring of opened window),0.7097078163380244,0.5263902438422847,runs/assemblage/posthoc_scores.csv,
+2025,,M2,S4a,2020+2021+2023,none,"eligible lots, all boroughs",E (post-hoc rescoring of opened window),0.6321571252207432,0.5901196132797704,runs/assemblage/posthoc_scores.csv,
+2025,,M2a,S4a,2020+2021+2023,none,"eligible lots, all boroughs",E (post-hoc rescoring of opened window),0.7291376174804906,0.5421464497225942,runs/assemblage/posthoc_scores.csv,
+2025,0.62 / Bk 0.62,M2a,S4 (x borough multipliers if C3),2020+2021,none,"eligible lots, all boroughs",E (post-hoc),0.6230283542164964,0.6233178400271827,runs/recalibration/posthoc_scores.csv,recalibration recipe base fit excludes 2023 (2023 is its calibration year)
+2025,,M2a,S4 (x borough multipliers if C3),2020+2021,city intercept,"eligible lots, all boroughs",E (post-hoc),0.7304423607081475,0.7299636081660918,runs/recalibration/posthoc_scores.csv,logit intercepts re-estimated on the calibration year
+2025,,M2a,S4 (x borough multipliers if C3),2020+2021,borough intercepts,"eligible lots, all boroughs",E (post-hoc),0.7251166827390153,0.6938079790103137,runs/recalibration/posthoc_scores.csv,logit intercepts re-estimated on the calibration year
+2025,,M2a,S4 (x borough multipliers if C3),2020+2021,borough intercepts + size multipliers,"eligible lots, all boroughs",E (post-hoc),0.6927306638534471,0.7296297751296211,runs/recalibration/posthoc_scores.csv,logit intercepts re-estimated on the calibration year
+2025,0.71 / Bk 0.53,M2a,S4 (x borough multipliers if C3),2020+2021+2023,none (reference fit),"eligible lots, all boroughs",E (post-hoc),0.7097078163380244,0.5263902438422847,runs/recalibration/posthoc_scores.csv,
+2024,0.75 / Bk 0.41,M2a,S4 (x borough multipliers if C3),2020,none,"eligible lots, all boroughs",E (post-hoc),0.7463853037761713,0.41068360875586446,runs/recalibration/posthoc_scores.csv,"base fit on 2020 only (recalibration recipe: calibrate on 2021) -> weaker, lower level"
+2024,,M2a,S4 (x borough multipliers if C3),2020,city intercept,"eligible lots, all boroughs",E (post-hoc),0.9905814165452715,0.5440666618956922,runs/recalibration/posthoc_scores.csv,logit intercepts re-estimated on the calibration year
+2024,0.99 / Bk 0.59,M2a,S4 (x borough multipliers if C3),2020,borough intercepts,"eligible lots, all boroughs",E (post-hoc),0.9872981384392804,0.5880250590094199,runs/recalibration/posthoc_scores.csv,logit intercepts re-estimated on the calibration year
+2024,1.04 / Bk 0.70,M2a,S4 (x borough multipliers if C3),2020,borough intercepts + size multipliers,"eligible lots, all boroughs",E (post-hoc),1.0444342956398336,0.7006570558941572,runs/recalibration/posthoc_scores.csv,logit intercepts re-estimated on the calibration year
+2024,0.81 / Bk 0.57,M2a,S4 (x borough multipliers if C3),2020+2021,none (reference fit),"eligible lots, all boroughs",E (post-hoc),0.8114844570809394,0.5728664027566545,runs/recalibration/posthoc_scores.csv,
+2023,,M2,S4,2020+2021,none,eligible lots,"E (2023 validation, reused)",0.8692559938772924,0.8789536422696321,runs/assemblage/validation_scores.csv,
+2023,,M2a,S4,2020+2021,none,eligible lots,"E (2023 validation, reused)",0.8428602199733429,0.8008894856090466,runs/assemblage/validation_scores.csv,
+2023,,M2,S4a,2020+2021,none,eligible lots,"E (2023 validation, reused)",0.909785753484719,0.9112570561962686,runs/assemblage/validation_scores.csv,
+2023,,M2a,S4a,2020+2021,none,eligible lots,"E (2023 validation, reused)",0.869961178639896,0.8126325967100289,runs/assemblage/validation_scores.csv,

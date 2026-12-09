@@ -1,0 +1,278 @@
+# Source registry. Every URL below was discovered from the official landing pages on 2026-12-07
+# (DCP BYTES pages rendered in a browser; ZR archive table; Census API). Nothing here is guessed:
+# the acquisition step records the actual HTTP result for each entry in data_manifest.csv.
+#
+# publication_evidence: what we know about when the file became public (used for feature cutoffs).
+# intended_use: feature | outcome | calibration | institution | geometry | documentation
+
+terms:
+  nyc_open_data: "NYC Open Data / DCP BYTES of the BIG APPLE: public, free; DCP disclaimer applies (no warranty)."
+  census: "U.S. Census Bureau public data; API terms https://www.census.gov/data/developers/about/terms-of-service.html"
+  zr: "NYC Zoning Resolution, DCP. Public law text; PDFs are unofficial compilations (see ZR disclaimer)."
+
+sources:
+  # ---------------- PLUTO tabular vintages (features) ----------------
+  - id: pluto_19v2
+    url: https://s-media.nyc.gov/agencies/dcp/assets/files/zip/data-tools/bytes/pluto/nyc_pluto_19v2_csv.zip
+    release: "19v2"
+    publication_evidence: "DCP release 19v2 (late 2019); exact date read from bundled readme where present"
+    intended_use: feature
+    role: "parcel state for forecast origin 2020-01-01"
+    geography: NYC tax lots
+    terms: nyc_open_data
+  - id: pluto_20v8
+    url: https://s-media.nyc.gov/agencies/dcp/assets/files/zip/data-tools/bytes/pluto/nyc_pluto_20v8_arc_csv.zip
+    release: "20v8"
+    publication_evidence: "DCP release 20v8 (Dec 2020); exact date read from bundled readme where present"
+    intended_use: feature
+    role: "parcel state for forecast origin 2021-01-01"
+    geography: NYC tax lots
+    terms: nyc_open_data
+  - id: pluto_22v3
+    url: https://s-media.nyc.gov/agencies/dcp/assets/files/zip/data-tools/bytes/pluto/nyc_pluto_22v3_arc_csv.zip
+    release: "22v3"
+    publication_evidence: "HTTP Last-Modified 2022-11-21"
+    intended_use: feature
+    role: "parcel state for forecast origin 2023-01-01"
+    geography: NYC tax lots
+    terms: nyc_open_data
+  - id: pluto_23v3
+    url: https://s-media.nyc.gov/agencies/dcp/assets/files/zip/data-tools/bytes/pluto/nyc_pluto_23v3_arc_csv.zip
+    release: "23v3"
+    publication_evidence: "HTTP Last-Modified 2023-10-31"
+    intended_use: feature
+    role: "parcel state for HOLDOUT origin 2024-01-01 (docs/holdout_2024_protocol.md); not part of contract v1.0"
+    geography: NYC tax lots
+    terms: nyc_open_data
+  - id: pluto_24v4
+    url: https://s-media.nyc.gov/agencies/dcp/assets/files/zip/data-tools/bytes/pluto/nyc_pluto_24v4_arc_csv.zip
+    release: "24v4"
+    publication_evidence: "HTTP Last-Modified 2024-12-23"
+    intended_use: feature
+    role: "parcel state for forecast origin 2025-01-01 (sealed test)"
+    geography: NYC tax lots
+    terms: nyc_open_data
+  - id: pluto_26v3
+    url: https://s-media.nyc.gov/agencies/dcp/assets/files/zip/data-tools/bytes/pluto/nyc_pluto_26v3_csv.zip
+    release: "26v3"
+    publication_evidence: "Current release on DCP page; 'Date of Data: October 2026'"
+    intended_use: calibration
+    role: "current parcel state for scenario initialization (not used in backtest)"
+    geography: NYC tax lots
+    terms: nyc_open_data
+  - id: pluto_dictionary_current
+    url: https://s-media.nyc.gov/agencies/dcp/assets/files/pdf/data-tools/bytes/pluto_datadictionary.pdf
+    release: "current (26v3)"
+    intended_use: documentation
+    geography: n/a
+    terms: nyc_open_data
+  - id: pluto_readme_current
+    url: https://s-media.nyc.gov/agencies/dcp/assets/files/pdf/data-tools/bytes/pluto_readme.pdf
+    release: "current (26v3)"
+    intended_use: documentation
+    geography: n/a
+    terms: nyc_open_data
+
+  # ---------------- Housing Database (outcomes, pipeline) ----------------
+  - id: hdb_26q2_project
+    url: https://s-media.nyc.gov/agencies/dcp/assets/files/zip/data-tools/bytes/housing-database/housing-project-level/nychdb_inactiveincluded_26q2.1_csv.zip
+    release: "26q2.1 (inactive included)"
+    publication_evidence: "HTTP Last-Modified 2026-09-30; Socrata br6q-ssj3 rowsUpdatedAt 2026-09-30"
+    intended_use: outcome
+    role: "permit events (labels) incl. later withdrawn/inactive jobs"
+    geography: NYC DOB jobs (points + BBL)
+    terms: nyc_open_data
+  - id: hdb_26q2_full
+    url: https://s-media.nyc.gov/agencies/dcp/assets/files/zip/data-tools/bytes/housing-database/nychousingdb_26q2_csv.zip
+    release: "26q2"
+    publication_evidence: "HTTP Last-Modified 2026-11-04"
+    intended_use: calibration
+    role: "official aggregate tables for reconciliation"
+    geography: NYC
+    terms: nyc_open_data
+  - id: hdb_20q2_full
+    url: https://s-media.nyc.gov/agencies/dcp/assets/files/zip/data-tools/bytes/housing-database/nychousingdb_20q2_csv.zip
+    release: "20q2"
+    publication_evidence: "HTTP Last-Modified 2020-12-13 (before origin 2021-01-01)"
+    intended_use: feature
+    role: "as-of pipeline for origin 2021; label-revision audit"
+    geography: NYC
+    terms: nyc_open_data
+  - id: hdb_20q4_full
+    url: https://s-media.nyc.gov/agencies/dcp/assets/files/zip/data-tools/bytes/housing-database/nychousingdb_20q4_csv.zip
+    release: "20q4"
+    publication_evidence: "HTTP Last-Modified 2021-04-01"
+    intended_use: outcome
+    role: "label-revision audit for the 2020 window"
+    geography: NYC
+    terms: nyc_open_data
+  - id: hdb_22q2_full
+    url: https://s-media.nyc.gov/agencies/dcp/assets/files/zip/data-tools/bytes/housing-database/nychousingdb_22q2_csv.zip
+    release: "22q2"
+    publication_evidence: "HTTP Last-Modified 2022-12-01 (before origin 2023-01-01)"
+    intended_use: feature
+    role: "as-of pipeline for origin 2023; label-revision audit"
+    geography: NYC
+    terms: nyc_open_data
+  - id: hdb_24q2_full
+    url: https://s-media.nyc.gov/agencies/dcp/assets/files/zip/data-tools/bytes/housing-database/nychousingdb_24q2_csv.zip
+    release: "24q2"
+    publication_evidence: "HTTP Last-Modified 2024-12-24 (before origin 2025-01-01)"
+    intended_use: feature
+    role: "as-of pipeline for origin 2025"
+    geography: NYC
+    terms: nyc_open_data
+  - id: hdb_dictionary
+    url: https://s-media.nyc.gov/agencies/dcp/assets/files/excel/data-tools/bytes/Housing_Database_Data_Dictionary.xlsx
+    release: "current"
+    intended_use: documentation
+    geography: n/a
+    terms: nyc_open_data
+  - id: hdb_socrata_metadata
+    url: https://data.cityofnewyork.us/api/views/br6q-ssj3.json
+    release: "26q2.1"
+    intended_use: documentation
+    geography: n/a
+    terms: nyc_open_data
+
+  # ---------------- Zoning Resolution dated full-text PDFs (institutions) ----------------
+  - id: zr_2019_12_23
+    url: https://zoningresolution.planning.nyc.gov/sites/default/files/2019-12/Zoning%20Resolution%20AllArticles_23Dec2019.pdf
+    release: "ZR as of 2019-12-23"
+    intended_use: institution
+    role: "rules in force at origin 2020-01-01"
+    geography: NYC
+    terms: zr
+  - id: zr_2020_12_21
+    url: https://zoningresolution.planning.nyc.gov/sites/default/files/2020-12/Zoning%20Resolution%20Complete_21December2020.pdf
+    release: "ZR as of 2020-12-21"
+    intended_use: institution
+    role: "rules in force at origin 2021-01-01"
+    geography: NYC
+    terms: zr
+  - id: zr_2021_11_29
+    url: https://zoningresolution.planning.nyc.gov/sites/default/files/pdf_versions/Zoning-Resolution-Complete--2021-11-29-1638219745.pdf
+    release: "ZR as of 2021-11-29"
+    intended_use: institution
+    role: "latest archive snapshot reachable before origin 2023-01-01 (2022 snapshots not reachable via archive listing)"
+    geography: NYC
+    terms: zr
+  - id: zr_2024_10_02
+    url: https://zoningresolution.planning.nyc.gov/sites/default/files/2024-10/All%20Articles%20ZR_2Oct2024-compressed.pdf
+    release: "ZR as of 2024-10-02"
+    intended_use: institution
+    role: "latest archive snapshot before origin 2025-01-01 (pre City of Yes for Housing Opportunity)"
+    geography: NYC
+    terms: zr
+  - id: zr_2025_03_21
+    url: https://zoningresolution.planning.nyc.gov/sites/default/files/2025-03/All%20Articles%20ZR_21Mar2025_compressed.pdf
+    release: "ZR as of 2025-03-21"
+    intended_use: institution
+    role: "first post-City-of-Yes snapshot (dated AFTER test origin; sensitivity only)"
+    geography: NYC
+    terms: zr
+  - id: zr_2026_09_21
+    url: https://zoningresolution.planning.nyc.gov/sites/default/files/2026-10/AllArticles_21Sep2026_compressed.pdf
+    release: "ZR as of 2026-09-21"
+    intended_use: institution
+    role: "current-vintage extraction for scenario capacity"
+    geography: NYC
+    terms: zr
+
+  # ---------------- Geometry ----------------
+  - id: tiger_cb_2024_tract
+    url: https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_36_tract_500k.zip
+    release: "Cartographic boundary 2024 (2020 tract vintage)"
+    intended_use: geometry
+    geography: New York State census tracts (2020 definitions)
+    terms: census
+
+  # ---------------- Rezoning event study (docs/rezoning_event_study_protocol.md) ----------------
+  # Discovered 2026-12-08 on the DCP PLUTO archive table (rendered in a browser) and the NYC Open Data catalog API.
+  - id: mih_areas
+    url: https://data.cityofnewyork.us/resource/m79g-k9r4.geojson?$limit=50000
+    release: "NYC Open Data m79g-k9r4 (Mandatory Inclusionary Housing areas), rowsUpdatedAt 2026-11-05"
+    intended_use: event_study
+    role: "rezoning treatment: MIH areas with adoption dates (mapped where a rezoning adds residential capacity)"
+    geography: polygons
+    terms: nyc_open_data
+  - id: pluto_15v1
+    url: https://s-media.nyc.gov/agencies/dcp/assets/files/zip/data-tools/bytes/pluto/nyc_pluto_15v1.zip
+    release: "15v1"
+    intended_use: event_study
+    role: "lot zoning (ResidFAR) before/after rezonings, and pre-period lot state; not used by the forecast contract"
+    geography: NYC tax lots
+    terms: nyc_open_data
+  - id: pluto_16v1
+    url: https://s-media.nyc.gov/agencies/dcp/assets/files/zip/data-tools/bytes/pluto/nyc_pluto_16v1.zip
+    release: "16v1"
+    intended_use: event_study
+    role: "lot zoning (ResidFAR) before/after rezonings, and pre-period lot state; not used by the forecast contract"
+    geography: NYC tax lots
+    terms: nyc_open_data
+  - id: pluto_16v2
+    url: https://s-media.nyc.gov/agencies/dcp/assets/files/zip/data-tools/bytes/pluto/nyc_pluto_16v2.zip
+    release: "16v2"
+    intended_use: event_study
+    role: "lot zoning (ResidFAR) before/after rezonings, and pre-period lot state; not used by the forecast contract"
+    geography: NYC tax lots
+    terms: nyc_open_data
+  - id: pluto_17v1
+    url: https://s-media.nyc.gov/agencies/dcp/assets/files/zip/data-tools/bytes/pluto/nyc_pluto_17v1.zip
+    release: "17v1"
+    intended_use: event_study
+    role: "lot zoning (ResidFAR) before/after rezonings, and pre-period lot state; not used by the forecast contract"
+    geography: NYC tax lots
+    terms: nyc_open_data
+  - id: pluto_18v1
+    url: https://s-media.nyc.gov/agencies/dcp/assets/files/zip/data-tools/bytes/pluto/nyc_pluto_18v1.zip
+    release: "18v1"
+    intended_use: event_study
+    role: "lot zoning (ResidFAR) before/after rezonings, and pre-period lot state; not used by the forecast contract"
+    geography: NYC tax lots
+    terms: nyc_open_data
+  - id: pluto_18v2_1
+    url: https://s-media.nyc.gov/agencies/dcp/assets/files/zip/data-tools/bytes/pluto/nyc_pluto_18v2_1_csv.zip
+    release: "18v2.1"
+    intended_use: event_study
+    role: "lot zoning (ResidFAR) before/after rezonings, and pre-period lot state; not used by the forecast contract"
+    geography: NYC tax lots
+    terms: nyc_open_data
+  - id: pluto_21v3
+    url: https://s-media.nyc.gov/agencies/dcp/assets/files/zip/data-tools/bytes/pluto/nyc_pluto_21v3_arc_csv.zip
+    release: "21v3"
+    intended_use: event_study
+    role: "lot zoning (ResidFAR) before/after rezonings, and pre-period lot state; not used by the forecast contract"
+    geography: NYC tax lots
+    terms: nyc_open_data
+  - id: zap_projects
+    url: https://data.cityofnewyork.us/resource/hgx4-8ukb.csv?$limit=200000
+    release: "NYC Open Data hgx4-8ukb (Zoning Application Portal project data), rowsUpdatedAt 2026-11-05"
+    intended_use: event_study
+    role: "applicant type (public vs private) for each MIH rezoning, joined on project_id"
+    geography: projects
+    terms: nyc_open_data
+  - id: pluto_14v2
+    url: https://s-media.nyc.gov/agencies/dcp/assets/files/zip/data-tools/bytes/pluto/nyc_pluto_14v2.zip
+    release: "14v2"
+    intended_use: event_study
+    role: "pre-period lot state for the 2016 rezoning cohort (stack origin 2015-01-01)"
+    geography: NYC tax lots
+    terms: nyc_open_data
+  # ---------------- phase 2: forecast-freeze information sets (added 2026-12-08) ----------------
+  - id: pluto_25v3
+    url: https://s-media.nyc.gov/agencies/dcp/assets/files/zip/data-tools/bytes/pluto/nyc_pluto_25v3_arc_csv.zip
+    release: "25v3"
+    publication_evidence: "HTTP Last-Modified 2025-10-27 (checked 2026-12-08); latest vintage public before 2026-01-01 (25v4 is 2026-02-06)"
+    intended_use: feature
+    role: "parcel state for the locked 2026-01-01 confirmation forecast (registry R9)"
+    geography: NYC tax lots
+    terms: nyc_open_data
+  - id: hdb_25q2_full
+    url: https://s-media.nyc.gov/agencies/dcp/assets/files/zip/data-tools/bytes/housing-database/nychousingdb_25q2_csv.zip
+    release: "25q2"
+    publication_evidence: "HTTP Last-Modified 2025-09-22 (checked 2026-12-08); latest release public before 2026-01-01 (25q4 is 2026-03-04)"
+    intended_use: feature
+    role: "job history and active pipeline as known on 2026-01-01 (registry R9)"
+    geography: NYC
+    terms: nyc_open_data

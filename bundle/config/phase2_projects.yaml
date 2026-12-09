@@ -1,0 +1,29 @@
+# WS1 rules fixed before the R1/R2 evaluations were run (2026-12-08). Code: src/nychwm/projects.py, src/nychwm/pipeline.py.
+# Windows 2024 and 2025 are already opened: every result that uses them is evidence class E (exploratory), never A.
+project_identity:
+  same_project_edges:
+    - {rule: same HPD project id (hpd_id before "/"), confidence: high}
+    - {rule: NB jobs on the same BBL filed within 365 days, confidence: medium}
+  evidence_only_never_merge: [common owner, adjacency, PLUTO apportionment (merger/split), foundation job on same BIN/BBL,
+                              421-a LOI, 485-x registration]
+  job_key: DOB job number (a changed BBL never creates a new job or project)
+pipeline:
+  universe: "NB with ClassAProp >= 1 (phase-1 dedupe) + A1 with ClassANet > 0"
+  stages: [filed, permitted, partially_completed]
+  life_table: {age_intervals: "0..9 annual, 10+ pooled", window_years: 5, estimation_start: 2010-01-01, weights: units_gross,
+               exits: [advance, lapse], lapse_date_proxy: datelstupd of withdrawn (status 9) or inactive jobs}
+waterfall_order:   # sequential allocation; alternative order (visible first) also reported
+  primary: [linkage, visible_commenced, visible_filed, revised_size, exceptional_permissions, institutional]
+  alternative: [visible_commenced, visible_filed, linkage, revised_size, exceptional_permissions, institutional]
+r1_specs:          # at most 2 new specifications
+  P1_pipeline_enhanced: >-
+    M2a+S4 on eligible lots, except lots with an open NB filing at the origin take the filed-stage life-table expectation
+    (12-month permit probability x proposed units known at origin); open filings off eligible lots are added.
+  B_pipeline_benchmark: >-
+    12-month conversion of all open NB filings at origin + trailing-year units filed and permitted within the prior year.
+r2_portfolios:     # origin-dated, no fitting; includes nondevelopers
+  CAP: unused residential capacity >= 100,000 sq ft
+  ASM: PLUTO apportionment in the 3 years before origin (asm_recent_app) and lot area >= 10,000 sq ft
+  PIPE: open NB filing >= 100 proposed units at origin
+  large_project: lot-window with >= 100 permitted NB units
+  comparison: M2a+S4 top-k sites, k = portfolio size

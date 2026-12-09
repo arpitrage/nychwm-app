@@ -1,0 +1,44 @@
+{
+  "dry_run_on_2023": false,
+  "opened_at": "2026-12-07T15:43:34",
+  "protocol": "docs/holdout_2024_protocol.md (incl. Amendment 1)",
+  "frozen_choices": {
+    "M1": {
+      "C": 0.01
+    },
+    "M2": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 31,
+      "min_samples_leaf": 200,
+      "l2_regularization": 1.0,
+      "max_iter": 400
+    },
+    "M2_pipeline": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 31,
+      "min_samples_leaf": 200,
+      "l2_regularization": 1.0,
+      "max_iter": 400
+    },
+    "M3": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 31,
+      "min_samples_leaf": 200,
+      "l2_regularization": 1.0,
+      "max_iter": 400
+    }
+  },
+  "size_choice": {
+    "choice": "S4",
+    "rule": "min Poisson deviance on 2023 validation events; tie (<=2%) -> 50+ size ratio closest to 1",
+    "tied": [
+      "S2",
+      "S4"
+    ],
+    "frozen_at": "2026-12-07T15:20:39",
+    "protocol": "docs/size_fix_protocol.md"
+  },
+  "train_panel_hash": "316f2f4e578a72f2",
+  "holdout_panel_hash": "37c2f2278a820933",
+  "rows": 854671
+}

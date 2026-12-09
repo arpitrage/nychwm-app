@@ -1,0 +1,133 @@
+{
+  "registry_id": "R7",
+  "evidence_class": "E (external comparison with known published results; not an untouched test)",
+  "network_pair": "pre_sas1 (reconstruction from fall-2026 GTFS) -> base",
+  "stock": "fixed (2026 DCP stock)",
+  "published": {
+    "source": "Gupta, Van Nieuwerburgh, Kontokosta, 'Take the Q Train', Lincoln Institute WP20AG1 (June 2020), data/raw/take_q_train_lincoln_wp/gupta_wp20ag1.pdf",
+    "commute_seconds_T1": -193,
+    "commute_seconds_range_alt_definitions": [
+      -251,
+      -160
+    ],
+    "pre_mean_commute_min_treated": 43.6,
+    "subway_users_commute_seconds": -850,
+    "asking_rent_post2013": 0.018,
+    "asking_rent_post2017": 0.0069,
+    "price_benchmark": 0.102,
+    "price_alt_definitions": [
+      0.084,
+      0.099
+    ],
+    "price_building_fe_repeat_sales": [
+      0.02,
+      0.06
+    ],
+    "treatment": "T1: parcels between 1st and 3rd Ave (2nd Ave corridor); T2: within 0.3 mi walking of the 3 new stations; control: rest of the UES (Madison, Lexington, York corridors)"
+  },
+  "model": {
+    "alpha=1.0": {
+      "T1_corridor": {
+        "n_treated_tracts": 12,
+        "n_control_tracts": 24,
+        "did_commute_minutes_static": -0.6405337945750056,
+        "did_log_cost_static": 0.015499305791948054,
+        "did_log_cost_first_year": 0.015499305793450838,
+        "static_converged": true
+      },
+      "T2_within_0.3mi": {
+        "n_treated_tracts": 18,
+        "n_control_tracts": 24,
+        "did_commute_minutes_static": -0.6287892589299018,
+        "did_log_cost_static": 0.015301164047660964,
+        "did_log_cost_first_year": 0.015301164049003606,
+        "static_converged": true
+      }
+    },
+    "alpha=2.0": {
+      "T1_corridor": {
+        "n_treated_tracts": 12,
+        "n_control_tracts": 24,
+        "did_commute_minutes_static": -0.6405337945750056,
+        "did_log_cost_static": 0.007749652895974027,
+        "did_log_cost_first_year": 0.007749652897498422,
+        "static_converged": true
+      },
+      "T2_within_0.3mi": {
+        "n_treated_tracts": 18,
+        "n_control_tracts": 24,
+        "did_commute_minutes_static": -0.6287892589299018,
+        "did_log_cost_static": 0.007650582023830482,
+        "did_log_cost_first_year": 0.007650582025193489,
+        "static_converged": true
+      }
+    },
+    "alpha=4.0": {
+      "T1_corridor": {
+        "n_treated_tracts": 12,
+        "n_control_tracts": 24,
+        "did_commute_minutes_static": -0.6405337945750056,
+        "did_log_cost_static": 0.0038748264479870134,
+        "did_log_cost_first_year": 0.0038748264494148574,
+        "static_converged": true
+      },
+      "T2_within_0.3mi": {
+        "n_treated_tracts": 18,
+        "n_control_tracts": 24,
+        "did_commute_minutes_static": -0.6287892589299018,
+        "did_log_cost_static": 0.003825291011915241,
+        "did_log_cost_first_year": 0.00382529101319282,
+        "static_converged": true
+      }
+    }
+  },
+  "accessibility": {
+    "T1_corridor": {
+      "did_minutes_to_jobweighted_destinations": -0.9498994277567314,
+      "did_jobs_within_45min": 8006.0416666666715
+    },
+    "T2_within_0.3mi": {
+      "did_minutes_to_jobweighted_destinations": -0.7089025212622135,
+      "did_jobs_within_45min": 7894.0138888888905
+    }
+  },
+  "manhattan_gradient": [
+    {
+      "bin": "0-0.3mi",
+      "tracts": 21,
+      "mean_dlog_cost": 0.021406974853037178,
+      "mean_dminutes": -1.898253284845054
+    },
+    {
+      "bin": "0.3-0.6mi",
+      "tracts": 25,
+      "mean_dlog_cost": 0.011164450883762065,
+      "mean_dminutes": -1.0500579848407943
+    },
+    {
+      "bin": "0.6-1mi",
+      "tracts": 16,
+      "mean_dlog_cost": 0.0017147196771797324,
+      "mean_dminutes": -0.1402378603690546
+    },
+    {
+      "bin": "1-2mi",
+      "tracts": 88,
+      "mean_dlog_cost": 0.00032734959500367713,
+      "mean_dminutes": -0.008826933927762036
+    },
+    {
+      "bin": ">2mi",
+      "tracts": 151,
+      "mean_dlog_cost": 0.0002454012643923161,
+      "mean_dminutes": -0.003166080662914253
+    }
+  ],
+  "caveats": [
+    "Housing-cost index is a dwelling-equivalent price index for all occupied dwellings, not asking rents or transaction prices; the paper's price effect is capitalization (rents and discount rates) and is not comparable.",
+    "alpha (log-cost coefficient) is assumed; the cost response scales roughly with 1/alpha, so magnitudes are assumption-driven. Only the sign/gradient and the accessibility change test the transport chain.",
+    "Treatment areas are tract-level approximations of the paper's parcel-level definitions (residence points, grid-rotated coordinates; crow-fly 0.3 mi).",
+    "The model has no crowding relief on the 4/5/6 (the paper finds Subway x Post effects in the control area too), no anticipation, no construction disruption, and the pre network is a reconstruction from current GTFS.",
+    "Demand parameters were calibrated to 2020-24 ACS/LODES with SAS1 open; the counterfactual removes it."
+  ]
+}

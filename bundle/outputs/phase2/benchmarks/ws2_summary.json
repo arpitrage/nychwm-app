@@ -1,0 +1,48 @@
+{
+  "R4": {
+    "class": "E",
+    "outcome": "not supported -> exploratory",
+    "pilot_cases": 37,
+    "rule_records": 30,
+    "scores": "ws2_R4_scores.csv",
+    "bootstrap": "ws2_R4_bootstrap.csv",
+    "alt_minus_pipeline": {
+      "2023_logloss": -3.2e-05,
+      "2025_logloss": 1.4e-05,
+      "2025_top_decile": -0.031
+    }
+  },
+  "R5": {
+    "class": "E",
+    "reproduced": {
+      "reproduced_multiplier": 0.991935483870967,
+      "frozen_multiplier": 0.991935483870967,
+      "identical": true,
+      "lo95": 0.45020647321428553,
+      "hi95": 2.6891559829059752
+    },
+    "plan_weighted_geomean": 0.6484303792952126,
+    "signflip_p": 0.75,
+    "cohort_geomean": 0.6590622751637277,
+    "not_yet_treated": {
+      "multiplier": 1.285714285714286,
+      "lo95": 0.5145977011494253,
+      "hi95": 4.108710407239817,
+      "units_multiplier": 14.581865545720968
+    },
+    "anticipation_p": 0.01831563888873419,
+    "sigma_far_interval": [
+      0.059,
+      2.0
+    ]
+  },
+  "R6": {
+    "retro_class": "E",
+    "reserved": "NB permits 2027-01-01..2029-12-31 (class U)",
+    "freeze": "outputs/phase2/coy/exposure_freeze.json",
+    "supported_share": 0.8510122391080789,
+    "retro_ratio_all": 1.51,
+    "retro_ratio_unrestricted_gain": 1.42,
+    "retro_ratio_no_gain": 1.54
+  }
+}

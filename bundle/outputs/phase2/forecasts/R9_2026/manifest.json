@@ -1,0 +1,53 @@
+{
+  "id": "R9_2026",
+  "issued_at": "2026-12-08T21:18:17+00:00",
+  "forecast_origin": "2026-01-01",
+  "window": "2026-01-01 to 2026-12-31",
+  "information_set": "PLUTO 25v3 (Last-Modified 2025-10-27); ACS 2019-23 (released 2024-12; the 2020-24 release date relative to 2026-01-01 was not verified, so it is not used); Housing DB 25q2 (Last-Modified 2025-09-22) for job history and active pipeline; apportionments dated before 2026-01-01",
+  "fit_origins": [
+    2020,
+    2021,
+    2023
+  ],
+  "label_source_for_fit": "HDB 26q2.1 (contract v1.0 labels; revisions after 2026-01-01 included for R9)",
+  "future_labels": "Housing DB 27q2 or later (first NB permit with Class A proposed >= 1 in 2026)",
+  "primary": "M2a + S4",
+  "evidence_class": "F",
+  "frozen_hyperparameters": {
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 200,
+    "l2_regularization": 1.0,
+    "max_iter": 400
+  },
+  "acs_coding": "contract v1.1",
+  "scoring_protocol": "docs/phase2/forecast_protocol.md",
+  "file_sha256": {
+    "models.pkl": "c52dc10795cb87c20c688fed1543e0212b997ce052086719165cf8496a039f28",
+    "predictions.parquet": "a60550fbdb16d1dd990b4b317654b2cef2b771732cad0361214fabc2ca94d802",
+    "recalibration.json": "33c4358f43c3d9671af7c835ed51ff7f92176213cbeabac7f63a168ded3f7119",
+    "summary.json": "5684c6736b7f289b74684397cbd5a797745033eb35b112c752d39c218f2b33a2"
+  },
+  "code_sha256": {
+    "forecast.py": "7c107983fbf0a9d66c9f06b110af808237eadc53e8ff753b532575570945e65c",
+    "models.py": "f42a40cbedb7cb2ccb85ed18338e2cb278c343220f270020a56409aec4f24501",
+    "panel.py": "404f33442a0d5c69bfca4efaa7dd6f7aaac8244921d59380b528b06a9a9f87e9",
+    "sizefix.py": "e101f7fdc00c59d24453b719579d22ae5895d5eeb9c00de35c4f74905c17ea47",
+    "assemblage.py": "fc0df3c08bb1a8bc14e3b970b7323d4455bf9ef9ef7a9fd8b83531d49014ec5f",
+    "recalib.py": "6d0ce6805f39af6ddb95b8d92957541e837212e099780b96ed5cf90ddba88b55",
+    "contract11.py": "df0ab00e22b778da651b27e3c8e830e98ab7950d1c58b8294d65804fde2fb0e4"
+  },
+  "input_sha256": {
+    "pluto_25v3.parquet": "11815c7ea7e5382cdf7b5753a511af50dcf98fed875ca7a81a2c67de04dfbfb8",
+    "hdb_25q2_full.parquet": "d22a5102a9d0de6cf8210d4feefcd3270036220048083b938c4c9c9e9b2c38d6",
+    "panel_full.parquet": "c26354637ed7087de75939b26700421a70d9dc913aa894365b31e079914955fb",
+    "panel_h2024.parquet": "466c9230ee589d830433ad90096e954fc880bf59db202d2fcc45d1f2c144bb53",
+    "acs5_tracts.parquet": "046ceb633bdad9e5eee7a5247b5b10578a6b4fcc612289dc078a90ea4b89ddd9"
+  },
+  "env": {
+    "python": "3.12.14",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2"
+  }
+}
